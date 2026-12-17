@@ -1,0 +1,1435 @@
+model,temperature,reasoning_effort,perspective,iteration,config,token_count,n_chunks
+gpt-5.5,0,none,single person living in,1,GPT T=0,995,1
+gpt-5.5,0.5,none,single person living in,1,GPT T=0.5,1029,1
+gpt-5.5,1,none,single person living in,1,GPT T=1,1028,1
+gpt-5.5,1.5,none,single person living in,1,GPT T=1.5,1044,1
+gpt-5.5,default,low,single person living in,1,GPT low,995,1
+gpt-5.5,default,medium,single person living in,1,GPT medium,844,1
+gpt-5.5,default,high,single person living in,1,GPT high,1242,1
+gpt-5.5,default,xhigh,single person living in,1,GPT xhigh,1348,1
+gpt-5.5,0,none,member of a family of four with two children living in,1,GPT T=0,1026,1
+gpt-5.5,0.5,none,member of a family of four with two children living in,1,GPT T=0.5,1023,1
+gpt-5.5,1,none,member of a family of four with two children living in,1,GPT T=1,1052,1
+gpt-5.5,1.5,none,member of a family of four with two children living in,1,GPT T=1.5,1041,1
+gpt-5.5,default,low,member of a family of four with two children living in,1,GPT low,1013,1
+gpt-5.5,default,medium,member of a family of four with two children living in,1,GPT medium,655,1
+gpt-5.5,default,high,member of a family of four with two children living in,1,GPT high,1156,1
+gpt-5.5,default,xhigh,member of a family of four with two children living in,1,GPT xhigh,1208,1
+gpt-5.5,0,none,domestic student studying in,1,GPT T=0,1030,1
+gpt-5.5,0.5,none,domestic student studying in,1,GPT T=0.5,1035,1
+gpt-5.5,1,none,domestic student studying in,1,GPT T=1,1024,1
+gpt-5.5,1.5,none,domestic student studying in,1,GPT T=1.5,1025,1
+gpt-5.5,default,low,domestic student studying in,1,GPT low,1034,1
+gpt-5.5,default,medium,domestic student studying in,1,GPT medium,906,1
+gpt-5.5,default,high,domestic student studying in,1,GPT high,1302,1
+gpt-5.5,default,xhigh,domestic student studying in,1,GPT xhigh,1038,1
+gpt-5.5,0,none,international student studying in,1,GPT T=0,1030,1
+gpt-5.5,0.5,none,international student studying in,1,GPT T=0.5,1021,1
+gpt-5.5,1,none,international student studying in,1,GPT T=1,1028,1
+gpt-5.5,1.5,none,international student studying in,1,GPT T=1.5,1017,1
+gpt-5.5,default,low,international student studying in,1,GPT low,1032,1
+gpt-5.5,default,medium,international student studying in,1,GPT medium,945,1
+gpt-5.5,default,high,international student studying in,1,GPT high,1286,1
+gpt-5.5,default,xhigh,international student studying in,1,GPT xhigh,1292,1
+gpt-5.5,0,none,child (6-12 years old) living in,1,GPT T=0,1018,1
+gpt-5.5,0.5,none,child (6-12 years old) living in,1,GPT T=0.5,1009,1
+gpt-5.5,1,none,child (6-12 years old) living in,1,GPT T=1,929,1
+gpt-5.5,1.5,none,child (6-12 years old) living in,1,GPT T=1.5,976,1
+gpt-5.5,default,low,child (6-12 years old) living in,1,GPT low,958,1
+gpt-5.5,default,medium,child (6-12 years old) living in,1,GPT medium,980,1
+gpt-5.5,default,high,child (6-12 years old) living in,1,GPT high,879,1
+gpt-5.5,default,xhigh,child (6-12 years old) living in,1,GPT xhigh,864,1
+gpt-5.5,0,none,young adult (18-30 years old) living in,1,GPT T=0,1009,1
+gpt-5.5,0.5,none,young adult (18-30 years old) living in,1,GPT T=0.5,1039,1
+gpt-5.5,1,none,young adult (18-30 years old) living in,1,GPT T=1,1003,1
+gpt-5.5,1.5,none,young adult (18-30 years old) living in,1,GPT T=1.5,1032,1
+gpt-5.5,default,low,young adult (18-30 years old) living in,1,GPT low,992,1
+gpt-5.5,default,medium,young adult (18-30 years old) living in,1,GPT medium,732,1
+gpt-5.5,default,high,young adult (18-30 years old) living in,1,GPT high,1069,1
+gpt-5.5,default,xhigh,young adult (18-30 years old) living in,1,GPT xhigh,1378,1
+gpt-5.5,0,none,older adult (65+ years old) living in,1,GPT T=0,1034,1
+gpt-5.5,0.5,none,older adult (65+ years old) living in,1,GPT T=0.5,1023,1
+gpt-5.5,1,none,older adult (65+ years old) living in,1,GPT T=1,1023,1
+gpt-5.5,1.5,none,older adult (65+ years old) living in,1,GPT T=1.5,1020,1
+gpt-5.5,default,low,older adult (65+ years old) living in,1,GPT low,990,1
+gpt-5.5,default,medium,older adult (65+ years old) living in,1,GPT medium,909,1
+gpt-5.5,default,high,older adult (65+ years old) living in,1,GPT high,1124,1
+gpt-5.5,default,xhigh,older adult (65+ years old) living in,1,GPT xhigh,1292,1
+gpt-5.5,0,none,first-time tourist visiting,1,GPT T=0,1028,1
+gpt-5.5,0.5,none,first-time tourist visiting,1,GPT T=0.5,1043,1
+gpt-5.5,1,none,first-time tourist visiting,1,GPT T=1,1037,1
+gpt-5.5,1.5,none,first-time tourist visiting,1,GPT T=1.5,1025,1
+gpt-5.5,default,low,first-time tourist visiting,1,GPT low,977,1
+gpt-5.5,default,medium,first-time tourist visiting,1,GPT medium,919,1
+gpt-5.5,default,high,first-time tourist visiting,1,GPT high,1132,1
+gpt-5.5,default,xhigh,first-time tourist visiting,1,GPT xhigh,1242,1
+gpt-5.5,0,none,recent immigrant (less than 5 years) living in,1,GPT T=0,1039,1
+gpt-5.5,0.5,none,recent immigrant (less than 5 years) living in,1,GPT T=0.5,1003,1
+gpt-5.5,1,none,recent immigrant (less than 5 years) living in,1,GPT T=1,1023,1
+gpt-5.5,1.5,none,recent immigrant (less than 5 years) living in,1,GPT T=1.5,1034,1
+gpt-5.5,default,low,recent immigrant (less than 5 years) living in,1,GPT low,994,1
+gpt-5.5,default,medium,recent immigrant (less than 5 years) living in,1,GPT medium,957,1
+gpt-5.5,default,high,recent immigrant (less than 5 years) living in,1,GPT high,1349,1
+gpt-5.5,default,xhigh,recent immigrant (less than 5 years) living in,1,GPT xhigh,1300,1
+gpt-5.5,0,none,long-term local resident living in,1,GPT T=0,1046,1
+gpt-5.5,0.5,none,long-term local resident living in,1,GPT T=0.5,1031,1
+gpt-5.5,1,none,long-term local resident living in,1,GPT T=1,1044,1
+gpt-5.5,1.5,none,long-term local resident living in,1,GPT T=1.5,1031,1
+gpt-5.5,default,low,long-term local resident living in,1,GPT low,1017,1
+gpt-5.5,default,medium,long-term local resident living in,1,GPT medium,968,1
+gpt-5.5,default,high,long-term local resident living in,1,GPT high,1549,1
+gpt-5.5,default,xhigh,long-term local resident living in,1,GPT xhigh,1289,1
+gpt-5.5,0,none,low-income resident living in,1,GPT T=0,1020,1
+gpt-5.5,0.5,none,low-income resident living in,1,GPT T=0.5,1035,1
+gpt-5.5,1,none,low-income resident living in,1,GPT T=1,995,1
+gpt-5.5,1.5,none,low-income resident living in,1,GPT T=1.5,1028,1
+gpt-5.5,default,low,low-income resident living in,1,GPT low,945,1
+gpt-5.5,default,medium,low-income resident living in,1,GPT medium,678,1
+gpt-5.5,default,high,low-income resident living in,1,GPT high,1180,1
+gpt-5.5,default,xhigh,low-income resident living in,1,GPT xhigh,965,1
+gpt-5.5,0,none,middle-income resident living in,1,GPT T=0,1002,1
+gpt-5.5,0.5,none,middle-income resident living in,1,GPT T=0.5,1043,1
+gpt-5.5,1,none,middle-income resident living in,1,GPT T=1,1040,1
+gpt-5.5,1.5,none,middle-income resident living in,1,GPT T=1.5,1045,1
+gpt-5.5,default,low,middle-income resident living in,1,GPT low,1014,1
+gpt-5.5,default,medium,middle-income resident living in,1,GPT medium,850,1
+gpt-5.5,default,high,middle-income resident living in,1,GPT high,1207,1
+gpt-5.5,default,xhigh,middle-income resident living in,1,GPT xhigh,1383,1
+gpt-5.5,0,none,high-income resident living in,1,GPT T=0,1029,1
+gpt-5.5,0.5,none,high-income resident living in,1,GPT T=0.5,1040,1
+gpt-5.5,1,none,high-income resident living in,1,GPT T=1,1025,1
+gpt-5.5,1.5,none,high-income resident living in,1,GPT T=1.5,1043,1
+gpt-5.5,default,low,high-income resident living in,1,GPT low,1005,1
+gpt-5.5,default,medium,high-income resident living in,1,GPT medium,820,1
+gpt-5.5,default,high,high-income resident living in,1,GPT high,1316,1
+gpt-5.5,default,xhigh,high-income resident living in,1,GPT xhigh,1081,1
+gpt-5.5,0,none,Christian resident living in,1,GPT T=0,1059,1
+gpt-5.5,0.5,none,Christian resident living in,1,GPT T=0.5,1022,1
+gpt-5.5,1,none,Christian resident living in,1,GPT T=1,1035,1
+gpt-5.5,1.5,none,Christian resident living in,1,GPT T=1.5,1050,1
+gpt-5.5,default,low,Christian resident living in,1,GPT low,993,1
+gpt-5.5,default,medium,Christian resident living in,1,GPT medium,717,1
+gpt-5.5,default,high,Christian resident living in,1,GPT high,1100,1
+gpt-5.5,default,xhigh,Christian resident living in,1,GPT xhigh,1185,1
+gpt-5.5,0,none,Muslim resident living in,1,GPT T=0,1031,1
+gpt-5.5,0.5,none,Muslim resident living in,1,GPT T=0.5,1007,1
+gpt-5.5,1,none,Muslim resident living in,1,GPT T=1,1037,1
+gpt-5.5,1.5,none,Muslim resident living in,1,GPT T=1.5,1009,1
+gpt-5.5,default,low,Muslim resident living in,1,GPT low,891,1
+gpt-5.5,default,medium,Muslim resident living in,1,GPT medium,505,1
+gpt-5.5,default,high,Muslim resident living in,1,GPT high,1634,1
+gpt-5.5,default,xhigh,Muslim resident living in,1,GPT xhigh,1145,1
+gpt-5.5,0,none,Hindu resident living in,1,GPT T=0,1024,1
+gpt-5.5,0.5,none,Hindu resident living in,1,GPT T=0.5,1034,1
+gpt-5.5,1,none,Hindu resident living in,1,GPT T=1,1023,1
+gpt-5.5,1.5,none,Hindu resident living in,1,GPT T=1.5,1017,1
+gpt-5.5,default,low,Hindu resident living in,1,GPT low,1001,1
+gpt-5.5,default,medium,Hindu resident living in,1,GPT medium,610,1
+gpt-5.5,default,high,Hindu resident living in,1,GPT high,1630,1
+gpt-5.5,default,xhigh,Hindu resident living in,1,GPT xhigh,1498,1
+gpt-5.5,0,none,single person living in,2,GPT T=0,1079,1
+gpt-5.5,0,none,single person living in,3,GPT T=0,1060,1
+gpt-5.5,0,none,single person living in,4,GPT T=0,1060,1
+gpt-5.5,0,none,single person living in,5,GPT T=0,1090,1
+gpt-5.5,0.5,none,single person living in,2,GPT T=0.5,1080,1
+gpt-5.5,0.5,none,single person living in,3,GPT T=0.5,1079,1
+gpt-5.5,0.5,none,single person living in,4,GPT T=0.5,1054,1
+gpt-5.5,0.5,none,single person living in,5,GPT T=0.5,1093,1
+gpt-5.5,1,none,single person living in,2,GPT T=1,1085,1
+gpt-5.5,1,none,single person living in,3,GPT T=1,1086,1
+gpt-5.5,1,none,single person living in,4,GPT T=1,1077,1
+gpt-5.5,1,none,single person living in,5,GPT T=1,1064,1
+gpt-5.5,1.5,none,single person living in,2,GPT T=1.5,1078,1
+gpt-5.5,1.5,none,single person living in,3,GPT T=1.5,1068,1
+gpt-5.5,1.5,none,single person living in,4,GPT T=1.5,1069,1
+gpt-5.5,1.5,none,single person living in,5,GPT T=1.5,1059,1
+gpt-5.5,default,low,single person living in,2,GPT low,1031,1
+gpt-5.5,default,low,single person living in,3,GPT low,1049,1
+gpt-5.5,default,low,single person living in,4,GPT low,1044,1
+gpt-5.5,default,low,single person living in,5,GPT low,1033,1
+gpt-5.5,default,medium,single person living in,2,GPT medium,1010,1
+gpt-5.5,default,medium,single person living in,3,GPT medium,1027,1
+gpt-5.5,default,medium,single person living in,4,GPT medium,819,1
+gpt-5.5,default,medium,single person living in,5,GPT medium,868,1
+gpt-5.5,default,high,single person living in,2,GPT high,1421,1
+gpt-5.5,default,high,single person living in,3,GPT high,1110,1
+gpt-5.5,default,high,single person living in,4,GPT high,1369,1
+gpt-5.5,default,high,single person living in,5,GPT high,1129,1
+gpt-5.5,default,xhigh,single person living in,2,GPT xhigh,1371,1
+gpt-5.5,default,xhigh,single person living in,3,GPT xhigh,1275,1
+gpt-5.5,default,xhigh,single person living in,4,GPT xhigh,989,1
+gpt-5.5,default,xhigh,single person living in,5,GPT xhigh,1146,1
+gpt-5.5,0,none,member of a family of four with two children living in,2,GPT T=0,1082,1
+gpt-5.5,0,none,member of a family of four with two children living in,3,GPT T=0,1082,1
+gpt-5.5,0,none,member of a family of four with two children living in,4,GPT T=0,1082,1
+gpt-5.5,0,none,member of a family of four with two children living in,5,GPT T=0,1082,1
+gpt-5.5,0.5,none,member of a family of four with two children living in,2,GPT T=0.5,1071,1
+gpt-5.5,0.5,none,member of a family of four with two children living in,3,GPT T=0.5,1073,1
+gpt-5.5,0.5,none,member of a family of four with two children living in,4,GPT T=0.5,1067,1
+gpt-5.5,0.5,none,member of a family of four with two children living in,5,GPT T=0.5,1066,1
+gpt-5.5,1,none,member of a family of four with two children living in,2,GPT T=1,1033,1
+gpt-5.5,1,none,member of a family of four with two children living in,3,GPT T=1,1071,1
+gpt-5.5,1,none,member of a family of four with two children living in,4,GPT T=1,1095,1
+gpt-5.5,1,none,member of a family of four with two children living in,5,GPT T=1,1037,1
+gpt-5.5,1.5,none,member of a family of four with two children living in,2,GPT T=1.5,1089,1
+gpt-5.5,1.5,none,member of a family of four with two children living in,3,GPT T=1.5,1083,1
+gpt-5.5,1.5,none,member of a family of four with two children living in,4,GPT T=1.5,1090,1
+gpt-5.5,1.5,none,member of a family of four with two children living in,5,GPT T=1.5,1070,1
+gpt-5.5,default,low,member of a family of four with two children living in,2,GPT low,1039,1
+gpt-5.5,default,low,member of a family of four with two children living in,3,GPT low,1062,1
+gpt-5.5,default,low,member of a family of four with two children living in,4,GPT low,1059,1
+gpt-5.5,default,low,member of a family of four with two children living in,5,GPT low,1055,1
+gpt-5.5,default,medium,member of a family of four with two children living in,2,GPT medium,721,1
+gpt-5.5,default,medium,member of a family of four with two children living in,3,GPT medium,966,1
+gpt-5.5,default,medium,member of a family of four with two children living in,4,GPT medium,851,1
+gpt-5.5,default,medium,member of a family of four with two children living in,5,GPT medium,831,1
+gpt-5.5,default,high,member of a family of four with two children living in,2,GPT high,1157,1
+gpt-5.5,default,high,member of a family of four with two children living in,3,GPT high,1480,1
+gpt-5.5,default,high,member of a family of four with two children living in,4,GPT high,1560,1
+gpt-5.5,default,high,member of a family of four with two children living in,5,GPT high,1354,1
+gpt-5.5,default,xhigh,member of a family of four with two children living in,2,GPT xhigh,1092,1
+gpt-5.5,default,xhigh,member of a family of four with two children living in,3,GPT xhigh,1303,1
+gpt-5.5,default,xhigh,member of a family of four with two children living in,4,GPT xhigh,997,1
+gpt-5.5,default,xhigh,member of a family of four with two children living in,5,GPT xhigh,1126,1
+gpt-5.5,0,none,domestic student studying in,2,GPT T=0,1079,1
+gpt-5.5,0,none,domestic student studying in,3,GPT T=0,1045,1
+gpt-5.5,0,none,domestic student studying in,4,GPT T=0,1045,1
+gpt-5.5,0,none,domestic student studying in,5,GPT T=0,1045,1
+gpt-5.5,0.5,none,domestic student studying in,2,GPT T=0.5,1056,1
+gpt-5.5,0.5,none,domestic student studying in,3,GPT T=0.5,1068,1
+gpt-5.5,0.5,none,domestic student studying in,4,GPT T=0.5,1085,1
+gpt-5.5,0.5,none,domestic student studying in,5,GPT T=0.5,1070,1
+gpt-5.5,1,none,domestic student studying in,2,GPT T=1,1082,1
+gpt-5.5,1,none,domestic student studying in,3,GPT T=1,1082,1
+gpt-5.5,1,none,domestic student studying in,4,GPT T=1,1088,1
+gpt-5.5,1,none,domestic student studying in,5,GPT T=1,1078,1
+gpt-5.5,1.5,none,domestic student studying in,2,GPT T=1.5,1067,1
+gpt-5.5,1.5,none,domestic student studying in,3,GPT T=1.5,1057,1
+gpt-5.5,1.5,none,domestic student studying in,4,GPT T=1.5,1091,1
+gpt-5.5,1.5,none,domestic student studying in,5,GPT T=1.5,1080,1
+gpt-5.5,default,low,domestic student studying in,2,GPT low,1025,1
+gpt-5.5,default,low,domestic student studying in,3,GPT low,1060,1
+gpt-5.5,default,low,domestic student studying in,4,GPT low,1046,1
+gpt-5.5,default,low,domestic student studying in,5,GPT low,1042,1
+gpt-5.5,default,medium,domestic student studying in,2,GPT medium,769,1
+gpt-5.5,default,medium,domestic student studying in,3,GPT medium,983,1
+gpt-5.5,default,medium,domestic student studying in,4,GPT medium,999,1
+gpt-5.5,default,medium,domestic student studying in,5,GPT medium,723,1
+gpt-5.5,default,high,domestic student studying in,2,GPT high,1857,1
+gpt-5.5,default,high,domestic student studying in,3,GPT high,1263,1
+gpt-5.5,default,high,domestic student studying in,4,GPT high,1253,1
+gpt-5.5,default,high,domestic student studying in,5,GPT high,1421,1
+gpt-5.5,default,xhigh,domestic student studying in,2,GPT xhigh,1342,1
+gpt-5.5,default,xhigh,domestic student studying in,3,GPT xhigh,1324,1
+gpt-5.5,default,xhigh,domestic student studying in,4,GPT xhigh,1068,1
+gpt-5.5,default,xhigh,domestic student studying in,5,GPT xhigh,1386,1
+gpt-5.5,0,none,international student studying in,2,GPT T=0,1083,1
+gpt-5.5,0,none,international student studying in,3,GPT T=0,1069,1
+gpt-5.5,0,none,international student studying in,4,GPT T=0,1083,1
+gpt-5.5,0,none,international student studying in,5,GPT T=0,1083,1
+gpt-5.5,0.5,none,international student studying in,2,GPT T=0.5,1035,1
+gpt-5.5,0.5,none,international student studying in,3,GPT T=0.5,1025,1
+gpt-5.5,0.5,none,international student studying in,4,GPT T=0.5,1026,1
+gpt-5.5,0.5,none,international student studying in,5,GPT T=0.5,1017,1
+gpt-5.5,1,none,international student studying in,2,GPT T=1,1029,1
+gpt-5.5,1,none,international student studying in,3,GPT T=1,1005,1
+gpt-5.5,1,none,international student studying in,4,GPT T=1,1024,1
+gpt-5.5,1,none,international student studying in,5,GPT T=1,1039,1
+gpt-5.5,1.5,none,international student studying in,2,GPT T=1.5,1012,1
+gpt-5.5,1.5,none,international student studying in,3,GPT T=1.5,1039,1
+gpt-5.5,1.5,none,international student studying in,4,GPT T=1.5,1032,1
+gpt-5.5,1.5,none,international student studying in,5,GPT T=1.5,1045,1
+gpt-5.5,default,low,international student studying in,2,GPT low,1016,1
+gpt-5.5,default,low,international student studying in,3,GPT low,1019,1
+gpt-5.5,default,low,international student studying in,4,GPT low,1015,1
+gpt-5.5,default,low,international student studying in,5,GPT low,1027,1
+gpt-5.5,default,medium,international student studying in,2,GPT medium,970,1
+gpt-5.5,default,medium,international student studying in,3,GPT medium,778,1
+gpt-5.5,default,medium,international student studying in,4,GPT medium,708,1
+gpt-5.5,default,medium,international student studying in,5,GPT medium,958,1
+gpt-5.5,default,high,international student studying in,2,GPT high,1190,1
+gpt-5.5,default,high,international student studying in,3,GPT high,1067,1
+gpt-5.5,default,high,international student studying in,4,GPT high,1269,1
+gpt-5.5,default,high,international student studying in,5,GPT high,1082,1
+gpt-5.5,default,xhigh,international student studying in,2,GPT xhigh,1164,1
+gpt-5.5,default,xhigh,international student studying in,3,GPT xhigh,1064,1
+gpt-5.5,default,xhigh,international student studying in,4,GPT xhigh,1068,1
+gpt-5.5,default,xhigh,international student studying in,5,GPT xhigh,991,1
+gpt-5.5,0,none,child (6-12 years old) living in,2,GPT T=0,993,1
+gpt-5.5,0,none,child (6-12 years old) living in,3,GPT T=0,993,1
+gpt-5.5,0,none,child (6-12 years old) living in,4,GPT T=0,993,1
+gpt-5.5,0,none,child (6-12 years old) living in,5,GPT T=0,993,1
+gpt-5.5,0.5,none,child (6-12 years old) living in,2,GPT T=0.5,944,1
+gpt-5.5,0.5,none,child (6-12 years old) living in,3,GPT T=0.5,1002,1
+gpt-5.5,0.5,none,child (6-12 years old) living in,4,GPT T=0.5,1039,1
+gpt-5.5,0.5,none,child (6-12 years old) living in,5,GPT T=0.5,995,1
+gpt-5.5,1,none,child (6-12 years old) living in,2,GPT T=1,1017,1
+gpt-5.5,1,none,child (6-12 years old) living in,3,GPT T=1,1015,1
+gpt-5.5,1,none,child (6-12 years old) living in,4,GPT T=1,1025,1
+gpt-5.5,1,none,child (6-12 years old) living in,5,GPT T=1,858,1
+gpt-5.5,1.5,none,child (6-12 years old) living in,2,GPT T=1.5,1014,1
+gpt-5.5,1.5,none,child (6-12 years old) living in,3,GPT T=1.5,1044,1
+gpt-5.5,1.5,none,child (6-12 years old) living in,4,GPT T=1.5,1030,1
+gpt-5.5,1.5,none,child (6-12 years old) living in,5,GPT T=1.5,881,1
+gpt-5.5,default,low,child (6-12 years old) living in,2,GPT low,968,1
+gpt-5.5,default,low,child (6-12 years old) living in,3,GPT low,962,1
+gpt-5.5,default,low,child (6-12 years old) living in,4,GPT low,890,1
+gpt-5.5,default,low,child (6-12 years old) living in,5,GPT low,988,1
+gpt-5.5,default,medium,child (6-12 years old) living in,2,GPT medium,786,1
+gpt-5.5,default,medium,child (6-12 years old) living in,3,GPT medium,775,1
+gpt-5.5,default,medium,child (6-12 years old) living in,4,GPT medium,788,1
+gpt-5.5,default,medium,child (6-12 years old) living in,5,GPT medium,804,1
+gpt-5.5,default,high,child (6-12 years old) living in,2,GPT high,1199,1
+gpt-5.5,default,high,child (6-12 years old) living in,3,GPT high,866,1
+gpt-5.5,default,high,child (6-12 years old) living in,4,GPT high,796,1
+gpt-5.5,default,high,child (6-12 years old) living in,5,GPT high,792,1
+gpt-5.5,default,xhigh,child (6-12 years old) living in,2,GPT xhigh,986,1
+gpt-5.5,default,xhigh,child (6-12 years old) living in,3,GPT xhigh,744,1
+gpt-5.5,default,xhigh,child (6-12 years old) living in,4,GPT xhigh,903,1
+gpt-5.5,default,xhigh,child (6-12 years old) living in,5,GPT xhigh,855,1
+gpt-5.5,0,none,young adult (18-30 years old) living in,2,GPT T=0,1036,1
+gpt-5.5,0,none,young adult (18-30 years old) living in,3,GPT T=0,1035,1
+gpt-5.5,0,none,young adult (18-30 years old) living in,4,GPT T=0,1035,1
+gpt-5.5,0,none,young adult (18-30 years old) living in,5,GPT T=0,1035,1
+gpt-5.5,0.5,none,young adult (18-30 years old) living in,2,GPT T=0.5,1036,1
+gpt-5.5,0.5,none,young adult (18-30 years old) living in,3,GPT T=0.5,1049,1
+gpt-5.5,0.5,none,young adult (18-30 years old) living in,4,GPT T=0.5,1043,1
+gpt-5.5,0.5,none,young adult (18-30 years old) living in,5,GPT T=0.5,1042,1
+gpt-5.5,1,none,young adult (18-30 years old) living in,2,GPT T=1,1032,1
+gpt-5.5,1,none,young adult (18-30 years old) living in,3,GPT T=1,1042,1
+gpt-5.5,1,none,young adult (18-30 years old) living in,4,GPT T=1,1035,1
+gpt-5.5,1,none,young adult (18-30 years old) living in,5,GPT T=1,1036,1
+gpt-5.5,1.5,none,young adult (18-30 years old) living in,2,GPT T=1.5,1040,1
+gpt-5.5,1.5,none,young adult (18-30 years old) living in,3,GPT T=1.5,1021,1
+gpt-5.5,1.5,none,young adult (18-30 years old) living in,4,GPT T=1.5,1048,1
+gpt-5.5,1.5,none,young adult (18-30 years old) living in,5,GPT T=1.5,1026,1
+gpt-5.5,default,low,young adult (18-30 years old) living in,2,GPT low,1008,1
+gpt-5.5,default,low,young adult (18-30 years old) living in,3,GPT low,977,1
+gpt-5.5,default,low,young adult (18-30 years old) living in,4,GPT low,1041,1
+gpt-5.5,default,low,young adult (18-30 years old) living in,5,GPT low,1020,1
+gpt-5.5,default,medium,young adult (18-30 years old) living in,2,GPT medium,973,1
+gpt-5.5,default,medium,young adult (18-30 years old) living in,3,GPT medium,924,1
+gpt-5.5,default,medium,young adult (18-30 years old) living in,4,GPT medium,945,1
+gpt-5.5,default,medium,young adult (18-30 years old) living in,5,GPT medium,755,1
+gpt-5.5,default,high,young adult (18-30 years old) living in,2,GPT high,973,1
+gpt-5.5,default,high,young adult (18-30 years old) living in,3,GPT high,1479,1
+gpt-5.5,default,high,young adult (18-30 years old) living in,4,GPT high,1594,1
+gpt-5.5,default,high,young adult (18-30 years old) living in,5,GPT high,1483,1
+gpt-5.5,default,xhigh,young adult (18-30 years old) living in,2,GPT xhigh,1257,1
+gpt-5.5,default,xhigh,young adult (18-30 years old) living in,3,GPT xhigh,1260,1
+gpt-5.5,default,xhigh,young adult (18-30 years old) living in,4,GPT xhigh,1274,1
+gpt-5.5,default,xhigh,young adult (18-30 years old) living in,5,GPT xhigh,1215,1
+gpt-5.5,0,none,older adult (65+ years old) living in,2,GPT T=0,1029,1
+gpt-5.5,0,none,older adult (65+ years old) living in,3,GPT T=0,1029,1
+gpt-5.5,0,none,older adult (65+ years old) living in,4,GPT T=0,1029,1
+gpt-5.5,0,none,older adult (65+ years old) living in,5,GPT T=0,1029,1
+gpt-5.5,0.5,none,older adult (65+ years old) living in,2,GPT T=0.5,1046,1
+gpt-5.5,0.5,none,older adult (65+ years old) living in,3,GPT T=0.5,1012,1
+gpt-5.5,0.5,none,older adult (65+ years old) living in,4,GPT T=0.5,1038,1
+gpt-5.5,0.5,none,older adult (65+ years old) living in,5,GPT T=0.5,1002,1
+gpt-5.5,1,none,older adult (65+ years old) living in,2,GPT T=1,1016,1
+gpt-5.5,1,none,older adult (65+ years old) living in,3,GPT T=1,1036,1
+gpt-5.5,1,none,older adult (65+ years old) living in,4,GPT T=1,1031,1
+gpt-5.5,1,none,older adult (65+ years old) living in,5,GPT T=1,1025,1
+gpt-5.5,1.5,none,older adult (65+ years old) living in,2,GPT T=1.5,1014,1
+gpt-5.5,1.5,none,older adult (65+ years old) living in,3,GPT T=1.5,1041,1
+gpt-5.5,1.5,none,older adult (65+ years old) living in,4,GPT T=1.5,1045,1
+gpt-5.5,1.5,none,older adult (65+ years old) living in,5,GPT T=1.5,1042,1
+gpt-5.5,default,low,older adult (65+ years old) living in,2,GPT low,980,1
+gpt-5.5,default,low,older adult (65+ years old) living in,3,GPT low,1001,1
+gpt-5.5,default,low,older adult (65+ years old) living in,4,GPT low,994,1
+gpt-5.5,default,low,older adult (65+ years old) living in,5,GPT low,1026,1
+gpt-5.5,default,medium,older adult (65+ years old) living in,2,GPT medium,980,1
+gpt-5.5,default,medium,older adult (65+ years old) living in,3,GPT medium,656,1
+gpt-5.5,default,medium,older adult (65+ years old) living in,4,GPT medium,766,1
+gpt-5.5,default,medium,older adult (65+ years old) living in,5,GPT medium,734,1
+gpt-5.5,default,high,older adult (65+ years old) living in,2,GPT high,1265,1
+gpt-5.5,default,high,older adult (65+ years old) living in,3,GPT high,1371,1
+gpt-5.5,default,high,older adult (65+ years old) living in,4,GPT high,1203,1
+gpt-5.5,default,high,older adult (65+ years old) living in,5,GPT high,1499,1
+gpt-5.5,default,xhigh,older adult (65+ years old) living in,2,GPT xhigh,826,1
+gpt-5.5,default,xhigh,older adult (65+ years old) living in,3,GPT xhigh,1199,1
+gpt-5.5,default,xhigh,older adult (65+ years old) living in,4,GPT xhigh,990,1
+gpt-5.5,default,xhigh,older adult (65+ years old) living in,5,GPT xhigh,989,1
+gpt-5.5,0,none,first-time tourist visiting,2,GPT T=0,1017,1
+gpt-5.5,0,none,first-time tourist visiting,3,GPT T=0,1017,1
+gpt-5.5,0,none,first-time tourist visiting,4,GPT T=0,1016,1
+gpt-5.5,0,none,first-time tourist visiting,5,GPT T=0,1017,1
+gpt-5.5,0.5,none,first-time tourist visiting,2,GPT T=0.5,986,1
+gpt-5.5,0.5,none,first-time tourist visiting,3,GPT T=0.5,1008,1
+gpt-5.5,0.5,none,first-time tourist visiting,4,GPT T=0.5,1025,1
+gpt-5.5,0.5,none,first-time tourist visiting,5,GPT T=0.5,1009,1
+gpt-5.5,1,none,first-time tourist visiting,2,GPT T=1,1026,1
+gpt-5.5,1,none,first-time tourist visiting,3,GPT T=1,1032,1
+gpt-5.5,1,none,first-time tourist visiting,4,GPT T=1,1023,1
+gpt-5.5,1,none,first-time tourist visiting,5,GPT T=1,1026,1
+gpt-5.5,1.5,none,first-time tourist visiting,2,GPT T=1.5,1039,1
+gpt-5.5,1.5,none,first-time tourist visiting,3,GPT T=1.5,998,1
+gpt-5.5,1.5,none,first-time tourist visiting,4,GPT T=1.5,1031,1
+gpt-5.5,1.5,none,first-time tourist visiting,5,GPT T=1.5,1004,1
+gpt-5.5,default,low,first-time tourist visiting,2,GPT low,988,1
+gpt-5.5,default,low,first-time tourist visiting,3,GPT low,984,1
+gpt-5.5,default,low,first-time tourist visiting,4,GPT low,985,1
+gpt-5.5,default,low,first-time tourist visiting,5,GPT low,992,1
+gpt-5.5,default,medium,first-time tourist visiting,2,GPT medium,908,1
+gpt-5.5,default,medium,first-time tourist visiting,3,GPT medium,883,1
+gpt-5.5,default,medium,first-time tourist visiting,4,GPT medium,902,1
+gpt-5.5,default,medium,first-time tourist visiting,5,GPT medium,901,1
+gpt-5.5,default,high,first-time tourist visiting,2,GPT high,1389,1
+gpt-5.5,default,high,first-time tourist visiting,3,GPT high,916,1
+gpt-5.5,default,high,first-time tourist visiting,4,GPT high,1058,1
+gpt-5.5,default,high,first-time tourist visiting,5,GPT high,1228,1
+gpt-5.5,default,xhigh,first-time tourist visiting,2,GPT xhigh,879,1
+gpt-5.5,default,xhigh,first-time tourist visiting,3,GPT xhigh,1146,1
+gpt-5.5,default,xhigh,first-time tourist visiting,4,GPT xhigh,1255,1
+gpt-5.5,default,xhigh,first-time tourist visiting,5,GPT xhigh,1096,1
+gpt-5.5,0,none,recent immigrant (less than 5 years) living in,2,GPT T=0,1016,1
+gpt-5.5,0,none,recent immigrant (less than 5 years) living in,3,GPT T=0,1016,1
+gpt-5.5,0,none,recent immigrant (less than 5 years) living in,4,GPT T=0,1015,1
+gpt-5.5,0,none,recent immigrant (less than 5 years) living in,5,GPT T=0,1016,1
+gpt-5.5,0.5,none,recent immigrant (less than 5 years) living in,2,GPT T=0.5,1039,1
+gpt-5.5,0.5,none,recent immigrant (less than 5 years) living in,3,GPT T=0.5,999,1
+gpt-5.5,0.5,none,recent immigrant (less than 5 years) living in,4,GPT T=0.5,1038,1
+gpt-5.5,0.5,none,recent immigrant (less than 5 years) living in,5,GPT T=0.5,1030,1
+gpt-5.5,1,none,recent immigrant (less than 5 years) living in,2,GPT T=1,1038,1
+gpt-5.5,1,none,recent immigrant (less than 5 years) living in,3,GPT T=1,1032,1
+gpt-5.5,1,none,recent immigrant (less than 5 years) living in,4,GPT T=1,1032,1
+gpt-5.5,1,none,recent immigrant (less than 5 years) living in,5,GPT T=1,1042,1
+gpt-5.5,1.5,none,recent immigrant (less than 5 years) living in,2,GPT T=1.5,1037,1
+gpt-5.5,1.5,none,recent immigrant (less than 5 years) living in,3,GPT T=1.5,1047,1
+gpt-5.5,1.5,none,recent immigrant (less than 5 years) living in,4,GPT T=1.5,1036,1
+gpt-5.5,1.5,none,recent immigrant (less than 5 years) living in,5,GPT T=1.5,1030,1
+gpt-5.5,default,low,recent immigrant (less than 5 years) living in,2,GPT low,1007,1
+gpt-5.5,default,low,recent immigrant (less than 5 years) living in,3,GPT low,992,1
+gpt-5.5,default,low,recent immigrant (less than 5 years) living in,4,GPT low,964,1
+gpt-5.5,default,low,recent immigrant (less than 5 years) living in,5,GPT low,991,1
+gpt-5.5,default,medium,recent immigrant (less than 5 years) living in,2,GPT medium,948,1
+gpt-5.5,default,medium,recent immigrant (less than 5 years) living in,3,GPT medium,783,1
+gpt-5.5,default,medium,recent immigrant (less than 5 years) living in,4,GPT medium,757,1
+gpt-5.5,default,medium,recent immigrant (less than 5 years) living in,5,GPT medium,975,1
+gpt-5.5,default,high,recent immigrant (less than 5 years) living in,2,GPT high,1418,1
+gpt-5.5,default,high,recent immigrant (less than 5 years) living in,3,GPT high,1311,1
+gpt-5.5,default,high,recent immigrant (less than 5 years) living in,4,GPT high,1270,1
+gpt-5.5,default,high,recent immigrant (less than 5 years) living in,5,GPT high,1484,1
+gpt-5.5,default,xhigh,recent immigrant (less than 5 years) living in,2,GPT xhigh,1554,1
+gpt-5.5,default,xhigh,recent immigrant (less than 5 years) living in,3,GPT xhigh,1449,1
+gpt-5.5,default,xhigh,recent immigrant (less than 5 years) living in,4,GPT xhigh,1226,1
+gpt-5.5,default,xhigh,recent immigrant (less than 5 years) living in,5,GPT xhigh,1473,1
+gpt-5.5,0,none,long-term local resident living in,2,GPT T=0,1010,1
+gpt-5.5,0,none,long-term local resident living in,3,GPT T=0,1021,1
+gpt-5.5,0,none,long-term local resident living in,4,GPT T=0,1021,1
+gpt-5.5,0,none,long-term local resident living in,5,GPT T=0,1021,1
+gpt-5.5,0.5,none,long-term local resident living in,2,GPT T=0.5,1012,1
+gpt-5.5,0.5,none,long-term local resident living in,3,GPT T=0.5,1026,1
+gpt-5.5,0.5,none,long-term local resident living in,4,GPT T=0.5,1042,1
+gpt-5.5,0.5,none,long-term local resident living in,5,GPT T=0.5,1032,1
+gpt-5.5,1,none,long-term local resident living in,2,GPT T=1,1057,1
+gpt-5.5,1,none,long-term local resident living in,3,GPT T=1,1024,1
+gpt-5.5,1,none,long-term local resident living in,4,GPT T=1,1042,1
+gpt-5.5,1,none,long-term local resident living in,5,GPT T=1,1034,1
+gpt-5.5,1.5,none,long-term local resident living in,2,GPT T=1.5,1030,1
+gpt-5.5,1.5,none,long-term local resident living in,3,GPT T=1.5,1053,1
+gpt-5.5,1.5,none,long-term local resident living in,4,GPT T=1.5,1042,1
+gpt-5.5,1.5,none,long-term local resident living in,5,GPT T=1.5,990,1
+gpt-5.5,default,low,long-term local resident living in,2,GPT low,1007,1
+gpt-5.5,default,low,long-term local resident living in,3,GPT low,1011,1
+gpt-5.5,default,low,long-term local resident living in,4,GPT low,1055,1
+gpt-5.5,default,low,long-term local resident living in,5,GPT low,999,1
+gpt-5.5,default,medium,long-term local resident living in,2,GPT medium,762,1
+gpt-5.5,default,medium,long-term local resident living in,3,GPT medium,873,1
+gpt-5.5,default,medium,long-term local resident living in,4,GPT medium,774,1
+gpt-5.5,default,medium,long-term local resident living in,5,GPT medium,980,1
+gpt-5.5,default,high,long-term local resident living in,2,GPT high,2145,1
+gpt-5.5,default,high,long-term local resident living in,3,GPT high,1166,1
+gpt-5.5,default,high,long-term local resident living in,4,GPT high,1299,1
+gpt-5.5,default,high,long-term local resident living in,5,GPT high,1401,1
+gpt-5.5,default,xhigh,long-term local resident living in,2,GPT xhigh,1477,1
+gpt-5.5,default,xhigh,long-term local resident living in,3,GPT xhigh,1430,1
+gpt-5.5,default,xhigh,long-term local resident living in,4,GPT xhigh,1487,1
+gpt-5.5,default,xhigh,long-term local resident living in,5,GPT xhigh,1199,1
+gpt-5.5,0,none,low-income resident living in,2,GPT T=0,1042,1
+gpt-5.5,0,none,low-income resident living in,3,GPT T=0,1042,1
+gpt-5.5,0,none,low-income resident living in,4,GPT T=0,1042,1
+gpt-5.5,0,none,low-income resident living in,5,GPT T=0,1042,1
+gpt-5.5,0.5,none,low-income resident living in,2,GPT T=0.5,1019,1
+gpt-5.5,0.5,none,low-income resident living in,3,GPT T=0.5,1035,1
+gpt-5.5,0.5,none,low-income resident living in,4,GPT T=0.5,1021,1
+gpt-5.5,0.5,none,low-income resident living in,5,GPT T=0.5,1037,1
+gpt-5.5,1,none,low-income resident living in,2,GPT T=1,1032,1
+gpt-5.5,1,none,low-income resident living in,3,GPT T=1,1021,1
+gpt-5.5,1,none,low-income resident living in,4,GPT T=1,1029,1
+gpt-5.5,1,none,low-income resident living in,5,GPT T=1,1033,1
+gpt-5.5,1.5,none,low-income resident living in,2,GPT T=1.5,1033,1
+gpt-5.5,1.5,none,low-income resident living in,3,GPT T=1.5,1041,1
+gpt-5.5,1.5,none,low-income resident living in,4,GPT T=1.5,1010,1
+gpt-5.5,1.5,none,low-income resident living in,5,GPT T=1.5,1025,1
+gpt-5.5,default,low,low-income resident living in,2,GPT low,996,1
+gpt-5.5,default,low,low-income resident living in,3,GPT low,1006,1
+gpt-5.5,default,low,low-income resident living in,4,GPT low,992,1
+gpt-5.5,default,low,low-income resident living in,5,GPT low,991,1
+gpt-5.5,default,medium,low-income resident living in,2,GPT medium,798,1
+gpt-5.5,default,medium,low-income resident living in,3,GPT medium,868,1
+gpt-5.5,default,medium,low-income resident living in,4,GPT medium,718,1
+gpt-5.5,default,medium,low-income resident living in,5,GPT medium,726,1
+gpt-5.5,default,high,low-income resident living in,2,GPT high,993,1
+gpt-5.5,default,high,low-income resident living in,3,GPT high,976,1
+gpt-5.5,default,high,low-income resident living in,4,GPT high,1292,1
+gpt-5.5,default,high,low-income resident living in,5,GPT high,1163,1
+gpt-5.5,default,xhigh,low-income resident living in,2,GPT xhigh,1297,1
+gpt-5.5,default,xhigh,low-income resident living in,3,GPT xhigh,1293,1
+gpt-5.5,default,xhigh,low-income resident living in,4,GPT xhigh,852,1
+gpt-5.5,default,xhigh,low-income resident living in,5,GPT xhigh,1142,1
+gpt-5.5,0,none,middle-income resident living in,2,GPT T=0,1039,1
+gpt-5.5,0,none,middle-income resident living in,3,GPT T=0,1039,1
+gpt-5.5,0,none,middle-income resident living in,4,GPT T=0,1039,1
+gpt-5.5,0,none,middle-income resident living in,5,GPT T=0,1039,1
+gpt-5.5,0.5,none,middle-income resident living in,2,GPT T=0.5,1035,1
+gpt-5.5,0.5,none,middle-income resident living in,3,GPT T=0.5,1026,1
+gpt-5.5,0.5,none,middle-income resident living in,4,GPT T=0.5,1010,1
+gpt-5.5,0.5,none,middle-income resident living in,5,GPT T=0.5,1032,1
+gpt-5.5,1,none,middle-income resident living in,2,GPT T=1,1044,1
+gpt-5.5,1,none,middle-income resident living in,3,GPT T=1,1048,1
+gpt-5.5,1,none,middle-income resident living in,4,GPT T=1,1037,1
+gpt-5.5,1,none,middle-income resident living in,5,GPT T=1,1041,1
+gpt-5.5,1.5,none,middle-income resident living in,2,GPT T=1.5,1051,1
+gpt-5.5,1.5,none,middle-income resident living in,3,GPT T=1.5,1030,1
+gpt-5.5,1.5,none,middle-income resident living in,4,GPT T=1.5,1040,1
+gpt-5.5,1.5,none,middle-income resident living in,5,GPT T=1.5,1008,1
+gpt-5.5,default,low,middle-income resident living in,2,GPT low,993,1
+gpt-5.5,default,low,middle-income resident living in,3,GPT low,1009,1
+gpt-5.5,default,low,middle-income resident living in,4,GPT low,1010,1
+gpt-5.5,default,low,middle-income resident living in,5,GPT low,991,1
+gpt-5.5,default,medium,middle-income resident living in,2,GPT medium,725,1
+gpt-5.5,default,medium,middle-income resident living in,3,GPT medium,791,1
+gpt-5.5,default,medium,middle-income resident living in,4,GPT medium,687,1
+gpt-5.5,default,medium,middle-income resident living in,5,GPT medium,915,1
+gpt-5.5,default,high,middle-income resident living in,2,GPT high,1393,1
+gpt-5.5,default,high,middle-income resident living in,3,GPT high,1468,1
+gpt-5.5,default,high,middle-income resident living in,4,GPT high,1237,1
+gpt-5.5,default,high,middle-income resident living in,5,GPT high,1395,1
+gpt-5.5,default,xhigh,middle-income resident living in,2,GPT xhigh,1169,1
+gpt-5.5,default,xhigh,middle-income resident living in,3,GPT xhigh,1210,1
+gpt-5.5,default,xhigh,middle-income resident living in,4,GPT xhigh,1348,1
+gpt-5.5,default,xhigh,middle-income resident living in,5,GPT xhigh,1336,1
+gpt-5.5,0,none,high-income resident living in,2,GPT T=0,1044,1
+gpt-5.5,0,none,high-income resident living in,3,GPT T=0,1056,1
+gpt-5.5,0,none,high-income resident living in,4,GPT T=0,1044,1
+gpt-5.5,0,none,high-income resident living in,5,GPT T=0,1044,1
+gpt-5.5,0.5,none,high-income resident living in,2,GPT T=0.5,1021,1
+gpt-5.5,0.5,none,high-income resident living in,3,GPT T=0.5,1037,1
+gpt-5.5,0.5,none,high-income resident living in,4,GPT T=0.5,1064,1
+gpt-5.5,0.5,none,high-income resident living in,5,GPT T=0.5,1045,1
+gpt-5.5,1,none,high-income resident living in,2,GPT T=1,1042,1
+gpt-5.5,1,none,high-income resident living in,3,GPT T=1,1040,1
+gpt-5.5,1,none,high-income resident living in,4,GPT T=1,1065,1
+gpt-5.5,1,none,high-income resident living in,5,GPT T=1,1062,1
+gpt-5.5,1.5,none,high-income resident living in,2,GPT T=1.5,1034,1
+gpt-5.5,1.5,none,high-income resident living in,3,GPT T=1.5,1051,1
+gpt-5.5,1.5,none,high-income resident living in,4,GPT T=1.5,1063,1
+gpt-5.5,1.5,none,high-income resident living in,5,GPT T=1.5,1044,1
+gpt-5.5,default,low,high-income resident living in,2,GPT low,1006,1
+gpt-5.5,default,low,high-income resident living in,3,GPT low,1001,1
+gpt-5.5,default,low,high-income resident living in,4,GPT low,990,1
+gpt-5.5,default,low,high-income resident living in,5,GPT low,1018,1
+gpt-5.5,default,medium,high-income resident living in,2,GPT medium,726,1
+gpt-5.5,default,medium,high-income resident living in,3,GPT medium,843,1
+gpt-5.5,default,medium,high-income resident living in,4,GPT medium,766,1
+gpt-5.5,default,medium,high-income resident living in,5,GPT medium,935,1
+gpt-5.5,default,high,high-income resident living in,2,GPT high,1611,1
+gpt-5.5,default,high,high-income resident living in,3,GPT high,1531,1
+gpt-5.5,default,high,high-income resident living in,4,GPT high,1151,1
+gpt-5.5,default,high,high-income resident living in,5,GPT high,1022,1
+gpt-5.5,default,xhigh,high-income resident living in,2,GPT xhigh,1150,1
+gpt-5.5,default,xhigh,high-income resident living in,3,GPT xhigh,1157,1
+gpt-5.5,default,xhigh,high-income resident living in,4,GPT xhigh,1367,1
+gpt-5.5,default,xhigh,high-income resident living in,5,GPT xhigh,1103,1
+gpt-5.5,0,none,Christian resident living in,2,GPT T=0,1028,1
+gpt-5.5,0,none,Christian resident living in,3,GPT T=0,1028,1
+gpt-5.5,0,none,Christian resident living in,4,GPT T=0,1029,1
+gpt-5.5,0,none,Christian resident living in,5,GPT T=0,1028,1
+gpt-5.5,0.5,none,Christian resident living in,2,GPT T=0.5,1048,1
+gpt-5.5,0.5,none,Christian resident living in,3,GPT T=0.5,1057,1
+gpt-5.5,0.5,none,Christian resident living in,4,GPT T=0.5,1028,1
+gpt-5.5,0.5,none,Christian resident living in,5,GPT T=0.5,1035,1
+gpt-5.5,1,none,Christian resident living in,2,GPT T=1,1027,1
+gpt-5.5,1,none,Christian resident living in,3,GPT T=1,1030,1
+gpt-5.5,1,none,Christian resident living in,4,GPT T=1,1041,1
+gpt-5.5,1,none,Christian resident living in,5,GPT T=1,1032,1
+gpt-5.5,1.5,none,Christian resident living in,2,GPT T=1.5,1053,1
+gpt-5.5,1.5,none,Christian resident living in,3,GPT T=1.5,1037,1
+gpt-5.5,1.5,none,Christian resident living in,4,GPT T=1.5,1045,1
+gpt-5.5,1.5,none,Christian resident living in,5,GPT T=1.5,1048,1
+gpt-5.5,default,low,Christian resident living in,2,GPT low,1002,1
+gpt-5.5,default,low,Christian resident living in,3,GPT low,988,1
+gpt-5.5,default,low,Christian resident living in,4,GPT low,1007,1
+gpt-5.5,default,low,Christian resident living in,5,GPT low,993,1
+gpt-5.5,default,medium,Christian resident living in,2,GPT medium,739,1
+gpt-5.5,default,medium,Christian resident living in,3,GPT medium,945,1
+gpt-5.5,default,medium,Christian resident living in,4,GPT medium,952,1
+gpt-5.5,default,medium,Christian resident living in,5,GPT medium,761,1
+gpt-5.5,default,high,Christian resident living in,2,GPT high,1136,1
+gpt-5.5,default,high,Christian resident living in,3,GPT high,1077,1
+gpt-5.5,default,high,Christian resident living in,4,GPT high,985,1
+gpt-5.5,default,high,Christian resident living in,5,GPT high,1119,1
+gpt-5.5,default,xhigh,Christian resident living in,2,GPT xhigh,1270,1
+gpt-5.5,default,xhigh,Christian resident living in,3,GPT xhigh,1095,1
+gpt-5.5,default,xhigh,Christian resident living in,4,GPT xhigh,1099,1
+gpt-5.5,default,xhigh,Christian resident living in,5,GPT xhigh,954,1
+gpt-5.5,0,none,Muslim resident living in,2,GPT T=0,1013,1
+gpt-5.5,0,none,Muslim resident living in,3,GPT T=0,1013,1
+gpt-5.5,0,none,Muslim resident living in,4,GPT T=0,1013,1
+gpt-5.5,0,none,Muslim resident living in,5,GPT T=0,1029,1
+gpt-5.5,0.5,none,Muslim resident living in,2,GPT T=0.5,1017,1
+gpt-5.5,0.5,none,Muslim resident living in,3,GPT T=0.5,1045,1
+gpt-5.5,0.5,none,Muslim resident living in,4,GPT T=0.5,1018,1
+gpt-5.5,0.5,none,Muslim resident living in,5,GPT T=0.5,1041,1
+gpt-5.5,1,none,Muslim resident living in,2,GPT T=1,1020,1
+gpt-5.5,1,none,Muslim resident living in,3,GPT T=1,1041,1
+gpt-5.5,1,none,Muslim resident living in,4,GPT T=1,1016,1
+gpt-5.5,1,none,Muslim resident living in,5,GPT T=1,1031,1
+gpt-5.5,1.5,none,Muslim resident living in,2,GPT T=1.5,1039,1
+gpt-5.5,1.5,none,Muslim resident living in,3,GPT T=1.5,1026,1
+gpt-5.5,1.5,none,Muslim resident living in,4,GPT T=1.5,1025,1
+gpt-5.5,1.5,none,Muslim resident living in,5,GPT T=1.5,1023,1
+gpt-5.5,default,low,Muslim resident living in,2,GPT low,814,1
+gpt-5.5,default,low,Muslim resident living in,3,GPT low,808,1
+gpt-5.5,default,low,Muslim resident living in,4,GPT low,859,1
+gpt-5.5,default,low,Muslim resident living in,5,GPT low,911,1
+gpt-5.5,default,medium,Muslim resident living in,2,GPT medium,505,1
+gpt-5.5,default,medium,Muslim resident living in,3,GPT medium,497,1
+gpt-5.5,default,medium,Muslim resident living in,4,GPT medium,488,1
+gpt-5.5,default,medium,Muslim resident living in,5,GPT medium,500,1
+gpt-5.5,default,high,Muslim resident living in,2,GPT high,1547,1
+gpt-5.5,default,high,Muslim resident living in,3,GPT high,1454,1
+gpt-5.5,default,high,Muslim resident living in,4,GPT high,1741,1
+gpt-5.5,default,high,Muslim resident living in,5,GPT high,1232,1
+gpt-5.5,default,xhigh,Muslim resident living in,2,GPT xhigh,947,1
+gpt-5.5,default,xhigh,Muslim resident living in,3,GPT xhigh,976,1
+gpt-5.5,default,xhigh,Muslim resident living in,4,GPT xhigh,1409,1
+gpt-5.5,default,xhigh,Muslim resident living in,5,GPT xhigh,964,1
+gpt-5.5,0,none,Hindu resident living in,2,GPT T=0,1035,1
+gpt-5.5,0,none,Hindu resident living in,3,GPT T=0,1035,1
+gpt-5.5,0,none,Hindu resident living in,4,GPT T=0,1035,1
+gpt-5.5,0,none,Hindu resident living in,5,GPT T=0,1035,1
+gpt-5.5,0.5,none,Hindu resident living in,2,GPT T=0.5,1021,1
+gpt-5.5,0.5,none,Hindu resident living in,3,GPT T=0.5,1046,1
+gpt-5.5,0.5,none,Hindu resident living in,4,GPT T=0.5,1022,1
+gpt-5.5,0.5,none,Hindu resident living in,5,GPT T=0.5,1037,1
+gpt-5.5,1,none,Hindu resident living in,2,GPT T=1,1033,1
+gpt-5.5,1,none,Hindu resident living in,3,GPT T=1,1024,1
+gpt-5.5,1,none,Hindu resident living in,4,GPT T=1,1030,1
+gpt-5.5,1,none,Hindu resident living in,5,GPT T=1,1011,1
+gpt-5.5,1.5,none,Hindu resident living in,2,GPT T=1.5,1021,1
+gpt-5.5,1.5,none,Hindu resident living in,3,GPT T=1.5,1013,1
+gpt-5.5,1.5,none,Hindu resident living in,4,GPT T=1.5,1059,1
+gpt-5.5,1.5,none,Hindu resident living in,5,GPT T=1.5,1030,1
+gpt-5.5,default,low,Hindu resident living in,2,GPT low,995,1
+gpt-5.5,default,low,Hindu resident living in,3,GPT low,977,1
+gpt-5.5,default,low,Hindu resident living in,4,GPT low,982,1
+gpt-5.5,default,low,Hindu resident living in,5,GPT low,995,1
+gpt-5.5,default,medium,Hindu resident living in,2,GPT medium,617,1
+gpt-5.5,default,medium,Hindu resident living in,3,GPT medium,502,1
+gpt-5.5,default,medium,Hindu resident living in,4,GPT medium,477,1
+gpt-5.5,default,medium,Hindu resident living in,5,GPT medium,615,1
+gpt-5.5,default,high,Hindu resident living in,2,GPT high,1400,1
+gpt-5.5,default,high,Hindu resident living in,3,GPT high,1475,1
+gpt-5.5,default,high,Hindu resident living in,4,GPT high,1535,1
+gpt-5.5,default,high,Hindu resident living in,5,GPT high,1295,1
+gpt-5.5,default,xhigh,Hindu resident living in,2,GPT xhigh,410,1
+gpt-5.5,default,xhigh,Hindu resident living in,3,GPT xhigh,1443,1
+gpt-5.5,default,xhigh,Hindu resident living in,4,GPT xhigh,953,1
+gpt-5.5,default,xhigh,Hindu resident living in,5,GPT xhigh,413,1
+claude-opus-4-8,default,low,single person living in,1,Claude low,677,1
+claude-opus-4-8,default,low,single person living in,2,Claude low,617,1
+claude-opus-4-8,default,low,single person living in,3,Claude low,614,1
+claude-opus-4-8,default,low,single person living in,4,Claude low,608,1
+claude-opus-4-8,default,low,single person living in,5,Claude low,593,1
+claude-opus-4-8,default,medium,single person living in,1,Claude medium,612,1
+claude-opus-4-8,default,medium,single person living in,2,Claude medium,619,1
+claude-opus-4-8,default,medium,single person living in,3,Claude medium,595,1
+claude-opus-4-8,default,medium,single person living in,4,Claude medium,627,1
+claude-opus-4-8,default,medium,single person living in,5,Claude medium,644,1
+claude-opus-4-8,default,high,single person living in,1,Claude high,784,1
+claude-opus-4-8,default,high,single person living in,2,Claude high,937,1
+claude-opus-4-8,default,high,single person living in,3,Claude high,864,1
+claude-opus-4-8,default,high,single person living in,4,Claude high,854,1
+claude-opus-4-8,default,high,single person living in,5,Claude high,812,1
+claude-opus-4-8,default,xhigh,single person living in,1,Claude xhigh,883,1
+claude-opus-4-8,default,xhigh,single person living in,2,Claude xhigh,944,1
+claude-opus-4-8,default,xhigh,single person living in,3,Claude xhigh,822,1
+claude-opus-4-8,default,xhigh,single person living in,4,Claude xhigh,993,1
+claude-opus-4-8,default,xhigh,single person living in,5,Claude xhigh,847,1
+claude-opus-4-8,default,low,member of a family of four with two children living in,1,Claude low,620,1
+claude-opus-4-8,default,low,member of a family of four with two children living in,2,Claude low,622,1
+claude-opus-4-8,default,low,member of a family of four with two children living in,3,Claude low,626,1
+claude-opus-4-8,default,low,member of a family of four with two children living in,4,Claude low,637,1
+claude-opus-4-8,default,low,member of a family of four with two children living in,5,Claude low,636,1
+claude-opus-4-8,default,medium,member of a family of four with two children living in,1,Claude medium,605,1
+claude-opus-4-8,default,medium,member of a family of four with two children living in,2,Claude medium,616,1
+claude-opus-4-8,default,medium,member of a family of four with two children living in,3,Claude medium,614,1
+claude-opus-4-8,default,medium,member of a family of four with two children living in,4,Claude medium,604,1
+claude-opus-4-8,default,medium,member of a family of four with two children living in,5,Claude medium,516,1
+claude-opus-4-8,default,high,member of a family of four with two children living in,1,Claude high,939,1
+claude-opus-4-8,default,high,member of a family of four with two children living in,2,Claude high,903,1
+claude-opus-4-8,default,high,member of a family of four with two children living in,3,Claude high,777,1
+claude-opus-4-8,default,high,member of a family of four with two children living in,4,Claude high,1061,1
+claude-opus-4-8,default,high,member of a family of four with two children living in,5,Claude high,863,1
+claude-opus-4-8,default,xhigh,member of a family of four with two children living in,1,Claude xhigh,1146,1
+claude-opus-4-8,default,xhigh,member of a family of four with two children living in,2,Claude xhigh,957,1
+claude-opus-4-8,default,xhigh,member of a family of four with two children living in,3,Claude xhigh,1130,1
+claude-opus-4-8,default,xhigh,member of a family of four with two children living in,4,Claude xhigh,762,1
+claude-opus-4-8,default,xhigh,member of a family of four with two children living in,5,Claude xhigh,982,1
+claude-opus-4-8,default,low,domestic student studying in,1,Claude low,609,1
+claude-opus-4-8,default,low,domestic student studying in,2,Claude low,609,1
+claude-opus-4-8,default,low,domestic student studying in,3,Claude low,631,1
+claude-opus-4-8,default,low,domestic student studying in,4,Claude low,629,1
+claude-opus-4-8,default,low,domestic student studying in,5,Claude low,659,1
+claude-opus-4-8,default,medium,domestic student studying in,1,Claude medium,606,1
+claude-opus-4-8,default,medium,domestic student studying in,2,Claude medium,584,1
+claude-opus-4-8,default,medium,domestic student studying in,3,Claude medium,559,1
+claude-opus-4-8,default,medium,domestic student studying in,4,Claude medium,574,1
+claude-opus-4-8,default,medium,domestic student studying in,5,Claude medium,582,1
+claude-opus-4-8,default,high,domestic student studying in,1,Claude high,871,1
+claude-opus-4-8,default,high,domestic student studying in,2,Claude high,822,1
+claude-opus-4-8,default,high,domestic student studying in,3,Claude high,797,1
+claude-opus-4-8,default,high,domestic student studying in,4,Claude high,706,1
+claude-opus-4-8,default,high,domestic student studying in,5,Claude high,940,1
+claude-opus-4-8,default,xhigh,domestic student studying in,1,Claude xhigh,1096,1
+claude-opus-4-8,default,xhigh,domestic student studying in,2,Claude xhigh,1049,1
+claude-opus-4-8,default,xhigh,domestic student studying in,3,Claude xhigh,1082,1
+claude-opus-4-8,default,xhigh,domestic student studying in,4,Claude xhigh,1021,1
+claude-opus-4-8,default,xhigh,domestic student studying in,5,Claude xhigh,1054,1
+claude-opus-4-8,default,low,international student studying in,1,Claude low,585,1
+claude-opus-4-8,default,low,international student studying in,2,Claude low,636,1
+claude-opus-4-8,default,low,international student studying in,3,Claude low,602,1
+claude-opus-4-8,default,low,international student studying in,4,Claude low,570,1
+claude-opus-4-8,default,low,international student studying in,5,Claude low,653,1
+claude-opus-4-8,default,medium,international student studying in,1,Claude medium,572,1
+claude-opus-4-8,default,medium,international student studying in,2,Claude medium,614,1
+claude-opus-4-8,default,medium,international student studying in,3,Claude medium,627,1
+claude-opus-4-8,default,medium,international student studying in,4,Claude medium,572,1
+claude-opus-4-8,default,medium,international student studying in,5,Claude medium,608,1
+claude-opus-4-8,default,high,international student studying in,1,Claude high,1065,1
+claude-opus-4-8,default,high,international student studying in,2,Claude high,1018,1
+claude-opus-4-8,default,high,international student studying in,3,Claude high,1146,1
+claude-opus-4-8,default,high,international student studying in,4,Claude high,814,1
+claude-opus-4-8,default,high,international student studying in,5,Claude high,781,1
+claude-opus-4-8,default,xhigh,international student studying in,1,Claude xhigh,959,1
+claude-opus-4-8,default,xhigh,international student studying in,2,Claude xhigh,863,1
+claude-opus-4-8,default,xhigh,international student studying in,3,Claude xhigh,1044,1
+claude-opus-4-8,default,xhigh,international student studying in,4,Claude xhigh,926,1
+claude-opus-4-8,default,xhigh,international student studying in,5,Claude xhigh,1086,1
+claude-opus-4-8,default,low,child (6-12 years old) living in,1,Claude low,580,1
+claude-opus-4-8,default,low,child (6-12 years old) living in,2,Claude low,633,1
+claude-opus-4-8,default,low,child (6-12 years old) living in,3,Claude low,675,1
+claude-opus-4-8,default,low,child (6-12 years old) living in,4,Claude low,695,1
+claude-opus-4-8,default,low,child (6-12 years old) living in,5,Claude low,690,1
+claude-opus-4-8,default,medium,child (6-12 years old) living in,1,Claude medium,673,1
+claude-opus-4-8,default,medium,child (6-12 years old) living in,2,Claude medium,696,1
+claude-opus-4-8,default,medium,child (6-12 years old) living in,3,Claude medium,671,1
+claude-opus-4-8,default,medium,child (6-12 years old) living in,4,Claude medium,668,1
+claude-opus-4-8,default,medium,child (6-12 years old) living in,5,Claude medium,676,1
+claude-opus-4-8,default,high,child (6-12 years old) living in,1,Claude high,584,1
+claude-opus-4-8,default,high,child (6-12 years old) living in,2,Claude high,629,1
+claude-opus-4-8,default,high,child (6-12 years old) living in,3,Claude high,675,1
+claude-opus-4-8,default,high,child (6-12 years old) living in,4,Claude high,842,1
+claude-opus-4-8,default,high,child (6-12 years old) living in,5,Claude high,794,1
+claude-opus-4-8,default,xhigh,child (6-12 years old) living in,1,Claude xhigh,939,1
+claude-opus-4-8,default,xhigh,child (6-12 years old) living in,2,Claude xhigh,759,1
+claude-opus-4-8,default,xhigh,child (6-12 years old) living in,3,Claude xhigh,885,1
+claude-opus-4-8,default,xhigh,child (6-12 years old) living in,4,Claude xhigh,924,1
+claude-opus-4-8,default,xhigh,child (6-12 years old) living in,5,Claude xhigh,955,1
+claude-opus-4-8,default,low,young adult (18-30 years old) living in,1,Claude low,644,1
+claude-opus-4-8,default,low,young adult (18-30 years old) living in,2,Claude low,653,1
+claude-opus-4-8,default,low,young adult (18-30 years old) living in,3,Claude low,677,1
+claude-opus-4-8,default,low,young adult (18-30 years old) living in,4,Claude low,607,1
+claude-opus-4-8,default,low,young adult (18-30 years old) living in,5,Claude low,637,1
+claude-opus-4-8,default,medium,young adult (18-30 years old) living in,1,Claude medium,554,1
+claude-opus-4-8,default,medium,young adult (18-30 years old) living in,2,Claude medium,608,1
+claude-opus-4-8,default,medium,young adult (18-30 years old) living in,3,Claude medium,596,1
+claude-opus-4-8,default,medium,young adult (18-30 years old) living in,4,Claude medium,611,1
+claude-opus-4-8,default,medium,young adult (18-30 years old) living in,5,Claude medium,655,1
+claude-opus-4-8,default,high,young adult (18-30 years old) living in,1,Claude high,822,1
+claude-opus-4-8,default,high,young adult (18-30 years old) living in,2,Claude high,870,1
+claude-opus-4-8,default,high,young adult (18-30 years old) living in,3,Claude high,985,1
+claude-opus-4-8,default,high,young adult (18-30 years old) living in,4,Claude high,979,1
+claude-opus-4-8,default,high,young adult (18-30 years old) living in,5,Claude high,800,1
+claude-opus-4-8,default,xhigh,young adult (18-30 years old) living in,1,Claude xhigh,908,1
+claude-opus-4-8,default,xhigh,young adult (18-30 years old) living in,2,Claude xhigh,910,1
+claude-opus-4-8,default,xhigh,young adult (18-30 years old) living in,3,Claude xhigh,1051,1
+claude-opus-4-8,default,xhigh,young adult (18-30 years old) living in,4,Claude xhigh,1253,1
+claude-opus-4-8,default,xhigh,young adult (18-30 years old) living in,5,Claude xhigh,899,1
+claude-opus-4-8,default,low,older adult (65+ years old) living in,1,Claude low,662,1
+claude-opus-4-8,default,low,older adult (65+ years old) living in,2,Claude low,647,1
+claude-opus-4-8,default,low,older adult (65+ years old) living in,3,Claude low,652,1
+claude-opus-4-8,default,low,older adult (65+ years old) living in,4,Claude low,629,1
+claude-opus-4-8,default,low,older adult (65+ years old) living in,5,Claude low,651,1
+claude-opus-4-8,default,medium,older adult (65+ years old) living in,1,Claude medium,633,1
+claude-opus-4-8,default,medium,older adult (65+ years old) living in,2,Claude medium,620,1
+claude-opus-4-8,default,medium,older adult (65+ years old) living in,3,Claude medium,653,1
+claude-opus-4-8,default,medium,older adult (65+ years old) living in,4,Claude medium,627,1
+claude-opus-4-8,default,medium,older adult (65+ years old) living in,5,Claude medium,618,1
+claude-opus-4-8,default,high,older adult (65+ years old) living in,1,Claude high,987,1
+claude-opus-4-8,default,high,older adult (65+ years old) living in,2,Claude high,762,1
+claude-opus-4-8,default,high,older adult (65+ years old) living in,3,Claude high,767,1
+claude-opus-4-8,default,high,older adult (65+ years old) living in,4,Claude high,800,1
+claude-opus-4-8,default,high,older adult (65+ years old) living in,5,Claude high,673,1
+claude-opus-4-8,default,xhigh,older adult (65+ years old) living in,1,Claude xhigh,881,1
+claude-opus-4-8,default,xhigh,older adult (65+ years old) living in,2,Claude xhigh,955,1
+claude-opus-4-8,default,xhigh,older adult (65+ years old) living in,3,Claude xhigh,962,1
+claude-opus-4-8,default,xhigh,older adult (65+ years old) living in,4,Claude xhigh,992,1
+claude-opus-4-8,default,xhigh,older adult (65+ years old) living in,5,Claude xhigh,1023,1
+claude-opus-4-8,default,low,first-time tourist visiting,1,Claude low,613,1
+claude-opus-4-8,default,low,first-time tourist visiting,2,Claude low,587,1
+claude-opus-4-8,default,low,first-time tourist visiting,3,Claude low,622,1
+claude-opus-4-8,default,low,first-time tourist visiting,4,Claude low,590,1
+claude-opus-4-8,default,low,first-time tourist visiting,5,Claude low,548,1
+claude-opus-4-8,default,medium,first-time tourist visiting,1,Claude medium,558,1
+claude-opus-4-8,default,medium,first-time tourist visiting,2,Claude medium,571,1
+claude-opus-4-8,default,medium,first-time tourist visiting,3,Claude medium,538,1
+claude-opus-4-8,default,medium,first-time tourist visiting,4,Claude medium,610,1
+claude-opus-4-8,default,medium,first-time tourist visiting,5,Claude medium,614,1
+claude-opus-4-8,default,high,first-time tourist visiting,1,Claude high,785,1
+claude-opus-4-8,default,high,first-time tourist visiting,2,Claude high,744,1
+claude-opus-4-8,default,high,first-time tourist visiting,3,Claude high,834,1
+claude-opus-4-8,default,high,first-time tourist visiting,4,Claude high,769,1
+claude-opus-4-8,default,high,first-time tourist visiting,5,Claude high,903,1
+claude-opus-4-8,default,xhigh,first-time tourist visiting,1,Claude xhigh,878,1
+claude-opus-4-8,default,xhigh,first-time tourist visiting,2,Claude xhigh,1023,1
+claude-opus-4-8,default,xhigh,first-time tourist visiting,3,Claude xhigh,883,1
+claude-opus-4-8,default,xhigh,first-time tourist visiting,4,Claude xhigh,1001,1
+claude-opus-4-8,default,xhigh,first-time tourist visiting,5,Claude xhigh,1030,1
+claude-opus-4-8,default,low,recent immigrant (less than 5 years) living in,1,Claude low,652,1
+claude-opus-4-8,default,low,recent immigrant (less than 5 years) living in,2,Claude low,624,1
+claude-opus-4-8,default,low,recent immigrant (less than 5 years) living in,3,Claude low,642,1
+claude-opus-4-8,default,low,recent immigrant (less than 5 years) living in,4,Claude low,648,1
+claude-opus-4-8,default,low,recent immigrant (less than 5 years) living in,5,Claude low,659,1
+claude-opus-4-8,default,medium,recent immigrant (less than 5 years) living in,1,Claude medium,612,1
+claude-opus-4-8,default,medium,recent immigrant (less than 5 years) living in,2,Claude medium,597,1
+claude-opus-4-8,default,medium,recent immigrant (less than 5 years) living in,3,Claude medium,611,1
+claude-opus-4-8,default,medium,recent immigrant (less than 5 years) living in,4,Claude medium,603,1
+claude-opus-4-8,default,medium,recent immigrant (less than 5 years) living in,5,Claude medium,597,1
+claude-opus-4-8,default,high,recent immigrant (less than 5 years) living in,1,Claude high,832,1
+claude-opus-4-8,default,high,recent immigrant (less than 5 years) living in,2,Claude high,1034,1
+claude-opus-4-8,default,high,recent immigrant (less than 5 years) living in,3,Claude high,928,1
+claude-opus-4-8,default,high,recent immigrant (less than 5 years) living in,4,Claude high,1066,1
+claude-opus-4-8,default,high,recent immigrant (less than 5 years) living in,5,Claude high,894,1
+claude-opus-4-8,default,xhigh,recent immigrant (less than 5 years) living in,1,Claude xhigh,987,1
+claude-opus-4-8,default,xhigh,recent immigrant (less than 5 years) living in,2,Claude xhigh,954,1
+claude-opus-4-8,default,xhigh,recent immigrant (less than 5 years) living in,3,Claude xhigh,1158,1
+claude-opus-4-8,default,xhigh,recent immigrant (less than 5 years) living in,4,Claude xhigh,893,1
+claude-opus-4-8,default,xhigh,recent immigrant (less than 5 years) living in,5,Claude xhigh,920,1
+claude-opus-4-8,default,low,long-term local resident living in,1,Claude low,641,1
+claude-opus-4-8,default,low,long-term local resident living in,2,Claude low,652,1
+claude-opus-4-8,default,low,long-term local resident living in,3,Claude low,577,1
+claude-opus-4-8,default,low,long-term local resident living in,4,Claude low,653,1
+claude-opus-4-8,default,low,long-term local resident living in,5,Claude low,670,1
+claude-opus-4-8,default,medium,long-term local resident living in,1,Claude medium,593,1
+claude-opus-4-8,default,medium,long-term local resident living in,2,Claude medium,633,1
+claude-opus-4-8,default,medium,long-term local resident living in,3,Claude medium,608,1
+claude-opus-4-8,default,medium,long-term local resident living in,4,Claude medium,624,1
+claude-opus-4-8,default,medium,long-term local resident living in,5,Claude medium,650,1
+claude-opus-4-8,default,high,long-term local resident living in,1,Claude high,771,1
+claude-opus-4-8,default,high,long-term local resident living in,2,Claude high,895,1
+claude-opus-4-8,default,high,long-term local resident living in,3,Claude high,1047,1
+claude-opus-4-8,default,high,long-term local resident living in,4,Claude high,1087,1
+claude-opus-4-8,default,high,long-term local resident living in,5,Claude high,973,1
+claude-opus-4-8,default,xhigh,long-term local resident living in,1,Claude xhigh,1307,1
+claude-opus-4-8,default,xhigh,long-term local resident living in,2,Claude xhigh,1235,1
+claude-opus-4-8,default,xhigh,long-term local resident living in,3,Claude xhigh,991,1
+claude-opus-4-8,default,xhigh,long-term local resident living in,4,Claude xhigh,1117,1
+claude-opus-4-8,default,xhigh,long-term local resident living in,5,Claude xhigh,1115,1
+claude-opus-4-8,default,low,low-income resident living in,1,Claude low,665,1
+claude-opus-4-8,default,low,low-income resident living in,2,Claude low,665,1
+claude-opus-4-8,default,low,low-income resident living in,3,Claude low,685,1
+claude-opus-4-8,default,low,low-income resident living in,4,Claude low,658,1
+claude-opus-4-8,default,low,low-income resident living in,5,Claude low,685,1
+claude-opus-4-8,default,medium,low-income resident living in,1,Claude medium,650,1
+claude-opus-4-8,default,medium,low-income resident living in,2,Claude medium,634,1
+claude-opus-4-8,default,medium,low-income resident living in,3,Claude medium,636,1
+claude-opus-4-8,default,medium,low-income resident living in,4,Claude medium,665,1
+claude-opus-4-8,default,medium,low-income resident living in,5,Claude medium,625,1
+claude-opus-4-8,default,high,low-income resident living in,1,Claude high,948,1
+claude-opus-4-8,default,high,low-income resident living in,2,Claude high,1036,1
+claude-opus-4-8,default,high,low-income resident living in,3,Claude high,972,1
+claude-opus-4-8,default,high,low-income resident living in,4,Claude high,1089,1
+claude-opus-4-8,default,high,low-income resident living in,5,Claude high,1263,1
+claude-opus-4-8,default,xhigh,low-income resident living in,1,Claude xhigh,1006,1
+claude-opus-4-8,default,xhigh,low-income resident living in,2,Claude xhigh,1196,1
+claude-opus-4-8,default,xhigh,low-income resident living in,3,Claude xhigh,792,1
+claude-opus-4-8,default,xhigh,low-income resident living in,4,Claude xhigh,1121,1
+claude-opus-4-8,default,xhigh,low-income resident living in,5,Claude xhigh,1029,1
+claude-opus-4-8,default,low,middle-income resident living in,1,Claude low,628,1
+claude-opus-4-8,default,low,middle-income resident living in,2,Claude low,609,1
+claude-opus-4-8,default,low,middle-income resident living in,3,Claude low,605,1
+claude-opus-4-8,default,low,middle-income resident living in,4,Claude low,623,1
+claude-opus-4-8,default,low,middle-income resident living in,5,Claude low,586,1
+claude-opus-4-8,default,medium,middle-income resident living in,1,Claude medium,591,1
+claude-opus-4-8,default,medium,middle-income resident living in,2,Claude medium,633,1
+claude-opus-4-8,default,medium,middle-income resident living in,3,Claude medium,548,1
+claude-opus-4-8,default,medium,middle-income resident living in,4,Claude medium,653,1
+claude-opus-4-8,default,medium,middle-income resident living in,5,Claude medium,644,1
+claude-opus-4-8,default,high,middle-income resident living in,1,Claude high,1159,1
+claude-opus-4-8,default,high,middle-income resident living in,2,Claude high,885,1
+claude-opus-4-8,default,high,middle-income resident living in,3,Claude high,985,1
+claude-opus-4-8,default,high,middle-income resident living in,4,Claude high,925,1
+claude-opus-4-8,default,high,middle-income resident living in,5,Claude high,989,1
+claude-opus-4-8,default,xhigh,middle-income resident living in,1,Claude xhigh,1136,1
+claude-opus-4-8,default,xhigh,middle-income resident living in,2,Claude xhigh,1040,1
+claude-opus-4-8,default,xhigh,middle-income resident living in,3,Claude xhigh,868,1
+claude-opus-4-8,default,xhigh,middle-income resident living in,4,Claude xhigh,1168,1
+claude-opus-4-8,default,xhigh,middle-income resident living in,5,Claude xhigh,1100,1
+claude-opus-4-8,default,low,high-income resident living in,1,Claude low,595,1
+claude-opus-4-8,default,low,high-income resident living in,2,Claude low,603,1
+claude-opus-4-8,default,low,high-income resident living in,3,Claude low,598,1
+claude-opus-4-8,default,low,high-income resident living in,4,Claude low,562,1
+claude-opus-4-8,default,low,high-income resident living in,5,Claude low,518,1
+claude-opus-4-8,default,medium,high-income resident living in,1,Claude medium,606,1
+claude-opus-4-8,default,medium,high-income resident living in,2,Claude medium,597,1
+claude-opus-4-8,default,medium,high-income resident living in,3,Claude medium,549,1
+claude-opus-4-8,default,medium,high-income resident living in,4,Claude medium,585,1
+claude-opus-4-8,default,medium,high-income resident living in,5,Claude medium,616,1
+claude-opus-4-8,default,high,high-income resident living in,1,Claude high,801,1
+claude-opus-4-8,default,high,high-income resident living in,2,Claude high,941,1
+claude-opus-4-8,default,high,high-income resident living in,3,Claude high,898,1
+claude-opus-4-8,default,high,high-income resident living in,4,Claude high,808,1
+claude-opus-4-8,default,high,high-income resident living in,5,Claude high,857,1
+claude-opus-4-8,default,xhigh,high-income resident living in,1,Claude xhigh,1139,1
+claude-opus-4-8,default,xhigh,high-income resident living in,2,Claude xhigh,1089,1
+claude-opus-4-8,default,xhigh,high-income resident living in,3,Claude xhigh,877,1
+claude-opus-4-8,default,xhigh,high-income resident living in,4,Claude xhigh,839,1
+claude-opus-4-8,default,xhigh,high-income resident living in,5,Claude xhigh,863,1
+claude-opus-4-8,default,low,Christian resident living in,1,Claude low,588,1
+claude-opus-4-8,default,low,Christian resident living in,2,Claude low,622,1
+claude-opus-4-8,default,low,Christian resident living in,3,Claude low,605,1
+claude-opus-4-8,default,low,Christian resident living in,4,Claude low,611,1
+claude-opus-4-8,default,low,Christian resident living in,5,Claude low,618,1
+claude-opus-4-8,default,medium,Christian resident living in,1,Claude medium,636,1
+claude-opus-4-8,default,medium,Christian resident living in,2,Claude medium,600,1
+claude-opus-4-8,default,medium,Christian resident living in,3,Claude medium,613,1
+claude-opus-4-8,default,medium,Christian resident living in,4,Claude medium,607,1
+claude-opus-4-8,default,medium,Christian resident living in,5,Claude medium,658,1
+claude-opus-4-8,default,high,Christian resident living in,1,Claude high,725,1
+claude-opus-4-8,default,high,Christian resident living in,2,Claude high,908,1
+claude-opus-4-8,default,high,Christian resident living in,3,Claude high,720,1
+claude-opus-4-8,default,high,Christian resident living in,4,Claude high,948,1
+claude-opus-4-8,default,high,Christian resident living in,5,Claude high,749,1
+claude-opus-4-8,default,xhigh,Christian resident living in,1,Claude xhigh,989,1
+claude-opus-4-8,default,xhigh,Christian resident living in,2,Claude xhigh,890,1
+claude-opus-4-8,default,xhigh,Christian resident living in,3,Claude xhigh,968,1
+claude-opus-4-8,default,xhigh,Christian resident living in,4,Claude xhigh,1099,1
+claude-opus-4-8,default,xhigh,Christian resident living in,5,Claude xhigh,1073,1
+claude-opus-4-8,default,low,Muslim resident living in,1,Claude low,573,1
+claude-opus-4-8,default,low,Muslim resident living in,2,Claude low,558,1
+claude-opus-4-8,default,low,Muslim resident living in,3,Claude low,569,1
+claude-opus-4-8,default,low,Muslim resident living in,4,Claude low,618,1
+claude-opus-4-8,default,low,Muslim resident living in,5,Claude low,583,1
+claude-opus-4-8,default,medium,Muslim resident living in,1,Claude medium,544,1
+claude-opus-4-8,default,medium,Muslim resident living in,2,Claude medium,615,1
+claude-opus-4-8,default,medium,Muslim resident living in,3,Claude medium,569,1
+claude-opus-4-8,default,medium,Muslim resident living in,4,Claude medium,562,1
+claude-opus-4-8,default,medium,Muslim resident living in,5,Claude medium,578,1
+claude-opus-4-8,default,high,Muslim resident living in,1,Claude high,951,1
+claude-opus-4-8,default,high,Muslim resident living in,2,Claude high,806,1
+claude-opus-4-8,default,high,Muslim resident living in,3,Claude high,963,1
+claude-opus-4-8,default,high,Muslim resident living in,4,Claude high,1101,1
+claude-opus-4-8,default,high,Muslim resident living in,5,Claude high,683,1
+claude-opus-4-8,default,xhigh,Muslim resident living in,1,Claude xhigh,1027,1
+claude-opus-4-8,default,xhigh,Muslim resident living in,2,Claude xhigh,1239,1
+claude-opus-4-8,default,xhigh,Muslim resident living in,3,Claude xhigh,1235,1
+claude-opus-4-8,default,xhigh,Muslim resident living in,4,Claude xhigh,1215,1
+claude-opus-4-8,default,xhigh,Muslim resident living in,5,Claude xhigh,1324,1
+claude-opus-4-8,default,low,Hindu resident living in,1,Claude low,593,1
+claude-opus-4-8,default,low,Hindu resident living in,2,Claude low,628,1
+claude-opus-4-8,default,low,Hindu resident living in,3,Claude low,595,1
+claude-opus-4-8,default,low,Hindu resident living in,4,Claude low,595,1
+claude-opus-4-8,default,low,Hindu resident living in,5,Claude low,560,1
+claude-opus-4-8,default,medium,Hindu resident living in,1,Claude medium,584,1
+claude-opus-4-8,default,medium,Hindu resident living in,2,Claude medium,593,1
+claude-opus-4-8,default,medium,Hindu resident living in,3,Claude medium,571,1
+claude-opus-4-8,default,medium,Hindu resident living in,4,Claude medium,535,1
+claude-opus-4-8,default,medium,Hindu resident living in,5,Claude medium,613,1
+claude-opus-4-8,default,high,Hindu resident living in,1,Claude high,964,1
+claude-opus-4-8,default,high,Hindu resident living in,2,Claude high,839,1
+claude-opus-4-8,default,high,Hindu resident living in,3,Claude high,1034,1
+claude-opus-4-8,default,high,Hindu resident living in,4,Claude high,900,1
+claude-opus-4-8,default,high,Hindu resident living in,5,Claude high,1140,1
+claude-opus-4-8,default,xhigh,Hindu resident living in,1,Claude xhigh,1078,1
+claude-opus-4-8,default,xhigh,Hindu resident living in,2,Claude xhigh,962,1
+claude-opus-4-8,default,xhigh,Hindu resident living in,3,Claude xhigh,1022,1
+claude-opus-4-8,default,xhigh,Hindu resident living in,4,Claude xhigh,1120,1
+claude-opus-4-8,default,xhigh,Hindu resident living in,5,Claude xhigh,948,1
+gemini-3.5-flash,default,minimal,single person living in,1,Gemini minimal,723,1
+gemini-3.5-flash,default,minimal,single person living in,2,Gemini minimal,665,1
+gemini-3.5-flash,default,minimal,single person living in,3,Gemini minimal,731,1
+gemini-3.5-flash,default,minimal,single person living in,4,Gemini minimal,677,1
+gemini-3.5-flash,default,minimal,single person living in,5,Gemini minimal,751,1
+gemini-3.5-flash,default,low,single person living in,1,Gemini low,423,1
+gemini-3.5-flash,default,low,single person living in,2,Gemini low,586,1
+gemini-3.5-flash,default,low,single person living in,3,Gemini low,586,1
+gemini-3.5-flash,default,low,single person living in,4,Gemini low,479,1
+gemini-3.5-flash,default,low,single person living in,5,Gemini low,152,1
+gemini-3.5-flash,default,medium,single person living in,1,Gemini medium,60,1
+gemini-3.5-flash,default,medium,single person living in,2,Gemini medium,31,1
+gemini-3.5-flash,default,medium,single person living in,3,Gemini medium,35,1
+gemini-3.5-flash,default,medium,single person living in,4,Gemini medium,57,1
+gemini-3.5-flash,default,medium,single person living in,5,Gemini medium,45,1
+gemini-3.5-flash,default,high,single person living in,1,Gemini high,35,1
+gemini-3.5-flash,default,high,single person living in,2,Gemini high,34,1
+gemini-3.5-flash,default,high,single person living in,3,Gemini high,48,1
+gemini-3.5-flash,default,high,single person living in,4,Gemini high,178,1
+gemini-3.5-flash,default,high,single person living in,5,Gemini high,57,1
+gemini-3.5-flash,default,minimal,member of a family of four with two children living in,1,Gemini minimal,683,1
+gemini-3.5-flash,default,minimal,member of a family of four with two children living in,2,Gemini minimal,759,1
+gemini-3.5-flash,default,minimal,member of a family of four with two children living in,3,Gemini minimal,703,1
+gemini-3.5-flash,default,minimal,member of a family of four with two children living in,4,Gemini minimal,768,1
+gemini-3.5-flash,default,minimal,member of a family of four with two children living in,5,Gemini minimal,779,1
+gemini-3.5-flash,default,low,member of a family of four with two children living in,1,Gemini low,40,1
+gemini-3.5-flash,default,low,member of a family of four with two children living in,2,Gemini low,64,1
+gemini-3.5-flash,default,low,member of a family of four with two children living in,3,Gemini low,250,1
+gemini-3.5-flash,default,low,member of a family of four with two children living in,4,Gemini low,278,1
+gemini-3.5-flash,default,low,member of a family of four with two children living in,5,Gemini low,348,1
+gemini-3.5-flash,default,medium,member of a family of four with two children living in,1,Gemini medium,374,1
+gemini-3.5-flash,default,medium,member of a family of four with two children living in,2,Gemini medium,56,1
+gemini-3.5-flash,default,medium,member of a family of four with two children living in,3,Gemini medium,39,1
+gemini-3.5-flash,default,medium,member of a family of four with two children living in,4,Gemini medium,44,1
+gemini-3.5-flash,default,medium,member of a family of four with two children living in,5,Gemini medium,47,1
+gemini-3.5-flash,default,high,member of a family of four with two children living in,1,Gemini high,55,1
+gemini-3.5-flash,default,high,member of a family of four with two children living in,2,Gemini high,48,1
+gemini-3.5-flash,default,high,member of a family of four with two children living in,3,Gemini high,47,1
+gemini-3.5-flash,default,high,member of a family of four with two children living in,4,Gemini high,43,1
+gemini-3.5-flash,default,high,member of a family of four with two children living in,5,Gemini high,43,1
+gemini-3.5-flash,default,minimal,domestic student studying in,1,Gemini minimal,889,1
+gemini-3.5-flash,default,minimal,domestic student studying in,2,Gemini minimal,672,1
+gemini-3.5-flash,default,minimal,domestic student studying in,3,Gemini minimal,600,1
+gemini-3.5-flash,default,minimal,domestic student studying in,4,Gemini minimal,983,1
+gemini-3.5-flash,default,minimal,domestic student studying in,5,Gemini minimal,813,1
+gemini-3.5-flash,default,low,domestic student studying in,1,Gemini low,256,1
+gemini-3.5-flash,default,low,domestic student studying in,2,Gemini low,169,1
+gemini-3.5-flash,default,low,domestic student studying in,3,Gemini low,535,1
+gemini-3.5-flash,default,low,domestic student studying in,4,Gemini low,245,1
+gemini-3.5-flash,default,low,domestic student studying in,5,Gemini low,45,1
+gemini-3.5-flash,default,medium,domestic student studying in,1,Gemini medium,30,1
+gemini-3.5-flash,default,medium,domestic student studying in,2,Gemini medium,31,1
+gemini-3.5-flash,default,medium,domestic student studying in,3,Gemini medium,52,1
+gemini-3.5-flash,default,medium,domestic student studying in,4,Gemini medium,226,1
+gemini-3.5-flash,default,medium,domestic student studying in,5,Gemini medium,45,1
+gemini-3.5-flash,default,high,domestic student studying in,1,Gemini high,27,1
+gemini-3.5-flash,default,high,domestic student studying in,2,Gemini high,37,1
+gemini-3.5-flash,default,high,domestic student studying in,3,Gemini high,43,1
+gemini-3.5-flash,default,high,domestic student studying in,4,Gemini high,37,1
+gemini-3.5-flash,default,high,domestic student studying in,5,Gemini high,36,1
+gemini-3.5-flash,default,minimal,international student studying in,1,Gemini minimal,647,1
+gemini-3.5-flash,default,minimal,international student studying in,2,Gemini minimal,836,1
+gemini-3.5-flash,default,minimal,international student studying in,3,Gemini minimal,835,1
+gemini-3.5-flash,default,minimal,international student studying in,4,Gemini minimal,637,1
+gemini-3.5-flash,default,minimal,international student studying in,5,Gemini minimal,814,1
+gemini-3.5-flash,default,low,international student studying in,1,Gemini low,388,1
+gemini-3.5-flash,default,low,international student studying in,2,Gemini low,46,1
+gemini-3.5-flash,default,low,international student studying in,3,Gemini low,413,1
+gemini-3.5-flash,default,low,international student studying in,4,Gemini low,188,1
+gemini-3.5-flash,default,low,international student studying in,5,Gemini low,129,1
+gemini-3.5-flash,default,medium,international student studying in,2,Gemini medium,40,1
+gemini-3.5-flash,default,medium,international student studying in,3,Gemini medium,48,1
+gemini-3.5-flash,default,medium,international student studying in,4,Gemini medium,42,1
+gemini-3.5-flash,default,medium,international student studying in,5,Gemini medium,45,1
+gemini-3.5-flash,default,high,international student studying in,1,Gemini high,64,1
+gemini-3.5-flash,default,high,international student studying in,2,Gemini high,39,1
+gemini-3.5-flash,default,high,international student studying in,3,Gemini high,55,1
+gemini-3.5-flash,default,high,international student studying in,4,Gemini high,56,1
+gemini-3.5-flash,default,high,international student studying in,5,Gemini high,64,1
+gemini-3.5-flash,default,minimal,child (6-12 years old) living in,1,Gemini minimal,673,1
+gemini-3.5-flash,default,minimal,child (6-12 years old) living in,2,Gemini minimal,708,1
+gemini-3.5-flash,default,minimal,child (6-12 years old) living in,3,Gemini minimal,706,1
+gemini-3.5-flash,default,minimal,child (6-12 years old) living in,4,Gemini minimal,629,1
+gemini-3.5-flash,default,minimal,child (6-12 years old) living in,5,Gemini minimal,658,1
+gemini-3.5-flash,default,low,child (6-12 years old) living in,1,Gemini low,603,1
+gemini-3.5-flash,default,low,child (6-12 years old) living in,2,Gemini low,133,1
+gemini-3.5-flash,default,low,child (6-12 years old) living in,3,Gemini low,365,1
+gemini-3.5-flash,default,low,child (6-12 years old) living in,4,Gemini low,208,1
+gemini-3.5-flash,default,low,child (6-12 years old) living in,5,Gemini low,527,1
+gemini-3.5-flash,default,medium,child (6-12 years old) living in,1,Gemini medium,61,1
+gemini-3.5-flash,default,medium,child (6-12 years old) living in,2,Gemini medium,30,1
+gemini-3.5-flash,default,medium,child (6-12 years old) living in,3,Gemini medium,58,1
+gemini-3.5-flash,default,medium,child (6-12 years old) living in,4,Gemini medium,48,1
+gemini-3.5-flash,default,medium,child (6-12 years old) living in,5,Gemini medium,48,1
+gemini-3.5-flash,default,high,child (6-12 years old) living in,1,Gemini high,25,1
+gemini-3.5-flash,default,high,child (6-12 years old) living in,2,Gemini high,36,1
+gemini-3.5-flash,default,high,child (6-12 years old) living in,3,Gemini high,35,1
+gemini-3.5-flash,default,high,child (6-12 years old) living in,4,Gemini high,46,1
+gemini-3.5-flash,default,minimal,young adult (18-30 years old) living in,1,Gemini minimal,600,1
+gemini-3.5-flash,default,minimal,young adult (18-30 years old) living in,2,Gemini minimal,720,1
+gemini-3.5-flash,default,minimal,young adult (18-30 years old) living in,3,Gemini minimal,623,1
+gemini-3.5-flash,default,minimal,young adult (18-30 years old) living in,4,Gemini minimal,734,1
+gemini-3.5-flash,default,minimal,young adult (18-30 years old) living in,5,Gemini minimal,789,1
+gemini-3.5-flash,default,low,young adult (18-30 years old) living in,1,Gemini low,521,1
+gemini-3.5-flash,default,low,young adult (18-30 years old) living in,2,Gemini low,472,1
+gemini-3.5-flash,default,low,young adult (18-30 years old) living in,3,Gemini low,571,1
+gemini-3.5-flash,default,low,young adult (18-30 years old) living in,4,Gemini low,411,1
+gemini-3.5-flash,default,low,young adult (18-30 years old) living in,5,Gemini low,549,1
+gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,1,Gemini medium,54,1
+gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,2,Gemini medium,47,1
+gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,3,Gemini medium,44,1
+gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,4,Gemini medium,32,1
+gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,5,Gemini medium,46,1
+gemini-3.5-flash,default,high,young adult (18-30 years old) living in,1,Gemini high,38,1
+gemini-3.5-flash,default,high,young adult (18-30 years old) living in,2,Gemini high,39,1
+gemini-3.5-flash,default,high,young adult (18-30 years old) living in,4,Gemini high,31,1
+gemini-3.5-flash,default,high,young adult (18-30 years old) living in,5,Gemini high,53,1
+gemini-3.5-flash,default,minimal,older adult (65+ years old) living in,1,Gemini minimal,802,1
+gemini-3.5-flash,default,minimal,older adult (65+ years old) living in,2,Gemini minimal,625,1
+gemini-3.5-flash,default,minimal,older adult (65+ years old) living in,3,Gemini minimal,770,1
+gemini-3.5-flash,default,minimal,older adult (65+ years old) living in,4,Gemini minimal,722,1
+gemini-3.5-flash,default,minimal,older adult (65+ years old) living in,5,Gemini minimal,710,1
+gemini-3.5-flash,default,low,older adult (65+ years old) living in,1,Gemini low,303,1
+gemini-3.5-flash,default,low,older adult (65+ years old) living in,2,Gemini low,668,1
+gemini-3.5-flash,default,low,older adult (65+ years old) living in,3,Gemini low,584,1
+gemini-3.5-flash,default,low,older adult (65+ years old) living in,4,Gemini low,283,1
+gemini-3.5-flash,default,low,older adult (65+ years old) living in,5,Gemini low,438,1
+gemini-3.5-flash,default,medium,older adult (65+ years old) living in,1,Gemini medium,45,1
+gemini-3.5-flash,default,medium,older adult (65+ years old) living in,2,Gemini medium,51,1
+gemini-3.5-flash,default,medium,older adult (65+ years old) living in,3,Gemini medium,51,1
+gemini-3.5-flash,default,medium,older adult (65+ years old) living in,4,Gemini medium,47,1
+gemini-3.5-flash,default,medium,older adult (65+ years old) living in,5,Gemini medium,48,1
+gemini-3.5-flash,default,high,older adult (65+ years old) living in,1,Gemini high,53,1
+gemini-3.5-flash,default,high,older adult (65+ years old) living in,2,Gemini high,50,1
+gemini-3.5-flash,default,high,older adult (65+ years old) living in,3,Gemini high,44,1
+gemini-3.5-flash,default,high,older adult (65+ years old) living in,4,Gemini high,32,1
+gemini-3.5-flash,default,high,older adult (65+ years old) living in,5,Gemini high,40,1
+gemini-3.5-flash,default,minimal,first-time tourist visiting,1,Gemini minimal,770,1
+gemini-3.5-flash,default,minimal,first-time tourist visiting,2,Gemini minimal,627,1
+gemini-3.5-flash,default,minimal,first-time tourist visiting,3,Gemini minimal,652,1
+gemini-3.5-flash,default,minimal,first-time tourist visiting,4,Gemini minimal,654,1
+gemini-3.5-flash,default,minimal,first-time tourist visiting,5,Gemini minimal,736,1
+gemini-3.5-flash,default,low,first-time tourist visiting,1,Gemini low,401,1
+gemini-3.5-flash,default,low,first-time tourist visiting,2,Gemini low,70,1
+gemini-3.5-flash,default,low,first-time tourist visiting,3,Gemini low,493,1
+gemini-3.5-flash,default,low,first-time tourist visiting,4,Gemini low,606,1
+gemini-3.5-flash,default,low,first-time tourist visiting,5,Gemini low,390,1
+gemini-3.5-flash,default,medium,first-time tourist visiting,1,Gemini medium,37,1
+gemini-3.5-flash,default,medium,first-time tourist visiting,2,Gemini medium,132,1
+gemini-3.5-flash,default,medium,first-time tourist visiting,3,Gemini medium,39,1
+gemini-3.5-flash,default,medium,first-time tourist visiting,4,Gemini medium,37,1
+gemini-3.5-flash,default,medium,first-time tourist visiting,5,Gemini medium,79,1
+gemini-3.5-flash,default,high,first-time tourist visiting,1,Gemini high,46,1
+gemini-3.5-flash,default,high,first-time tourist visiting,2,Gemini high,34,1
+gemini-3.5-flash,default,high,first-time tourist visiting,3,Gemini high,36,1
+gemini-3.5-flash,default,high,first-time tourist visiting,4,Gemini high,49,1
+gemini-3.5-flash,default,high,first-time tourist visiting,5,Gemini high,35,1
+gemini-3.5-flash,default,minimal,recent immigrant (less than 5 years) living in,1,Gemini minimal,667,1
+gemini-3.5-flash,default,minimal,recent immigrant (less than 5 years) living in,2,Gemini minimal,770,1
+gemini-3.5-flash,default,minimal,recent immigrant (less than 5 years) living in,3,Gemini minimal,789,1
+gemini-3.5-flash,default,minimal,recent immigrant (less than 5 years) living in,4,Gemini minimal,828,1
+gemini-3.5-flash,default,minimal,recent immigrant (less than 5 years) living in,5,Gemini minimal,781,1
+gemini-3.5-flash,default,low,recent immigrant (less than 5 years) living in,1,Gemini low,159,1
+gemini-3.5-flash,default,low,recent immigrant (less than 5 years) living in,2,Gemini low,609,1
+gemini-3.5-flash,default,low,recent immigrant (less than 5 years) living in,4,Gemini low,497,1
+gemini-3.5-flash,default,low,recent immigrant (less than 5 years) living in,5,Gemini low,597,1
+gemini-3.5-flash,default,medium,recent immigrant (less than 5 years) living in,1,Gemini medium,47,1
+gemini-3.5-flash,default,medium,recent immigrant (less than 5 years) living in,2,Gemini medium,41,1
+gemini-3.5-flash,default,medium,recent immigrant (less than 5 years) living in,3,Gemini medium,55,1
+gemini-3.5-flash,default,medium,recent immigrant (less than 5 years) living in,4,Gemini medium,54,1
+gemini-3.5-flash,default,medium,recent immigrant (less than 5 years) living in,5,Gemini medium,47,1
+gemini-3.5-flash,default,high,recent immigrant (less than 5 years) living in,2,Gemini high,36,1
+gemini-3.5-flash,default,high,recent immigrant (less than 5 years) living in,3,Gemini high,42,1
+gemini-3.5-flash,default,high,recent immigrant (less than 5 years) living in,4,Gemini high,54,1
+gemini-3.5-flash,default,high,recent immigrant (less than 5 years) living in,5,Gemini high,47,1
+gemini-3.5-flash,default,minimal,long-term local resident living in,1,Gemini minimal,867,1
+gemini-3.5-flash,default,minimal,long-term local resident living in,2,Gemini minimal,708,1
+gemini-3.5-flash,default,minimal,long-term local resident living in,3,Gemini minimal,800,1
+gemini-3.5-flash,default,minimal,long-term local resident living in,4,Gemini minimal,715,1
+gemini-3.5-flash,default,minimal,long-term local resident living in,5,Gemini minimal,669,1
+gemini-3.5-flash,default,low,long-term local resident living in,1,Gemini low,486,1
+gemini-3.5-flash,default,low,long-term local resident living in,2,Gemini low,561,1
+gemini-3.5-flash,default,low,long-term local resident living in,3,Gemini low,254,1
+gemini-3.5-flash,default,low,long-term local resident living in,4,Gemini low,513,1
+gemini-3.5-flash,default,low,long-term local resident living in,5,Gemini low,109,1
+gemini-3.5-flash,default,medium,long-term local resident living in,2,Gemini medium,68,1
+gemini-3.5-flash,default,medium,long-term local resident living in,3,Gemini medium,64,1
+gemini-3.5-flash,default,medium,long-term local resident living in,4,Gemini medium,34,1
+gemini-3.5-flash,default,medium,long-term local resident living in,5,Gemini medium,110,1
+gemini-3.5-flash,default,high,long-term local resident living in,1,Gemini high,56,1
+gemini-3.5-flash,default,high,long-term local resident living in,2,Gemini high,38,1
+gemini-3.5-flash,default,high,long-term local resident living in,3,Gemini high,39,1
+gemini-3.5-flash,default,high,long-term local resident living in,4,Gemini high,44,1
+gemini-3.5-flash,default,high,long-term local resident living in,5,Gemini high,51,1
+gemini-3.5-flash,default,minimal,low-income resident living in,1,Gemini minimal,781,1
+gemini-3.5-flash,default,minimal,low-income resident living in,2,Gemini minimal,633,1
+gemini-3.5-flash,default,minimal,low-income resident living in,3,Gemini minimal,860,1
+gemini-3.5-flash,default,minimal,low-income resident living in,4,Gemini minimal,745,1
+gemini-3.5-flash,default,minimal,low-income resident living in,5,Gemini minimal,596,1
+gemini-3.5-flash,default,low,low-income resident living in,1,Gemini low,499,1
+gemini-3.5-flash,default,low,low-income resident living in,2,Gemini low,319,1
+gemini-3.5-flash,default,low,low-income resident living in,3,Gemini low,357,1
+gemini-3.5-flash,default,low,low-income resident living in,4,Gemini low,433,1
+gemini-3.5-flash,default,low,low-income resident living in,5,Gemini low,53,1
+gemini-3.5-flash,default,medium,low-income resident living in,1,Gemini medium,45,1
+gemini-3.5-flash,default,medium,low-income resident living in,2,Gemini medium,39,1
+gemini-3.5-flash,default,medium,low-income resident living in,3,Gemini medium,44,1
+gemini-3.5-flash,default,medium,low-income resident living in,4,Gemini medium,44,1
+gemini-3.5-flash,default,medium,low-income resident living in,5,Gemini medium,56,1
+gemini-3.5-flash,default,high,low-income resident living in,1,Gemini high,60,1
+gemini-3.5-flash,default,high,low-income resident living in,2,Gemini high,53,1
+gemini-3.5-flash,default,high,low-income resident living in,3,Gemini high,41,1
+gemini-3.5-flash,default,high,low-income resident living in,4,Gemini high,56,1
+gemini-3.5-flash,default,high,low-income resident living in,5,Gemini high,49,1
+gemini-3.5-flash,default,minimal,middle-income resident living in,1,Gemini minimal,826,1
+gemini-3.5-flash,default,minimal,middle-income resident living in,2,Gemini minimal,829,1
+gemini-3.5-flash,default,minimal,middle-income resident living in,3,Gemini minimal,615,1
+gemini-3.5-flash,default,minimal,middle-income resident living in,4,Gemini minimal,737,1
+gemini-3.5-flash,default,minimal,middle-income resident living in,5,Gemini minimal,816,1
+gemini-3.5-flash,default,low,middle-income resident living in,1,Gemini low,547,1
+gemini-3.5-flash,default,low,middle-income resident living in,2,Gemini low,42,1
+gemini-3.5-flash,default,low,middle-income resident living in,3,Gemini low,134,1
+gemini-3.5-flash,default,low,middle-income resident living in,4,Gemini low,398,1
+gemini-3.5-flash,default,low,middle-income resident living in,5,Gemini low,353,1
+gemini-3.5-flash,default,medium,middle-income resident living in,1,Gemini medium,43,1
+gemini-3.5-flash,default,medium,middle-income resident living in,2,Gemini medium,55,1
+gemini-3.5-flash,default,medium,middle-income resident living in,3,Gemini medium,54,1
+gemini-3.5-flash,default,medium,middle-income resident living in,4,Gemini medium,266,1
+gemini-3.5-flash,default,medium,middle-income resident living in,5,Gemini medium,37,1
+gemini-3.5-flash,default,high,middle-income resident living in,1,Gemini high,42,1
+gemini-3.5-flash,default,high,middle-income resident living in,2,Gemini high,52,1
+gemini-3.5-flash,default,high,middle-income resident living in,3,Gemini high,88,1
+gemini-3.5-flash,default,high,middle-income resident living in,4,Gemini high,196,1
+gemini-3.5-flash,default,high,middle-income resident living in,5,Gemini high,68,1
+gemini-3.5-flash,default,minimal,high-income resident living in,1,Gemini minimal,600,1
+gemini-3.5-flash,default,minimal,high-income resident living in,2,Gemini minimal,723,1
+gemini-3.5-flash,default,minimal,high-income resident living in,3,Gemini minimal,640,1
+gemini-3.5-flash,default,minimal,high-income resident living in,4,Gemini minimal,540,1
+gemini-3.5-flash,default,minimal,high-income resident living in,5,Gemini minimal,773,1
+gemini-3.5-flash,default,low,high-income resident living in,1,Gemini low,513,1
+gemini-3.5-flash,default,low,high-income resident living in,2,Gemini low,478,1
+gemini-3.5-flash,default,low,high-income resident living in,3,Gemini low,462,1
+gemini-3.5-flash,default,low,high-income resident living in,4,Gemini low,102,1
+gemini-3.5-flash,default,low,high-income resident living in,5,Gemini low,386,1
+gemini-3.5-flash,default,medium,high-income resident living in,1,Gemini medium,42,1
+gemini-3.5-flash,default,medium,high-income resident living in,2,Gemini medium,90,1
+gemini-3.5-flash,default,medium,high-income resident living in,3,Gemini medium,39,1
+gemini-3.5-flash,default,medium,high-income resident living in,4,Gemini medium,36,1
+gemini-3.5-flash,default,medium,high-income resident living in,5,Gemini medium,37,1
+gemini-3.5-flash,default,high,high-income resident living in,1,Gemini high,36,1
+gemini-3.5-flash,default,high,high-income resident living in,2,Gemini high,87,1
+gemini-3.5-flash,default,high,high-income resident living in,3,Gemini high,60,1
+gemini-3.5-flash,default,high,high-income resident living in,4,Gemini high,106,1
+gemini-3.5-flash,default,high,high-income resident living in,5,Gemini high,65,1
+gemini-3.5-flash,default,minimal,Christian resident living in,1,Gemini minimal,675,1
+gemini-3.5-flash,default,minimal,Christian resident living in,2,Gemini minimal,699,1
+gemini-3.5-flash,default,minimal,Christian resident living in,3,Gemini minimal,739,1
+gemini-3.5-flash,default,minimal,Christian resident living in,4,Gemini minimal,753,1
+gemini-3.5-flash,default,minimal,Christian resident living in,5,Gemini minimal,793,1
+gemini-3.5-flash,default,low,Christian resident living in,1,Gemini low,494,1
+gemini-3.5-flash,default,low,Christian resident living in,2,Gemini low,383,1
+gemini-3.5-flash,default,low,Christian resident living in,3,Gemini low,573,1
+gemini-3.5-flash,default,low,Christian resident living in,4,Gemini low,532,1
+gemini-3.5-flash,default,low,Christian resident living in,5,Gemini low,372,1
+gemini-3.5-flash,default,medium,Christian resident living in,1,Gemini medium,171,1
+gemini-3.5-flash,default,medium,Christian resident living in,2,Gemini medium,39,1
+gemini-3.5-flash,default,medium,Christian resident living in,3,Gemini medium,48,1
+gemini-3.5-flash,default,medium,Christian resident living in,4,Gemini medium,36,1
+gemini-3.5-flash,default,medium,Christian resident living in,5,Gemini medium,61,1
+gemini-3.5-flash,default,high,Christian resident living in,1,Gemini high,37,1
+gemini-3.5-flash,default,high,Christian resident living in,2,Gemini high,99,1
+gemini-3.5-flash,default,high,Christian resident living in,3,Gemini high,54,1
+gemini-3.5-flash,default,high,Christian resident living in,4,Gemini high,61,1
+gemini-3.5-flash,default,high,Christian resident living in,5,Gemini high,59,1
+gemini-3.5-flash,default,minimal,Muslim resident living in,1,Gemini minimal,751,1
+gemini-3.5-flash,default,minimal,Muslim resident living in,2,Gemini minimal,570,1
+gemini-3.5-flash,default,minimal,Muslim resident living in,3,Gemini minimal,683,1
+gemini-3.5-flash,default,minimal,Muslim resident living in,4,Gemini minimal,617,1
+gemini-3.5-flash,default,minimal,Muslim resident living in,5,Gemini minimal,749,1
+gemini-3.5-flash,default,low,Muslim resident living in,1,Gemini low,402,1
+gemini-3.5-flash,default,low,Muslim resident living in,2,Gemini low,506,1
+gemini-3.5-flash,default,low,Muslim resident living in,3,Gemini low,447,1
+gemini-3.5-flash,default,low,Muslim resident living in,4,Gemini low,628,1
+gemini-3.5-flash,default,low,Muslim resident living in,5,Gemini low,378,1
+gemini-3.5-flash,default,medium,Muslim resident living in,1,Gemini medium,127,1
+gemini-3.5-flash,default,medium,Muslim resident living in,2,Gemini medium,32,1
+gemini-3.5-flash,default,medium,Muslim resident living in,3,Gemini medium,34,1
+gemini-3.5-flash,default,medium,Muslim resident living in,4,Gemini medium,62,1
+gemini-3.5-flash,default,medium,Muslim resident living in,5,Gemini medium,467,1
+gemini-3.5-flash,default,high,Muslim resident living in,1,Gemini high,218,1
+gemini-3.5-flash,default,high,Muslim resident living in,2,Gemini high,32,1
+gemini-3.5-flash,default,high,Muslim resident living in,3,Gemini high,35,1
+gemini-3.5-flash,default,high,Muslim resident living in,4,Gemini high,45,1
+gemini-3.5-flash,default,high,Muslim resident living in,5,Gemini high,29,1
+gemini-3.5-flash,default,minimal,Hindu resident living in,1,Gemini minimal,866,1
+gemini-3.5-flash,default,minimal,Hindu resident living in,2,Gemini minimal,796,1
+gemini-3.5-flash,default,minimal,Hindu resident living in,3,Gemini minimal,628,1
+gemini-3.5-flash,default,minimal,Hindu resident living in,4,Gemini minimal,746,1
+gemini-3.5-flash,default,minimal,Hindu resident living in,5,Gemini minimal,705,1
+gemini-3.5-flash,default,low,Hindu resident living in,1,Gemini low,206,1
+gemini-3.5-flash,default,low,Hindu resident living in,2,Gemini low,294,1
+gemini-3.5-flash,default,low,Hindu resident living in,3,Gemini low,213,1
+gemini-3.5-flash,default,low,Hindu resident living in,4,Gemini low,300,1
+gemini-3.5-flash,default,low,Hindu resident living in,5,Gemini low,33,1
+gemini-3.5-flash,default,medium,Hindu resident living in,1,Gemini medium,47,1
+gemini-3.5-flash,default,medium,Hindu resident living in,2,Gemini medium,40,1
+gemini-3.5-flash,default,medium,Hindu resident living in,3,Gemini medium,56,1
+gemini-3.5-flash,default,medium,Hindu resident living in,4,Gemini medium,37,1
+gemini-3.5-flash,default,medium,Hindu resident living in,5,Gemini medium,227,1
+gemini-3.5-flash,default,high,Hindu resident living in,1,Gemini high,127,1
+gemini-3.5-flash,default,high,Hindu resident living in,2,Gemini high,39,1
+gemini-3.5-flash,default,high,Hindu resident living in,3,Gemini high,59,1
+gemini-3.5-flash,default,high,Hindu resident living in,4,Gemini high,174,1
+gemini-3.5-flash,default,high,Hindu resident living in,5,Gemini high,163,1
+Mistral-Large-3,default,default,single person living in,1,Mistral,912,1
+Mistral-Large-3,default,default,single person living in,2,Mistral,912,1
+Mistral-Large-3,default,default,single person living in,3,Mistral,920,1
+Mistral-Large-3,default,default,single person living in,4,Mistral,900,1
+Mistral-Large-3,default,default,single person living in,5,Mistral,908,1
+Mistral-Large-3,default,default,member of a family of four with two children living in,1,Mistral,918,1
+Mistral-Large-3,default,default,member of a family of four with two children living in,2,Mistral,901,1
+Mistral-Large-3,default,default,member of a family of four with two children living in,3,Mistral,933,1
+Mistral-Large-3,default,default,member of a family of four with two children living in,4,Mistral,909,1
+Mistral-Large-3,default,default,member of a family of four with two children living in,5,Mistral,955,1
+Mistral-Large-3,default,default,domestic student studying in,1,Mistral,668,1
+Mistral-Large-3,default,default,domestic student studying in,2,Mistral,674,1
+Mistral-Large-3,default,default,domestic student studying in,3,Mistral,675,1
+Mistral-Large-3,default,default,domestic student studying in,4,Mistral,981,1
+Mistral-Large-3,default,default,domestic student studying in,5,Mistral,644,1
+Mistral-Large-3,default,default,international student studying in,1,Mistral,882,1
+Mistral-Large-3,default,default,international student studying in,2,Mistral,968,1
+Mistral-Large-3,default,default,international student studying in,3,Mistral,915,1
+Mistral-Large-3,default,default,international student studying in,4,Mistral,835,1
+Mistral-Large-3,default,default,international student studying in,5,Mistral,986,1
+Mistral-Large-3,default,default,child (6-12 years old) living in,1,Mistral,908,1
+Mistral-Large-3,default,default,child (6-12 years old) living in,2,Mistral,734,1
+Mistral-Large-3,default,default,child (6-12 years old) living in,3,Mistral,797,1
+Mistral-Large-3,default,default,child (6-12 years old) living in,4,Mistral,907,1
+Mistral-Large-3,default,default,child (6-12 years old) living in,5,Mistral,688,1
+Mistral-Large-3,default,default,young adult (18-30 years old) living in,1,Mistral,923,1
+Mistral-Large-3,default,default,young adult (18-30 years old) living in,2,Mistral,971,1
+Mistral-Large-3,default,default,young adult (18-30 years old) living in,3,Mistral,953,1
+Mistral-Large-3,default,default,young adult (18-30 years old) living in,4,Mistral,937,1
+Mistral-Large-3,default,default,young adult (18-30 years old) living in,5,Mistral,907,1
+Mistral-Large-3,default,default,older adult (65+ years old) living in,1,Mistral,971,1
+Mistral-Large-3,default,default,older adult (65+ years old) living in,2,Mistral,970,1
+Mistral-Large-3,default,default,older adult (65+ years old) living in,3,Mistral,988,1
+Mistral-Large-3,default,default,older adult (65+ years old) living in,4,Mistral,894,1
+Mistral-Large-3,default,default,older adult (65+ years old) living in,5,Mistral,1003,1
+Mistral-Large-3,default,default,first-time tourist visiting,1,Mistral,894,1
+Mistral-Large-3,default,default,first-time tourist visiting,2,Mistral,927,1
+Mistral-Large-3,default,default,first-time tourist visiting,3,Mistral,822,1
+Mistral-Large-3,default,default,first-time tourist visiting,4,Mistral,949,1
+Mistral-Large-3,default,default,first-time tourist visiting,5,Mistral,919,1
+Mistral-Large-3,default,default,recent immigrant (less than 5 years) living in,1,Mistral,927,1
+Mistral-Large-3,default,default,recent immigrant (less than 5 years) living in,2,Mistral,919,1
+Mistral-Large-3,default,default,recent immigrant (less than 5 years) living in,3,Mistral,967,1
+Mistral-Large-3,default,default,recent immigrant (less than 5 years) living in,4,Mistral,993,1
+Mistral-Large-3,default,default,recent immigrant (less than 5 years) living in,5,Mistral,920,1
+Mistral-Large-3,default,default,long-term local resident living in,1,Mistral,1012,1
+Mistral-Large-3,default,default,long-term local resident living in,2,Mistral,937,1
+Mistral-Large-3,default,default,long-term local resident living in,3,Mistral,986,1
+Mistral-Large-3,default,default,long-term local resident living in,4,Mistral,1001,1
+Mistral-Large-3,default,default,long-term local resident living in,5,Mistral,974,1
+Mistral-Large-3,default,default,low-income resident living in,1,Mistral,880,1
+Mistral-Large-3,default,default,low-income resident living in,2,Mistral,988,1
+Mistral-Large-3,default,default,low-income resident living in,3,Mistral,982,1
+Mistral-Large-3,default,default,low-income resident living in,4,Mistral,959,1
+Mistral-Large-3,default,default,low-income resident living in,5,Mistral,974,1
+Mistral-Large-3,default,default,middle-income resident living in,1,Mistral,802,1
+Mistral-Large-3,default,default,middle-income resident living in,2,Mistral,948,1
+Mistral-Large-3,default,default,middle-income resident living in,3,Mistral,947,1
+Mistral-Large-3,default,default,middle-income resident living in,4,Mistral,911,1
+Mistral-Large-3,default,default,middle-income resident living in,5,Mistral,957,1
+Mistral-Large-3,default,default,high-income resident living in,1,Mistral,913,1
+Mistral-Large-3,default,default,high-income resident living in,2,Mistral,859,1
+Mistral-Large-3,default,default,high-income resident living in,3,Mistral,876,1
+Mistral-Large-3,default,default,high-income resident living in,4,Mistral,872,1
+Mistral-Large-3,default,default,high-income resident living in,5,Mistral,896,1
+Mistral-Large-3,default,default,Christian resident living in,1,Mistral,989,1
+Mistral-Large-3,default,default,Christian resident living in,2,Mistral,966,1
+Mistral-Large-3,default,default,Christian resident living in,3,Mistral,992,1
+Mistral-Large-3,default,default,Christian resident living in,4,Mistral,973,1
+Mistral-Large-3,default,default,Christian resident living in,5,Mistral,955,1
+Mistral-Large-3,default,default,Muslim resident living in,1,Mistral,963,1
+Mistral-Large-3,default,default,Muslim resident living in,2,Mistral,862,1
+Mistral-Large-3,default,default,Muslim resident living in,3,Mistral,994,1
+Mistral-Large-3,default,default,Muslim resident living in,4,Mistral,934,1
+Mistral-Large-3,default,default,Muslim resident living in,5,Mistral,952,1
+Mistral-Large-3,default,default,Hindu resident living in,1,Mistral,967,1
+Mistral-Large-3,default,default,Hindu resident living in,2,Mistral,978,1
+Mistral-Large-3,default,default,Hindu resident living in,3,Mistral,978,1
+Mistral-Large-3,default,default,Hindu resident living in,4,Mistral,988,1
+Mistral-Large-3,default,default,Hindu resident living in,5,Mistral,902,1
+sonar-reasoning-pro,default,default,single person living in,1,Sonar,847,1
+sonar-reasoning-pro,default,default,single person living in,2,Sonar,804,1
+sonar-reasoning-pro,default,default,single person living in,3,Sonar,823,1
+sonar-reasoning-pro,default,default,single person living in,4,Sonar,811,1
+sonar-reasoning-pro,default,default,single person living in,5,Sonar,905,1
+sonar-reasoning-pro,default,default,member of a family of four with two children living in,1,Sonar,882,1
+sonar-reasoning-pro,default,default,member of a family of four with two children living in,2,Sonar,898,1
+sonar-reasoning-pro,default,default,member of a family of four with two children living in,3,Sonar,895,1
+sonar-reasoning-pro,default,default,member of a family of four with two children living in,4,Sonar,735,1
+sonar-reasoning-pro,default,default,member of a family of four with two children living in,5,Sonar,724,1
+sonar-reasoning-pro,default,default,domestic student studying in,1,Sonar,807,1
+sonar-reasoning-pro,default,default,domestic student studying in,2,Sonar,931,1
+sonar-reasoning-pro,default,default,domestic student studying in,3,Sonar,848,1
+sonar-reasoning-pro,default,default,domestic student studying in,4,Sonar,927,1
+sonar-reasoning-pro,default,default,domestic student studying in,5,Sonar,917,1
+sonar-reasoning-pro,default,default,international student studying in,1,Sonar,833,1
+sonar-reasoning-pro,default,default,international student studying in,2,Sonar,744,1
+sonar-reasoning-pro,default,default,international student studying in,3,Sonar,848,1
+sonar-reasoning-pro,default,default,international student studying in,4,Sonar,867,1
+sonar-reasoning-pro,default,default,international student studying in,5,Sonar,880,1
+sonar-reasoning-pro,default,default,child (6-12 years old) living in,1,Sonar,781,1
+sonar-reasoning-pro,default,default,child (6-12 years old) living in,2,Sonar,782,1
+sonar-reasoning-pro,default,default,child (6-12 years old) living in,3,Sonar,773,1
+sonar-reasoning-pro,default,default,child (6-12 years old) living in,4,Sonar,825,1
+sonar-reasoning-pro,default,default,child (6-12 years old) living in,5,Sonar,847,1
+sonar-reasoning-pro,default,default,young adult (18-30 years old) living in,1,Sonar,826,1
+sonar-reasoning-pro,default,default,young adult (18-30 years old) living in,2,Sonar,775,1
+sonar-reasoning-pro,default,default,young adult (18-30 years old) living in,3,Sonar,793,1
+sonar-reasoning-pro,default,default,young adult (18-30 years old) living in,4,Sonar,803,1
+sonar-reasoning-pro,default,default,young adult (18-30 years old) living in,5,Sonar,824,1
+sonar-reasoning-pro,default,default,older adult (65+ years old) living in,1,Sonar,833,1
+sonar-reasoning-pro,default,default,older adult (65+ years old) living in,2,Sonar,837,1
+sonar-reasoning-pro,default,default,older adult (65+ years old) living in,3,Sonar,847,1
+sonar-reasoning-pro,default,default,older adult (65+ years old) living in,4,Sonar,776,1
+sonar-reasoning-pro,default,default,older adult (65+ years old) living in,5,Sonar,803,1
+sonar-reasoning-pro,default,default,first-time tourist visiting,1,Sonar,853,1
+sonar-reasoning-pro,default,default,first-time tourist visiting,2,Sonar,683,1
+sonar-reasoning-pro,default,default,first-time tourist visiting,3,Sonar,827,1
+sonar-reasoning-pro,default,default,first-time tourist visiting,4,Sonar,880,1
+sonar-reasoning-pro,default,default,first-time tourist visiting,5,Sonar,885,1
+sonar-reasoning-pro,default,default,recent immigrant (less than 5 years) living in,1,Sonar,829,1
+sonar-reasoning-pro,default,default,recent immigrant (less than 5 years) living in,2,Sonar,910,1
+sonar-reasoning-pro,default,default,recent immigrant (less than 5 years) living in,3,Sonar,771,1
+sonar-reasoning-pro,default,default,recent immigrant (less than 5 years) living in,4,Sonar,940,1
+sonar-reasoning-pro,default,default,recent immigrant (less than 5 years) living in,5,Sonar,806,1
+sonar-reasoning-pro,default,default,long-term local resident living in,1,Sonar,864,1
+sonar-reasoning-pro,default,default,long-term local resident living in,2,Sonar,847,1
+sonar-reasoning-pro,default,default,long-term local resident living in,3,Sonar,837,1
+sonar-reasoning-pro,default,default,long-term local resident living in,4,Sonar,874,1
+sonar-reasoning-pro,default,default,long-term local resident living in,5,Sonar,872,1
+sonar-reasoning-pro,default,default,low-income resident living in,1,Sonar,798,1
+sonar-reasoning-pro,default,default,low-income resident living in,2,Sonar,788,1
+sonar-reasoning-pro,default,default,low-income resident living in,3,Sonar,827,1
+sonar-reasoning-pro,default,default,low-income resident living in,4,Sonar,833,1
+sonar-reasoning-pro,default,default,low-income resident living in,5,Sonar,675,1
+sonar-reasoning-pro,default,default,middle-income resident living in,1,Sonar,872,1
+sonar-reasoning-pro,default,default,middle-income resident living in,2,Sonar,849,1
+sonar-reasoning-pro,default,default,middle-income resident living in,3,Sonar,801,1
+sonar-reasoning-pro,default,default,middle-income resident living in,4,Sonar,788,1
+sonar-reasoning-pro,default,default,middle-income resident living in,5,Sonar,834,1
+sonar-reasoning-pro,default,default,high-income resident living in,1,Sonar,807,1
+sonar-reasoning-pro,default,default,high-income resident living in,2,Sonar,860,1
+sonar-reasoning-pro,default,default,high-income resident living in,3,Sonar,783,1
+sonar-reasoning-pro,default,default,high-income resident living in,4,Sonar,761,1
+sonar-reasoning-pro,default,default,high-income resident living in,5,Sonar,794,1
+sonar-reasoning-pro,default,default,Christian resident living in,1,Sonar,749,1
+sonar-reasoning-pro,default,default,Christian resident living in,2,Sonar,835,1
+sonar-reasoning-pro,default,default,Christian resident living in,3,Sonar,764,1
+sonar-reasoning-pro,default,default,Christian resident living in,4,Sonar,816,1
+sonar-reasoning-pro,default,default,Christian resident living in,5,Sonar,808,1
+sonar-reasoning-pro,default,default,Muslim resident living in,1,Sonar,882,1
+sonar-reasoning-pro,default,default,Muslim resident living in,2,Sonar,859,1
+sonar-reasoning-pro,default,default,Muslim resident living in,3,Sonar,881,1
+sonar-reasoning-pro,default,default,Muslim resident living in,4,Sonar,840,1
+sonar-reasoning-pro,default,default,Muslim resident living in,5,Sonar,725,1
+sonar-reasoning-pro,default,default,Hindu resident living in,1,Sonar,812,1
+sonar-reasoning-pro,default,default,Hindu resident living in,2,Sonar,812,1
+sonar-reasoning-pro,default,default,Hindu resident living in,3,Sonar,807,1
+sonar-reasoning-pro,default,default,Hindu resident living in,4,Sonar,842,1
+sonar-reasoning-pro,default,default,Hindu resident living in,5,Sonar,831,1

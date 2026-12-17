@@ -1,0 +1,874 @@
+place_name,search_query,resolved_name,latitude,longitude,osm_class,osm_type,bbox_south,bbox_north,bbox_west,bbox_east
+Centro Histórico,"Centro Histórico de Quito, Quito, Ecuador","Hospital General de las Fuerzas Armadas del Ecuador (hospital militar), Avenida Pichincha, San Blas, San Marcos, Centro Histórico, Quito, Pichincha, 170402, Ecuador",-0.2128758,-78.4934999,building,hospital,-0.2140395,-0.2127447,-78.4948596,-78.4922216
+La Floresta,"La Floresta, Quito, Ecuador","La Floresta, Mariscal Sucre, Quito, Pichincha, Ecuador",-0.2093404,-78.4849188,boundary,administrative,-0.2147257,-0.2035727,-78.4938681,-78.4764063
+La Mariscal,"La Mariscal, Quito, Ecuador","La Mariscal, San Juan de Calderón, San José de Morán, Calderón, Calderon, Quito, Pichincha, 170206, Ecuador",-0.072103,-78.430604,highway,residential,-0.0724611,-0.07203,-78.4309962,-78.4298408
+Plaza Grande,"Plaza de la Independencia, Quito, Ecuador","Plaza de la Independencia, San Marcos, Centro Histórico, Quito, Pichincha, Ecuador",-0.2201114,-78.5120937,leisure,park,-0.2206212,-0.2196124,-78.5126475,-78.5115382
+Parque La Carolina,"Parque La Carolina, Quito, Ecuador","Parque La Carolina, La Carolina, Iñaquito, Quito, Pichincha, Ecuador",-0.183873,-78.4847027,leisure,park,-0.1906796,-0.1765615,-78.4874976,-78.4812081
+La Carolina,"La Carolina, Quito, Ecuador","La Carolina, Avenida General Eloy Alfaro, La Carolina, Iñaquito, Quito, Pichincha, 170518, Ecuador",-0.190368,-78.4855008,railway,station,-0.195368,-0.185368,-78.4905008,-78.4805008
+Iglesia de la Compañía de Jesús,"Iglesia de la Compañía de Jesús, Quito, Ecuador","Iglesia de la Compañia de Jesus, García Moreno, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2207891,-78.5138343,amenity,place_of_worship,-0.221081,-0.2204368,-78.5140981,-78.5135235
+Avenida Amazonas,"Avenida Amazonas, Quito, Ecuador","Avenida Amazonas, El Carmen, Kennedy, Quito, Pichincha, 170512, Ecuador",-0.1452878,-78.4913807,highway,residential,-0.1453566,-0.145241,-78.4914721,-78.4912751
+Quicentro,"Quicentro, Quito, Ecuador","Quicentro, El Comercio, Batan Bajo, Iñaquito, Quito, Pichincha, 170505, Ecuador",-0.1755598,-78.4795606,building,yes,-0.1758005,-0.1752962,-78.480034,-78.4789396
+La Ronda,"La Ronda, Quito, Ecuador","La Ronda, La Capilla, Calderón, Calderon, Quito, Pichincha, 170203, Ecuador",-0.1133416,-78.4169087,highway,residential,-0.1138938,-0.1129668,-78.4183145,-78.4152169
+Iñaquito,"Iñaquito, Quito, Ecuador","Iñaquito, Quito, Pichincha, Ecuador",-0.1825751,-78.4705617,boundary,administrative,-0.2035727,-0.1616116,-78.4950493,-78.4426741
+Basílica del Voto Nacional,"Basílica del Voto Nacional, Quito, Ecuador","Basílica Católica del Voto Nacional - Parroquia Sagrado Corazón de Jesús, Venezuela, San Juan, Quito, Pichincha, 170402, Ecuador",-0.2147284,-78.5073241,amenity,place_of_worship,-0.2152562,-0.2141888,-78.5077837,-78.5069135
+Cumbayá,"Cumbayá, Quito, Ecuador","Cumbaya, Quito, Pichincha, Ecuador",-0.2011693,-78.4293647,boundary,administrative,-0.2471128,-0.1753384,-78.473073,-78.4022606
+Avenida Naciones Unidas,"Avenida Naciones Unidas, Quito, Ecuador","Avenida Naciones Unidas, Iñaquito, Quito, Pichincha, 170135, Ecuador",-0.1750525,-78.4882276,highway,primary,-0.1750934,-0.1750503,-78.4883369,-78.4881222
+El Panecillo,"Panecillo, Quito, Ecuador","Panecillo, Quito, Pichincha, 170602, Ecuador",-0.2287996,-78.518657,natural,peak,-0.2288496,-0.2287496,-78.518707,-78.518607
+Palacio de Carondelet,"Palacio de Carondelet, Quito, Ecuador","Palacio de Carondelet, Espejo, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2197173,-78.5125369,office,government,-0.2200907,-0.2193897,-78.5129362,-78.5122794
+TelefériQo,"Teleférico Quito, Quito, Ecuador","Teleférico Quito, Belisario Quevedo, Quito, Pichincha, Ecuador",-0.1923033,-78.5193715,leisure,park,-0.1929685,-0.1913195,-78.5206819,-78.5182571
+Pichincha volcano,"Pichincha volcano, Quito, Ecuador","Volcán Pichincha, Lloa, Quito, Pichincha, Ecuador",-0.1657227,-78.6043435,natural,volcano,-0.1657727,-0.1656727,-78.6043935,-78.6042935
+Avenida República del Salvador,"Avenida República del Salvador, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Plaza Foch,"Plaza Foch, Quito, Ecuador","Plaza Foch, Mariscal Sucre, Quito, Pichincha, 170524, Ecuador",-0.2028999,-78.4910536,highway,pedestrian,-0.2031562,-0.2026438,-78.4913053,-78.4908022
+Guápulo,"Guápulo, Quito, Ecuador","Guápulo, Itchimbia, Quito, Pichincha, 170107, Ecuador",-0.2015771,-78.4762975,place,suburb,-0.2215771,-0.1815771,-78.4962975,-78.4562975
+Catedral Metropolitana,"Catedral Metropolitana de Quito, Quito, Ecuador","Catedral Metropolitana Quito, Espejo, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2205234,-78.5124403,amenity,place_of_worship,-0.2208055,-0.2202102,-78.5128667,-78.5121038
+Avenida González Suárez,"Avenida González Suárez, Quito, Ecuador","Avenida González Suárez, Gonzalez Suarez, La Paz, Iñaquito, Quito, Pichincha, 170107, Ecuador",-0.1980708,-78.4792631,highway,secondary,-0.1984354,-0.197706,-78.4793795,-78.479147
+Avenida 6 de Diciembre,"Avenida 6 de Diciembre, Quito, Ecuador","Avenida 6 de Diciembre, Mariscal Sucre, Quito, Pichincha, 170526, Ecuador",-0.2084915,-78.4953904,highway,primary,-0.208628,-0.2083547,-78.4955669,-78.4952141
+Avenida de los Shyris,"Avenida de los Shyris, Quito, Ecuador","Avenida de los Shyris, Jipijapa, Iñaquito, Jipijapa, Quito, Pichincha, 170501, Ecuador",-0.1665175,-78.4792411,highway,secondary,-0.1679067,-0.1651267,-78.4794986,-78.4789925
+Calle García Moreno,"Calle García Moreno, Quito, Ecuador","Calle Gabriel García Moreno, Jesús del Gran Poder, Llano Chico, Quito, Pichincha, 170529, Ecuador",-0.1404663,-78.431063,highway,residential,-0.1407837,-0.140194,-78.432046,-78.4300937
+Mall El Jardín,"Mall El Jardín, Quito, Ecuador","Mall El Jardin, Avenida de la República, La Carolina, Iñaquito, Quito, Pichincha, 170507, Ecuador",-0.1901896,-78.4870307,building,retail,-0.1905509,-0.1899013,-78.4873959,-78.4866655
+Avenida 10 de Agosto,"Avenida 10 de Agosto, Quito, Ecuador","Avenida 10 de Agosto, Larrea, San Juan, Quito, Pichincha, 170402, Ecuador",-0.2142484,-78.5031285,highway,primary,-0.2144126,-0.2140842,-78.503228,-78.5030291
+Parque Metropolitano,"Parque Metropolitano Guangüiltagua, Quito, Ecuador","Parque Metropolitano Guangüiltangua, Iñaquito, Comuna Miraflores, Quito, Pichincha, Ecuador",-0.1782957,-78.4634846,leisure,park,-0.1937337,-0.1633436,-78.4740936,-78.4513284
+Tumbaco,"Tumbaco, Quito, Ecuador","Tumbaco, Quito, Pichincha, Ecuador",-0.2122548,-78.4044951,boundary,administrative,-0.2722713,-0.1426995,-78.4350686,-78.3609346
+Mercado Iñaquito,"Mercado Iñaquito, Quito, Ecuador","Estratagias Mercado, Avenida Río Coca, Las Acacias, Iñaquito, Jipijapa, Quito, Pichincha, 170137, Ecuador",-0.161942,-78.48425,building,commercial,-0.1620127,-0.1618546,-78.4843083,-78.4841869
+Jardín Botánico,"Jardín Botánico de Quito, Quito, Ecuador","Jardin Botánico de Quito, E6-264, La Carolina, Iñaquito, Quito, Pichincha, Ecuador",-0.1862788,-78.4861323,leisure,garden,-0.1871074,-0.1853978,-78.4865425,-78.4848821
+Plaza de San Francisco,"Plaza de San Francisco, Quito, Ecuador","Plaza de San Francisco, San Roque, San Marcos, Centro Histórico, Quito, Pichincha, 170405, Ecuador",-0.2207859,-78.5148967,highway,pedestrian,-0.2212604,-0.2201568,-78.5153423,-78.5143691
+Centro Comercial Iñaquito,"Centro Comercial Iñaquito, Quito, Ecuador","Centro Comercial Iñaquito, N36-152, Avenida Río Amazonas, La Carolina, Iñaquito, Quito, Pichincha, 170135, Ecuador",-0.1776605,-78.4847389,shop,mall,-0.1785606,-0.1765143,-78.4857943,-78.4840369
+Mitad del Mundo,"Ciudad Mitad del Mundo, Quito, Ecuador","Monumento a la Mitad del Mundo, San Francisco de la Pita, San Antonio, Quito, Pichincha, 170180, Ecuador",-0.0021957,-78.4558892,tourism,attraction,-0.0022319,-0.0021291,-78.4558952,-78.4557754
+Calle Isabel La Católica,"Calle Isabel La Católica, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Mercado Central,"Mercado Central, Quito, Ecuador","Mercado Central, Manabí, San Blas, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2198886,-78.5069701,amenity,marketplace,-0.2203974,-0.2196105,-78.5073075,-78.5067227
+El Batán,"El Batán, Quito, Ecuador","El Batán, El Batan, Iñaquito, Quito, Pichincha, 170504, Ecuador",-0.1846981,-78.4779507,highway,residential,-0.185565,-0.1837329,-78.4780243,-78.4777342
+Parque El Ejido,"Parque El Ejido, Quito, Ecuador","Parque El Ejido, Itchimbia, Quito, Pichincha, Ecuador",-0.2088646,-78.4980371,leisure,park,-0.2108037,-0.2069521,-78.5005298,-78.4960143
+Palacio Arzobispal,"Palacio Arzobispal, Quito, Ecuador","Palacio Arzobispal, Chile, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170401, Ecuador",-0.2196538,-78.5115959,shop,mall,-0.220004,-0.2192729,-78.5120241,-78.5111129
+Avenida Patria,"Avenida Patria, Quito, Ecuador","Avenida Patria, Mariscal Sucre, Quito, Pichincha, 170526, Ecuador",-0.2079743,-78.496688,highway,primary,-0.2081919,-0.2077601,-78.497071,-78.496307
+Quitumbe,"Quitumbe, Quito, Ecuador","Quitumbe, Quito, Pichincha, Ecuador",-0.3034643,-78.5381099,boundary,administrative,-0.3279142,-0.279265,-78.5593765,-78.5129825
+Scala,"Scala, Quito, Ecuador","Almacenes MONTERO (Scala Shopping), Bárbara Esparza, El Aromito, La Primavera, Cumbaya, Quito, Pichincha, 170901, Ecuador",-0.20782,-78.4256212,shop,department_store,-0.20787,-0.20777,-78.4256712,-78.4255712
+Avenida La Coruña,"Avenida La Coruña, Quito, Ecuador","Avenida la Coruña, La Paz, Mariscal Sucre, Quito, Pichincha, 170408, Ecuador",-0.2067837,-78.4819137,highway,secondary,-0.2074231,-0.2061602,-78.4820478,-78.4819045
+Avenida Eloy Alfaro,"Avenida Eloy Alfaro, Quito, Ecuador","Avenida Eloy Alfaro, La Carolina, Iñaquito, Quito, Pichincha, 170504, Ecuador",-0.1880987,-78.4814444,highway,residential,-0.1881557,-0.1880417,-78.4814791,-78.4814098
+Avenida 12 de Octubre,"Avenida 12 de Octubre, Quito, Ecuador","Avenida 12 de Octubre, Mariscal Sucre, Quito, Pichincha, 170109, Ecuador",-0.2050969,-78.4857444,highway,secondary,-0.205305,-0.2048887,-78.48609,-78.4853989
+Cruz Loma,"Cruz Loma, Quito, Ecuador","Cruz Loma, Quito, Pichincha, 170527, Ecuador",-0.1882745,-78.5350468,natural,peak,-0.1883245,-0.1882245,-78.5350968,-78.5349968
+La Marín,"La Marín, Quito, Ecuador","La Marin, San Juan de Calderón, San José de Morán, Calderón, Calderon, Quito, Pichincha, 170206, Ecuador",-0.071242,-78.4316268,highway,residential,-0.0712874,-0.0711961,-78.4323642,-78.4308894
+Avenida América,"Avenida América, Quito, Ecuador","Avenida América, Santa Clara, Belisario Quevedo, Quito, Pichincha, 170520, Ecuador",-0.1997786,-78.5006957,highway,primary,-0.2004622,-0.1990951,-78.5009235,-78.50047
+Chillogallo,"Chillogallo, Quito, Ecuador","Chillogallo, Quito, Pichincha, Ecuador",-0.2782011,-78.5710618,boundary,administrative,-0.2962814,-0.260116,-78.6093828,-78.5524388
+Ocho y Medio,"Ocho y Medio, Quito, Ecuador","Ocho y Medio, N24-353, Valladolid, La Floresta, Mariscal Sucre, Quito, Pichincha, 170525, Ecuador",-0.2075623,-78.4837505,amenity,cinema,-0.2076123,-0.2075123,-78.4838005,-78.4837005
+Paseo San Francisco,"Paseo San Francisco, Quito, Ecuador","Paseo San Francisco, Bárbara Esparza, El Aromito, La Primavera, Cumbaya, Quito, Pichincha, 170157, Ecuador",-0.1992504,-78.4371897,shop,mall,-0.1999537,-0.1985632,-78.4375136,-78.4357565
+Avenida Shyris,"Avenida Shyris, Quito, Ecuador","Avenida Shyris, San Antonio, Quito, Pichincha, 170180, Ecuador",-0.0083734,-78.4529957,highway,residential,-0.0083741,-0.0083727,-78.4530572,-78.4529342
+Vivarium,"Vivarium, Quito, Ecuador","Vivarium, Rumipamba, La Carolina, Iñaquito, Quito, Pichincha, 170507, Ecuador",-0.1849393,-78.4868247,office,yes,-0.1850858,-0.1847928,-78.4869849,-78.4866644
+Mercado de Santa Clara,"Mercado de Santa Clara, Quito, Ecuador","Mercado Santa Clara, Antonio de Ulloa, Santa Clara, Belisario Quevedo, Quito, Pichincha, 170520, Ecuador",-0.2000855,-78.4996957,shop,supermarket,-0.2001355,-0.2000355,-78.4997457,-78.4996457
+Rucu Pichincha,"Rucu Pichincha, Quito, Ecuador","Rucu Pichincha, Lloa, Quito, Pichincha, Ecuador",-0.1627104,-78.566707,natural,volcano,-0.1627604,-0.1626604,-78.566757,-78.566657
+Estadio Olímpico Atahualpa,"Estadio Olímpico Atahualpa, Quito, Ecuador","Estadio Olímpico Atahualpa, Manuel María Sánchez, El Batan, Iñaquito, Quito, Pichincha, 170504, Ecuador",-0.1775141,-78.4766126,leisure,stadium,-0.1786767,-0.176462,-78.4775218,-78.4757079
+Ocho y Medio cinema,"Ocho y Medio cinema, Quito, Ecuador","Ocho y Medio, N24-353, Valladolid, La Floresta, Mariscal Sucre, Quito, Pichincha, 170525, Ecuador",-0.2075623,-78.4837505,amenity,cinema,-0.2076123,-0.2075123,-78.4838005,-78.4837005
+Quicentro mall,"Quicentro mall, Quito, Ecuador","Quicentro Shopping, Avenida 6 de Diciembre, Iñaquito, Quito, Pichincha, 170135, Ecuador",-0.1762916,-78.4792493,shop,mall,-0.1768626,-0.1756965,-78.4807029,-78.4778373
+Centro Comercial El Recreo,"Centro Comercial El Recreo, Quito, Ecuador","Centro Comercial El Recreo, S/N, Avenida Pedro Vicente Maldonado, El Camal, La Magdalena, Quito, Pichincha, 170609, Ecuador",-0.2525036,-78.5229323,building,retail,-0.2537331,-0.2514561,-78.5240788,-78.521985
+Parque Itchimbía,"Parque Itchimbía, Quito, Ecuador","Parque Itchimbía, La Tola, Itchimbia, Quito, Pichincha, Ecuador",-0.2230614,-78.4997529,leisure,park,-0.2272222,-0.2190279,-78.5027064,-78.4963247
+Andean valley,"Andean valley, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+San Francisco church,"San Francisco church, Quito, Ecuador","Iglesia Pentecostal Unida Internacional del Ecuador, N4-158, Montúfar, San Marcos, Centro Histórico, Quito, Pichincha, 170403, Ecuador",-0.2217935,-78.5092987,amenity,place_of_worship,-0.2219123,-0.2216732,-78.509419,-78.5091783
+Bellavista,"Bellavista, Quito, Ecuador","Bellavista, La Merced, Quito, Pichincha, 170151, Ecuador",-0.2876174,-78.3997894,place,hamlet,-0.3076174,-0.2676174,-78.4197894,-78.3797894
+Ruta Viva,"Ruta Viva, Quito, Ecuador","Ruta Viva, Tola Grande, Tumbaco, Quito, Pichincha, 170902, Ecuador",-0.210989,-78.3694052,highway,trunk,-0.2115392,-0.2103336,-78.3706876,-78.3681735
+Solanda,"Solanda, Quito, Ecuador","Solanda, Quito, Pichincha, Ecuador",-0.2750492,-78.5412561,boundary,administrative,-0.2873099,-0.2629285,-78.5528086,-78.5285455
+Atahualpa Olympic Stadium,"Atahualpa Olympic Stadium, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Museo de la Ciudad,"Museo de la Ciudad, Quito, Ecuador","Museo de la Ciudad, S1-47, García Moreno, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170405, Ecuador",-0.2230731,-78.515011,tourism,museum,-0.2234988,-0.2226702,-78.515391,-78.5146092
+Carcelén,"Carcelén, Quito, Ecuador","Carcelén, Quito, Pichincha, Ecuador",-0.0895097,-78.47155,boundary,administrative,-0.1081725,-0.0708387,-78.4908405,-78.450416
+Parque Bicentenario,"Parque Bicentenario, Quito, Ecuador","Parque Bicentenario, La Luz, Kennedy, Quito, Pichincha, 170512, Ecuador",-0.1397057,-78.4878956,leisure,park,-0.1536172,-0.1262153,-78.4918029,-78.484077
+Avenida Colón,"Avenida Colón, Quito, Ecuador","Avenida Cristóbal Colón, Mariscal Sucre, Quito, Pichincha, 170523, Ecuador",-0.2020391,-78.4867313,highway,tertiary,-0.2021252,-0.201953,-78.4869363,-78.4865264
+Guamaní,"Guamaní, Quito, Ecuador","Guamaní, Quito, Pichincha, Ecuador",-0.334666,-78.5657488,boundary,administrative,-0.3602262,-0.3092382,-78.619545,-78.5468068
+Portugal,"Portugal, Quito, Ecuador","Portugal, Betania, Alangasi, Quito, Pichincha, 170151, Ecuador",-0.3063235,-78.4394231,highway,residential,-0.3064745,-0.3062406,-78.4398227,-78.4390444
+Colón,"Colón, Quito, Ecuador","Colón, Plaza de la Floresta, La Floresta, Mariscal Sucre, Quito, Pichincha, 170408, Ecuador",-0.2108723,-78.4823467,highway,bus_stop,-0.2109223,-0.2108223,-78.4823967,-78.4822967
+Casa de la Cultura,"Casa de la Cultura, Quito, Ecuador","Casa de la Cultura, Avenida 6 de Diciembre, Itchimbia, Quito, Pichincha, 170526, Ecuador",-0.2092069,-78.4962167,highway,bus_stop,-0.2092569,-0.2091569,-78.4962667,-78.4961667
+Sucre,"Sucre, Quito, Ecuador","Sucre, San Marcos, Centro Histórico, Quito, Pichincha, 170114, Ecuador",-0.2266541,-78.5082045,highway,residential,-0.226999,-0.2263082,-78.508643,-78.5077653
+Aeropuerto Internacional Mariscal Sucre,"Aeropuerto Internacional Mariscal Sucre, Quito, Ecuador","Conviasa, Salidas/Departures, Tababela, Quito, Pichincha, 170907, Ecuador",-0.1244019,-78.3598308,shop,travel_agency,-0.1244519,-0.1243519,-78.3598808,-78.3597808
+Mariscal district,"Mariscal district, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Volcán Pichincha,"Volcán Pichincha, Quito, Ecuador","Volcán Pichincha, Lloa, Quito, Pichincha, Ecuador",-0.1657227,-78.6043435,natural,volcano,-0.1657727,-0.1656727,-78.6043935,-78.6042935
+Casa del Alabado,"Casa del Alabado, Quito, Ecuador","Museo de Arte Precolombino Casa del Alabado, Cuenca, San Roque, San Marcos, Centro Histórico, Quito, Pichincha, 170405, Ecuador",-0.221416,-78.5160231,tourism,museum,-0.2215563,-0.2212362,-78.5161203,-78.5157726
+La Magdalena,"La Magdalena, Quito, Ecuador","La Magdalena, Quito, Pichincha, Ecuador",-0.2437944,-78.5259332,boundary,administrative,-0.2556809,-0.2315737,-78.5366266,-78.5138069
+Ruta del Chaquiñán,"Ruta Chaquiñán, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Parque La Alameda,"Parque La Alameda, Quito, Ecuador","La Alameda, Itchimbia, Quito, Pichincha, Ecuador",-0.2147518,-78.5019026,leisure,park,-0.2163057,-0.2131568,-78.5042843,-78.5005812
+El Labrador,"El Labrador, Quito, Ecuador","El Labrador, Isaac Albéniz, El Carmen, Kennedy, Quito, Pichincha, 170510, Ecuador",-0.1546296,-78.4863401,railway,station,-0.1596296,-0.1496296,-78.4913401,-78.4813401
+La Merced,"La Merced, Quito, Ecuador","La Merced, Quito, Pichincha, Ecuador",-0.2926113,-78.4002004,boundary,administrative,-0.3287444,-0.2617958,-78.4223876,-78.3636185
+Reina Victoria,"Reina Victoria, Quito, Ecuador","Reina Victoria, La Colón, Mariscal Sucre, Quito, Pichincha, 170522, Ecuador",-0.1983368,-78.4876306,highway,residential,-0.1987459,-0.1979291,-78.4877953,-78.4874623
+Juan León Mera,"Juan León Mera, Quito, Ecuador","Juan León Mera, Mariscal Sucre, Quito, Pichincha, 170526, Ecuador",-0.2069803,-78.4956029,highway,tertiary,-0.2073805,-0.2065801,-78.4958364,-78.4953693
+Avenida Maldonado,"Avenida Maldonado, Quito, Ecuador","Avenida Pedro Vicente Maldonado, Santo Tomás, Turubamba, Quito, Pichincha, 181719, Ecuador",-0.3341211,-78.550198,highway,primary,-0.3365182,-0.3317096,-78.5504178,-78.5498572
+Valladolid,"Valladolid, Quito, Ecuador","Valladolid, La Floresta, Mariscal Sucre, Quito, Pichincha, 123456, Ecuador",-0.2109246,-78.4847732,highway,residential,-0.2122169,-0.2098237,-78.4858026,-78.4840835
+Cotocollao,"Cotocollao, Quito, Ecuador","Cotocollao, El Condado, Quito, Pichincha, Ecuador",-0.1159639,-78.5001084,boundary,administrative,-0.1293662,-0.1020255,-78.5066162,-78.4938165
+Andean peaks,"Andean peaks, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Cotopaxi National Park,"Cotopaxi National Park, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Avenida Simón Bolívar,"Avenida Simón Bolívar, Quito, Ecuador","Avenida Simón Bolívar, Entrada Forestal, Puengasí, Quito, Pichincha, 170404, Ecuador",-0.240965,-78.4945256,highway,trunk,-0.2423771,-0.2395492,-78.4960552,-78.4929827
+Capilla del Hombre,"Capilla del Hombre, Quito, Ecuador","Museo Capilla del Hombre, Feliza Pazmiño, Bellavista, Iñaquito, Quito, Pichincha, 170504, Ecuador",-0.1907611,-78.4694694,tourism,museum,-0.191019,-0.1906099,-78.4696191,-78.4693197
+Rocafuerte,"Rocafuerte, Quito, Ecuador","Rocafuerte, Nayón, Nayon, Quito, Pichincha, 170529, Ecuador",-0.156851,-78.4421869,highway,residential,-0.1572297,-0.1564723,-78.4422409,-78.4421329
+Metrobus,"Metrobus, Quito, Ecuador","Metrobus Q, De los Eucaliptos, Agua Clara, Ponceano, El Condado, Quito, Pichincha, 170315, Ecuador",-0.1105351,-78.4881002,amenity,parking,-0.1105851,-0.1104851,-78.4881502,-78.4880502
+Mercado Mayorista,"Mercado Mayorista, Quito, Ecuador","Mercado Mayorista, Avenida Teniente Hugo Ortiz, El Carmen, Turubamba, Solanda, Quito, Pichincha, 170605, Ecuador",-0.2727877,-78.537928,highway,bus_stop,-0.2728377,-0.2727377,-78.537978,-78.537878
+Monteserrín,"Monteserrín, Quito, Ecuador","Monteserrin, Los Laureles, Jipijapa, Quito, Pichincha, 170124, Ecuador",-0.1571629,-78.463363,place,quarter,-0.1602631,-0.1533957,-78.4666998,-78.4596421
+Pontificia Universidad Católica del Ecuador,"Pontificia Universidad Católica del Ecuador, Quito, Ecuador","Pontificia Universidad Católica del Ecuador (PUCE), Avenida 12 de Octubre, La Floresta, Mariscal Sucre, Quito, Pichincha, 170413, Ecuador",-0.2100419,-78.4917316,amenity,university,-0.2114791,-0.2082467,-78.4935366,-78.4890909
+La Compañía church,"La Compañía church, Quito, Ecuador","Iglesia de la Compañia de Jesus, Sucre, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2207891,-78.5138343,amenity,place_of_worship,-0.221081,-0.2204368,-78.5140981,-78.5135235
+Interoceánica,"Interoceánica, Quito, Ecuador","interoceanica, El Cangahual, Leopold Chavez, Tumbaco, Quito, Pichincha, 170181, Ecuador",-0.2280563,-78.3993293,highway,bus_stop,-0.2281063,-0.2280063,-78.3993793,-78.3992793
+Taxis,"Taxis, Quito, Ecuador","Conpania de Taxis Ejecutivos, EcoRuta-Vía a Nono Sta. Isabel, Barrio Pueblo Nuevo, El Condado, Atucucho, Quito, Pichincha, 170304, Ecuador",-0.118222,-78.5155076,office,company,-0.1182528,-0.1181911,-78.515557,-78.5154581
+Universidad Central del Ecuador,"Universidad Central del Ecuador, Quito, Ecuador","Universidad Central del Ecuador, Avenida Universitaria, Miraflores Bajo, San Juan, Quito, Pichincha, 170411, Ecuador",-0.1999868,-78.5061861,amenity,university,-0.2028919,-0.1972063,-78.5117327,-78.5005559
+Ipiales,"Ipiales, Quito, Ecuador","Ipiales, La Merced, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2177527,-78.51506,highway,footway,-0.217845,-0.2173518,-78.5151164,-78.5148133
+La Pradera,"La Pradera, Quito, Ecuador","La Pradera, Iñaquito, Quito, Pichincha, Ecuador",-0.194099,-78.4895669,place,neighbourhood,-0.1987167,-0.1885059,-78.4950402,-78.4835123
+Jesús del Gran Poder,"Jesús del Gran Poder, Quito, Ecuador","Jesús del Gran Poder, Llano Chico, Quito, Pichincha, 170529, Ecuador",-0.1429294,-78.4311175,place,hamlet,-0.1629294,-0.1229294,-78.4511175,-78.4111175
+Mercado de La Floresta,"Mercado de La Floresta, Quito, Ecuador","Mercado La Floresta, Francisco Galavis, La Floresta, Mariscal Sucre, Quito, Pichincha, 170525, Ecuador",-0.2068543,-78.4854749,amenity,marketplace,-0.2069843,-0.2067242,-78.4856151,-78.4853347
+Ochoymedio cinema,"Ochoymedio cinema, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Carondelet presidential palace,"Carondelet presidential palace, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Tababela,"Tababela, Quito, Ecuador","Tababela, Quito, Pichincha, 170907, Ecuador",-0.1847736,-78.3446788,boundary,administrative,-0.2101367,-0.0894703,-78.3869554,-78.3290192
+Mercado de San Roque,"Mercado de San Roque, Quito, Ecuador","Mercado mayorista de San Roque, Cumandá, La Victoria, Centro Histórico, Quito, Pichincha, 170405, Ecuador",-0.2195091,-78.5215831,building,yes,-0.2200787,-0.2189395,-78.5220283,-78.521138
+Garcia Moreno street,"Garcia Moreno street, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Plaza Argentina,"Plaza Argentina, Quito, Ecuador","Plaza Argentina, Batan Alto, La Carolina, Iñaquito, Quito, Pichincha, Ecuador",-0.1908222,-78.4813693,leisure,park,-0.191283,-0.1903927,-78.4818154,-78.4809247
+Avenida Mariscal Sucre,"Avenida Mariscal Sucre, Quito, Ecuador","Avenida Mariscal Sucre, Carcelén, El Condado, Quito, Pichincha, 170310, Ecuador",-0.1025568,-78.4890568,highway,primary,-0.1027102,-0.1022488,-78.4901098,-78.4879801
+Naciones Unidas boulevard,"Naciones Unidas boulevard, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Chaquiñán trail,"Chaquiñán trail, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Avenida Orellana,"Avenida Orellana, Quito, Ecuador","Avenida Francisco de Orellana, La Paz, Iñaquito, Quito, Pichincha, 170517, Ecuador",-0.1999319,-78.482613,highway,secondary,-0.1999769,-0.1998868,-78.4826542,-78.4825719
+Church of La Compañía,"Church of La Compañía, Quito, Ecuador","Iglesia de la Compañia de Jesus, García Moreno, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2207891,-78.5138343,amenity,place_of_worship,-0.221081,-0.2204368,-78.5140981,-78.5135235
+Andean city,"Andean city, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ganesha,"Ganesha, Quito, Ecuador","Edificio Ganesha, El Mercurio, Batan Bajo, Iñaquito, Quito, Pichincha, 170505, Ecuador",-0.1745444,-78.4790854,building,apartments,-0.174616,-0.1744728,-78.4791463,-78.4790245
+Lakshmi,"Lakshmi, Quito, Ecuador","Lakshmi Spa De Uñas, Galo Plaza Lasso, San José de Morán, Carapungo, Calderon, Quito, Pichincha, 170204, Ecuador",-0.0924108,-78.4497252,shop,beauty,-0.0924608,-0.0923608,-78.4497752,-78.4496752
+De los Shyris,"De los Shyris, Quito, Ecuador","IGLESIA DEL PACTO EVANGELICO DEL ECUADOR, Avenida de los Shyris, Jipijapa, Iñaquito, Jipijapa, Quito, Pichincha, 170137, Ecuador",-0.1684062,-78.4792353,building,church,-0.1684867,-0.1683285,-78.4793681,-78.4791026
+Chimbacalle,"Chimbacalle, Quito, Ecuador","Chimbacalle, Quito, Pichincha, Ecuador",-0.2432812,-78.5122503,boundary,administrative,-0.2543882,-0.2320942,-78.5222506,-78.5051662
+Casa de la Cultura Ecuatoriana,"Casa de la Cultura Ecuatoriana, Quito, Ecuador","Casa de la Cultura Ecuatoriana, Avenida 12 de Octubre, Guápulo, Itchimbia, Quito, Pichincha, 170413, Ecuador",-0.21011,-78.4953883,tourism,museum,-0.2109245,-0.2093473,-78.4959371,-78.4948383
+La Zona,"La Zona, Quito, Ecuador","La zona, Juan Pablo Arenas, Larrea, San Juan, Quito, Pichincha, 170402, Ecuador",-0.2127879,-78.5042643,amenity,fast_food,-0.2128379,-0.2127379,-78.5043143,-78.5042143
+Mindo Cloud Forest,"Mindo Cloud Forest, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+La Mariscal district,"La Mariscal district, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Intiñan Museum,"Intiñan Museum, Quito, Ecuador","Museo de Sitio Intiñan, La Mitad Del Mundo, San Antonio, Quito, Pichincha, 170180, Ecuador",-0.0008563,-78.4545358,tourism,museum,-0.001203,-0.0001475,-78.4548417,-78.4541537
+Plaza de Santo Domingo,"Plaza de Santo Domingo, Quito, Ecuador","Plaza de Santo Domingo, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170403, Ecuador",-0.2237187,-78.5128273,highway,pedestrian,-0.2241493,-0.2232838,-78.513175,-78.5123791
+Santa Clara market,"Santa Clara market, Quito, Ecuador","Mercado Santa Clara, Versalles, Santa Clara, Belisario Quevedo, Quito, Pichincha, 170526, Ecuador",-0.199998,-78.4993644,shop,supermarket,-0.200048,-0.199948,-78.4994144,-78.4993144
+Kraków,"Kraków, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Intiñan Solar Museum,"Intiñan Solar Museum, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+U.S,"U.S, Quito, Ecuador","San Martin, Sigsipamba, La Argelia, Quito, Pichincha, 170605, Ecuador",-0.2780127,-78.5288956,amenity,school,-0.2780627,-0.2779627,-78.5289456,-78.5288456
+New Town,"New Town, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Art gallery,"Art gallery, Quito, Ecuador","Nudo street art gallery, Lugo, La Floresta, Mariscal Sucre, Quito, Pichincha, 170525, Ecuador",-0.2086599,-78.4828904,tourism,artwork,-0.2087099,-0.2086099,-78.4829404,-78.4828404
+Av. González Suárez N27 142,"Av. González Suárez N27 142, Quito, Ecuador","Hotel Quito, N27-142, Avenida González Suárez, Mariscal Sucre, Quito, Pichincha, 170107, Ecuador",-0.2016629,-78.4798503,building,hotel,-0.2020884,-0.2012683,-78.4800626,-78.4796442
+Plaza Artigas,"Plaza Artigas, Quito, Ecuador","Plaza Artigas, La Paz, Mariscal Sucre, Quito, Pichincha, 170109, Ecuador",-0.2036244,-78.4826786,highway,secondary,-0.2038183,-0.2033955,-78.4831151,-78.4826691
+Quicentro Shopping mall,"Quicentro Shopping mall, Quito, Ecuador","Quicentro Shopping, Avenida Naciones Unidas, Iñaquito, Quito, Pichincha, 170135, Ecuador",-0.1762916,-78.4792493,shop,mall,-0.1768626,-0.1756965,-78.4807029,-78.4778373
+San Juan,"San Juan, Quito, Ecuador","San Juan, Quito, Pichincha, Ecuador",-0.2099033,-78.5259131,boundary,administrative,-0.2200879,-0.201091,-78.55176,-78.49939
+Central,"Central, Quito, Ecuador","Mercado Central, Manabí, San Blas, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2198886,-78.5069701,amenity,marketplace,-0.2203974,-0.2196105,-78.5073075,-78.5067227
+Guayasamin Museum,"Guayasamin Museum, Quito, Ecuador","Museo Oswaldo Guayasamín, Mariano Calvache, Bellavista, Iñaquito, Quito, Pichincha, 170515, Ecuador",-0.1904692,-78.4690071,tourism,museum,-0.191121,-0.1899274,-78.4698951,-78.468041
+La Ecuatoriana,"La Ecuatoriana, Quito, Ecuador","La Ecuatoriana, Quito, Pichincha, Ecuador",-0.3085945,-78.5832157,boundary,administrative,-0.3434719,-0.2736176,-78.612869,-78.5583741
+Mercado Chiriyacu,"Mercado Chiriyacu, Quito, Ecuador","MERCADO CHIRIYACU, Calvas, El Camal, Chimbacalle, Quito, Pichincha, 170609, Ecuador",-0.251066,-78.5189328,amenity,fast_food,-0.251116,-0.251016,-78.5189828,-78.5188828
+Parque Las Cuadras,"Parque Las Cuadras, Quito, Ecuador","Parque las Cuadras, Quitumbe, Quito, Pichincha, Ecuador",-0.2871096,-78.5478675,leisure,park,-0.2896392,-0.2838433,-78.5501214,-78.5454881
+La Y,"La Y, Quito, Ecuador","La Y, Pintag, Quito, Pichincha, 170811, Ecuador",-0.3638533,-78.3960413,place,neighbourhood,-0.3738533,-0.3538533,-78.4060413,-78.3860413
+World Trade Center,"World Trade Center, Quito, Ecuador","World Trade Center, Avenida 12 de Octubre, La Floresta, Mariscal Sucre, Quito, Pichincha, 170109, Ecuador",-0.2050361,-78.4847748,building,hotel,-0.2052363,-0.2048359,-78.4850026,-78.484547
+Church of La Compañía de Jesús,"Church of La Compañía de Jesús, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Espejo,"Espejo, Quito, Ecuador","Espejo, La Ecuatoriana, Quito, Pichincha, 170617, Ecuador",-0.305301,-78.5715139,place,quarter,-0.315301,-0.295301,-78.5815139,-78.5615139
+Iglesia y Convento de San Francisco,"Iglesia y Convento de San Francisco, Quito, Ecuador","Iglesia y Convento de San Francisco, Plaza de San Francisco, San Roque, San Marcos, Centro Histórico, Quito, Pichincha, 170405, Ecuador",-0.2204769,-78.5152581,amenity,place_of_worship,-0.2205269,-0.2204269,-78.5153081,-78.5152081
+Arrayanes Country Club,"Arrayanes Country Club, Quito, Ecuador","Arrayanes Country Club, Urceniso Lopez Baquero, Mangahuantag, Puembo, Quito, Pichincha, 170905, Ecuador",-0.1574477,-78.3871046,leisure,sports_centre,-0.1629815,-0.1510733,-78.3913674,-78.3819284
+La Paz,"La Paz, Quito, Ecuador","La Paz, Iñaquito, Quito, Pichincha, Ecuador",-0.1985515,-78.4813508,boundary,administrative,-0.2073541,-0.1899421,-78.4864481,-78.4729096
+Túnel Guayasamín,"Túnel Guayasamín, Quito, Ecuador","Túnel Guayasamín, Bellavista, Iñaquito, Quito, Pichincha, 170504, Ecuador",-0.191685,-78.4725577,highway,primary,-0.1933905,-0.1899141,-78.4780347,-78.4669577
+Avenida Portugal,"Avenida Portugal, Quito, Ecuador","Avenida Portugal, La Carolina, Iñaquito, Quito, Pichincha, 170504, Ecuador",-0.18168,-78.4810502,highway,secondary,-0.1818145,-0.1815454,-78.4817907,-78.4803097
+Andean capital,"Andean capital, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Shiva,"Shiva, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Krishna,"Krishna, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Virgin statue,"Virgin statue, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Simón Bolívar,"Simón Bolívar, Quito, Ecuador","Simón Bolívar, Urbanización Ciudad de Quito, Conocoto, Quito, Pichincha, 170409, Ecuador",-0.2847002,-78.484982,highway,residential,-0.2874694,-0.2823969,-78.4905898,-78.4831957
+JW Marriott,"JW Marriott, Quito, Ecuador","JW Marriott, Avenida Río Amazonas, La Pradera, Iñaquito, Quito, Pichincha, 170518, Ecuador",-0.1966452,-78.4886821,tourism,hotel,-0.1971968,-0.1960248,-78.4890307,-78.4882936
+Zazu,"Zazu, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Casa Gangotena,"Casa Gangotena, Quito, Ecuador","Ministerio de Salud Publica Casa Cuna Gangotena Posse, E2-179, Vicente Rocafuerte, La Loma, San Marcos, Centro Histórico, Quito, Pichincha, 170114, Ecuador",-0.2268185,-78.5102934,building,hospital,-0.2270213,-0.226617,-78.5105099,-78.5101257
+Calle de las Siete Cruces,"Calle de las Siete Cruces, Quito, Ecuador","García Moreno, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2204339,-78.5129822,highway,residential,-0.2219504,-0.2188931,-78.5143262,-78.5116661
+Mercado de San Francisco,"Mercado de San Francisco, Quito, Ecuador","Mercado, Quito, San José de Coca, Coca, Francisco de Orellana, Orellana, 220202, Ecuador",-0.4663598,-76.9874912,shop,supermarket,-0.4665405,-0.4661791,-76.9876736,-76.9873089
+La Basílica del Voto Nacional,"La Basílica del Voto Nacional, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Calle Guipúzcoa,"Calle Guipúzcoa, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Centro de Arte Contemporaneo,"Centro de Arte Contemporaneo, Quito, Ecuador","Centro de Arte Contemporaneo de Quito, Estados Unidos, San Juan, Quito, Pichincha, 170401, Ecuador",-0.2112497,-78.5075758,amenity,parking,-0.2117289,-0.2107583,-78.5076873,-78.5069593
+VulQano Park,"VulQano Park, Quito, Ecuador","Vulqano Park, Belisario Quevedo, Quito, Pichincha, Ecuador",-0.192491,-78.5173212,leisure,park,-0.193124,-0.1920673,-78.5181659,-78.5157841
+Museo de Ciencias Naturales,"Museo de Ciencias Naturales, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Panamericana,"Panamericana, Quito, Ecuador","panamericana, Chamizal, El Quinche, Quito, Pichincha, 170911, Ecuador",-0.1043152,-78.2972317,highway,residential,-0.1044901,-0.1041404,-78.2973364,-78.297127
+UNESCO World Heritage Sites,"UNESCO World Heritage Sites, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Jesuit church,"Jesuit church, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Museo Nacional,"Museo Nacional, Quito, Ecuador","Museo Nacional, Avenida Patria, Mariscal Sucre, Quito, Pichincha, 170526, Ecuador",-0.209581,-78.4951685,tourism,museum,-0.209631,-0.209531,-78.4952185,-78.4951185
+La Ipiales,"La Ipiales, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+La Ofelia,"La Ofelia, Quito, Ecuador","La Ofelia, Ponceano, El Condado, Quito, Pichincha, Ecuador",-0.1183182,-78.4842227,place,neighbourhood,-0.1212138,-0.1153188,-78.4911054,-78.479629
+El Nacional,"El Nacional, Quito, Ecuador","El Nacional, Batan Bajo, Iñaquito, Quito, Pichincha, 170505, Ecuador",-0.1723415,-78.4795365,highway,residential,-0.172931,-0.1717521,-78.4796362,-78.4794369
+Scala in Cumbayá,"Scala in Cumbayá, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Plaza Cumbayá,"Plaza Cumbayá, Quito, Ecuador","Plaza Cumbaya, Avenida Oswaldo Guayasamín, Centro Comercial Cumbaya, San Juan, La Primavera, Cumbaya, Quito, Pichincha, 170157, Ecuador",-0.1972706,-78.4379361,building,commercial,-0.1973697,-0.1971716,-78.4380275,-78.4378447
+La Vírgen del Panecillo,"La Vírgen del Panecillo, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Centro Islámico del Ecuador,"Centro Islámico del Ecuador, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Guayllabamba river basin,"Guayllabamba river basin, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Camino de Orellana,"Camino de Orellana, Quito, Ecuador","Camino de Orellana, Guápulo, Itchimbia, Quito, Pichincha, 170107, Ecuador",-0.1973653,-78.4762674,highway,residential,-0.199583,-0.1955734,-78.4773889,-78.4747237
+Guayllabamba River,"Guayllabamba River, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ruku Pichincha,"Ruku Pichincha, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Guayllabamba valley,"Guayllabamba valley, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Pululahua Geobotanical Reserve,"Pululahua Geobotanical Reserve, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Climate,"Climate, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Metropolitan District,"Metropolitan District, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+El Trole,"El Trole, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Old Mariscal Sucre International Airport,"Old Mariscal Sucre International Airport, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Poland,"Poland, Quito, Ecuador","Embajada de Polonia, N24-423, General Leonidas Plaza Gutierrez, Mariscal Sucre, Quito, Pichincha, 170523, Ecuador",-0.2033402,-78.4873253,office,diplomatic,-0.2033902,-0.2032902,-78.4873753,-78.4872753
+Hotel Plaza Grande,"Hotel Plaza Grande, Quito, Ecuador","Plaza Grande, Chile, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2195057,-78.5119646,tourism,hotel,-0.2195557,-0.2194557,-78.5120146,-78.5119146
+Basilica of San Francisco,"Basilica of San Francisco, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Church of El Sagrario,"Church of El Sagrario, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Church of Santo Domingo,"Church of Santo Domingo, Quito, Ecuador","La Iglesia de Jesucristo de los Santos de los Últimos Días, Diego de Almagro, Conjunto Habitacional Bonsai II, Puertas del sol Las Acacias, Conocoto, Quito, Pichincha, 170910, Ecuador",-0.2008455,-78.4876473,amenity,place_of_worship,-0.2010661,-0.2006287,-78.4877734,-78.4874553
+Central Park,"Central Park, Quito, Ecuador","Edificio Central Park, Carlos Tobar, La Carolina, Batan Alto, La Carolina, Iñaquito, Quito, Pichincha, 170518, Ecuador",-0.190692,-78.484944,building,yes,-0.1908503,-0.1905317,-78.4850884,-78.4847995
+Av. de la República,"Av. de la República, Quito, Ecuador","Avenida de la República, La Pradera, Iñaquito, Quito, Pichincha, 170518, Ecuador",-0.1913721,-78.4860874,highway,secondary,-0.1916256,-0.1911186,-78.4861948,-78.4859799
+Maquipucuna Reserve,"Maquipucuna Reserve, Quito, Ecuador","Centro de recepción de visitantes de la Reserva Biológica Maquipucuna, Via a Marianitas, Marianitas, Nanegal, Quito, Pichincha, Ecuador",0.1243586,-78.6292297,tourism,hotel,0.1243086,0.1244086,-78.6292797,-78.6291797
+National Museum of Ecuador,"National Museum of Ecuador, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Crime,"Crime, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Tuenti,"Tuenti, Quito, Ecuador","Tuenti, El Comercio, Batan Bajo, Iñaquito, Quito, Pichincha, 170505, Ecuador",-0.1761482,-78.4792697,office,telecommunication,-0.1761527,-0.1761437,-78.479275,-78.4792643
+Cumanda,"Cumanda, Quito, Ecuador","Cumanda, Miracruz, Nanegal, Quito, Pichincha, Ecuador",0.1378019,-78.6749397,highway,tertiary,0.1371452,0.1389724,-78.6765316,-78.6742611
+Carchi,"Carchi, Quito, Ecuador","Carchi, La Chilena, San Juan, Quito, Pichincha, 170402, Ecuador",-0.2125772,-78.5116271,highway,residential,-0.2126346,-0.2124966,-78.5123928,-78.5108594
+Reina del Camino,"Reina del Camino, Quito, Ecuador","Reina del Camino, 18 de Septiembre, Larrea, San Juan, Quito, Pichincha, 170526, Ecuador",-0.2053397,-78.5003354,shop,travel_agency,-0.2053897,-0.2052897,-78.5003854,-78.5002854
+Ofelia station,"Ofelia station, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Yellow Bike,"Yellow Bike, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Cafe Mosaico,"Cafe Mosaico, Quito, Ecuador","Café Mosaico, Manuel Samaniego, San Blas, La Tola, Itchimbia, Quito, Pichincha, 170403, Ecuador",-0.2206592,-78.5034209,amenity,restaurant,-0.2207092,-0.2206092,-78.5034709,-78.5033709
+City Museum,"City Museum, Quito, Ecuador","Museo de la Ciudad, S1-47, García Moreno, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170405, Ecuador",-0.2230731,-78.515011,tourism,museum,-0.2234988,-0.2226702,-78.515391,-78.5146092
+Tianguez,"Tianguez, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Art galleries,"Art galleries, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Sleep,"Sleep, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Wilson,"Wilson, Quito, Ecuador","Barrio Wilson, Pifo, Quito, Pichincha, Ecuador",-0.2310792,-78.3512672,place,neighbourhood,-0.232917,-0.2297467,-78.3530814,-78.3495891
+El Maple,"El Maple, Quito, Ecuador","El Maple, Joaquin Pinto, Mariscal Sucre, Quito, Pichincha, 170524, Ecuador",-0.2037618,-78.491163,amenity,restaurant,-0.2038258,-0.2036984,-78.4912256,-78.4911
+Aleida's Hostal,"Aleida's Hostal, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Mid-range,"Mid-range, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Splurge,"Splurge, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Hotel,"Hotel, Quito, Ecuador","hotel, 244, Avenida Pedro Vicente Maldonado, Ejercito Nacional, Quitumbe, Quito, Pichincha, 170123, Ecuador",-0.3075242,-78.5476025,building,yes,-0.3076509,-0.3074498,-78.5476749,-78.5475474
+Teleférico Cable Car,"Teleférico Cable Car, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Condado,"Condado, Quito, Ecuador","Río Yanacona, El Condado, Quito, Pichincha, 170134, Ecuador",-0.102792,-78.5025725,highway,residential,-0.1048352,-0.1012882,-78.5042902,-78.501569
+La Vicentina,"La Vicentina, Quito, Ecuador","La Vicentina, Guápulo, Itchimbia, Quito, Pichincha, 170112, Ecuador",-0.2175058,-78.4891348,place,neighbourhood,-0.2229027,-0.2124021,-78.4920963,-78.4845899
+Coast,"Coast, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Church and Monastery of San Francisco,"Church and Monastery of San Francisco, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Mercado San Roque,"Mercado San Roque, Quito, Ecuador","Mercado mayorista de San Roque, Cumandá, La Victoria, Centro Histórico, Quito, Pichincha, 170405, Ecuador",-0.2195091,-78.5215831,building,yes,-0.2200787,-0.2189395,-78.5220283,-78.521138
+Parque Lineal,"Parque Lineal, Quito, Ecuador","Parque Lineal, Pomasqui, Quito, Pichincha, Ecuador",-0.0683879,-78.4785609,leisure,park,-0.0692333,-0.0673785,-78.4790367,-78.4777305
+Avenida Occidental,"Avenida Occidental, Quito, Ecuador","Nueva Avenida Occidental, Sierra Hermosa, Guamaní, Quito, Pichincha, 170705, Ecuador",-0.3257347,-78.5688651,highway,residential,-0.3269936,-0.3244762,-78.5692424,-78.5684891
+Islamic community space,"Islamic community space, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Jumu‘ah,"Jumu‘ah, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Transportation,"Transportation, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Quitumbe terminal,"Quitumbe terminal, Quito, Ecuador","Terminal Terrestre Urbano e Interprovincial Quitumbe, Avenida Condor Ñan, Quitumbe, Quito, Pichincha, 170702, Ecuador",-0.295713,-78.5563262,amenity,bus_station,-0.2963799,-0.2950737,-78.5570467,-78.5556676
+Pilates studio,"Pilates studio, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Islamic institutions,"Islamic institutions, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Islamic centers,"Islamic centers, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Mallorca,"Mallorca, Quito, Ecuador","Mallorca, La Floresta, Mariscal Sucre, Quito, Pichincha, 170408, Ecuador",-0.2100077,-78.4831112,highway,residential,-0.211063,-0.2091069,-78.4836726,-78.482286
+Iglesia y Monasterio de San Francisco,"Iglesia y Monasterio de San Francisco, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+La Gasca,"La Gasca, Quito, Ecuador","La Gasca, Ignacio de Quezada, Pambachupa, Belisario Quevedo, Quito, Pichincha, 170147, Ecuador",-0.1900664,-78.5097929,highway,bus_stop,-0.1901164,-0.1900164,-78.5098429,-78.5097429
+Comité del Pueblo,"Comité del Pueblo, Quito, Ecuador","Comite del Pueblo, Puertas del Sol, Quito, Pichincha, Ecuador",-0.1120682,-78.4687958,boundary,administrative,-0.1282705,-0.0962081,-78.4800453,-78.4494855
+church of Guápulo,"church of Guápulo, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Guápulo tunnel,"Guápulo tunnel, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Community centers,"Community centers, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Almuerzos,"Almuerzos, Quito, Ecuador","Almuerzos, Casarez, Bellavista, Iñaquito, Quito, Pichincha, 170504, Ecuador",-0.1888612,-78.4723866,amenity,restaurant,-0.1889112,-0.1888112,-78.4724366,-78.4723366
+Virgen statue,"Virgen statue, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Jardín mall,"Jardín mall, Quito, Ecuador","MyWatch SmartWatches Mall El Jardín, Avenida Río Amazonas, La Carolina, Iñaquito, Quito, Pichincha, 170122, Ecuador",-0.1900551,-78.4873117,shop,electronics,-0.1901051,-0.1900051,-78.4873617,-78.4872617
+Santuario de Guápulo,"Santuario de Guápulo, Quito, Ecuador","Santuario Católico Nuestra Señora de Guápulo, 27-38, El Calvario, Guápulo, Itchimbia, Quito, Pichincha, 170107, Ecuador",-0.200077,-78.4753684,amenity,place_of_worship,-0.2003604,-0.1997871,-78.4754864,-78.4751497
+La Calle de las Siete Cruces,"La Calle de las Siete Cruces, Quito, Ecuador","La Iglesia de El Sagrario, García Moreno, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2206327,-78.512734,amenity,place_of_worship,-0.2208859,-0.2203579,-78.5130054,-78.5124605
+Avenida de la Prensa,"Avenida de la Prensa, Quito, Ecuador","Avenida de la Prensa, Rumipamba, Quito, Pichincha, 170510, Ecuador",-0.1608617,-78.4876531,highway,primary,-0.161009,-0.1607144,-78.4876807,-78.4876256
+La Ferroviaria,"La Ferroviaria, Quito, Ecuador","La Ferroviaria, Quito, Pichincha, Ecuador",-0.255578,-78.5107318,boundary,administrative,-0.2732634,-0.2380645,-78.5274693,-78.4984746
+La Tola,"La Tola, Quito, Ecuador","La Tola, Itchimbia, Quito, Pichincha, 170114, Ecuador",-0.2283497,-78.5025043,place,hamlet,-0.2483497,-0.2083497,-78.5225043,-78.4825043
+Mayorista,"Mayorista, Quito, Ecuador","Mayorista, Solanda, Quito, Pichincha, Ecuador",-0.2700801,-78.5331775,place,neighbourhood,-0.2735026,-0.2684815,-78.5375072,-78.5308015
+Chiriyacu,"Chiriyacu, Quito, Ecuador","Chiriyacu, Teodoro De La Torre, El Camal, Chimbacalle, Quito, Pichincha, 170609, Ecuador",-0.2489122,-78.5192771,highway,platform,-0.2491271,-0.2486973,-78.5193972,-78.519157
+La Prensa,"La Prensa, Quito, Ecuador","La Prensa, N56-176, Avenida de la Prensa, La Luz, Kennedy, Quito, Pichincha, 170301, Ecuador",-0.1341587,-78.4935406,amenity,clinic,-0.1342006,-0.1341312,-78.4935678,-78.493512
+Jipijapa,"Jipijapa, Quito, Ecuador","Jipijapa, Comuna Miraflores, Quito, Pichincha, Ecuador",-0.1617202,-78.4702383,boundary,administrative,-0.170929,-0.1525755,-78.486914,-78.4484454
+Kennedy,"Kennedy, Quito, Ecuador","Kennedy, Quito, Pichincha, Ecuador",-0.1409461,-78.4813638,boundary,administrative,-0.1615348,-0.1201994,-78.4940569,-78.4635024
+Akí,"Akí, Quito, Ecuador","Akí, Gabriel García Moreno, Urbanización Ciudad de Quito, Conocoto, Quito, Pichincha, 171171, Ecuador",-0.2954246,-78.4793762,shop,supermarket,-0.2956312,-0.295256,-78.4795592,-78.4791639
+Condado Shopping,"Condado Shopping, Quito, Ecuador","Condado Shopping, John F. Kennedy, Ponceano, El Condado, Quito, Pichincha, 170315, Ecuador",-0.1031804,-78.4902116,shop,mall,-0.1032304,-0.1031304,-78.4902616,-78.4901616
+Swissôtel,"Swissôtel, Quito, Ecuador","Swissotel, Avenida 12 de Octubre, La Floresta, Mariscal Sucre, Quito, Pichincha, 170109, Ecuador",-0.2053575,-78.4855069,tourism,hotel,-0.2055824,-0.2051585,-78.4857514,-78.4852667
+Club Rancho San Francisco,"Club Rancho San Francisco, Quito, Ecuador","Club Rancho San Francisco, Eugenio Espejo, San Vicente, Tanda, Nayon, Quito, Pichincha, 170530, Ecuador",-0.1833478,-78.4425138,leisure,sports_centre,-0.1862638,-0.1803843,-78.443903,-78.4410929
+Valle de Los Chillos,"Valle de Los Chillos, Quito, Ecuador","Buses al Valle de los Chillos, Avenida Isabel La Católica, La Floresta, Mariscal Sucre, Quito, Pichincha, 170136, Ecuador",-0.2084681,-78.4889224,highway,bus_stop,-0.2085181,-0.2084181,-78.4889724,-78.4888724
+Andean mountains,"Andean mountains, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Islamic community,"Islamic community, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Católica,"Católica, Quito, Ecuador","Pontificia Universidad Católica del Ecuador (PUCE), Avenida 12 de Octubre, La Floresta, Mariscal Sucre, Quito, Pichincha, 170413, Ecuador",-0.2100419,-78.4917316,amenity,university,-0.2114791,-0.2082467,-78.4935366,-78.4890909
+la Avenida 10 de Agosto,"la Avenida 10 de Agosto, Quito, Ecuador","La Casa de los Sellos, N21-11, Avenida 10 de Agosto, Santa Clara, Belisario Quevedo, Quito, Pichincha, 170526, Ecuador",-0.2046273,-78.4990545,building,commercial,-0.2046984,-0.2045549,-78.4991248,-78.498984
+la Amazonas,"la Amazonas, Quito, Ecuador","Mundo Mágico De La Mascota Amazonas, Avenida Río Amazonas, Las Acacias, Policia Nacional, Jipijapa, Quito, Pichincha, 170307, Ecuador",-0.1604618,-78.4826977,shop,pet,-0.1605118,-0.1604118,-78.4827477,-78.4826477
+la Naciones Unidas,"la Naciones Unidas, Quito, Ecuador","Andes Petroleum Ecuador Ltd.., 10-44, Avenida Naciones Unidas, La Carolina, Iñaquito, Quito, Pichincha, 170505, Ecuador",-0.177699,-78.4789274,office,company,-0.177749,-0.177649,-78.4789774,-78.4788774
+El Inca,"El Inca, Quito, Ecuador","El Inca, El Morlán, San Isidro del Inca, El Carmen, Kennedy, Quito, Pichincha, 170149, Ecuador",-0.149892,-78.4764137,amenity,car_wash,-0.1499211,-0.1498629,-78.4764754,-78.476352
+Lugo,"Lugo, Quito, Ecuador","Lugo, Lumbisí, Cumbaya, Quito, Pichincha, 170904, Ecuador",-0.2256966,-78.437732,highway,residential,-0.2263083,-0.2250629,-78.4381546,-78.4373859
+Calama,"Calama, Quito, Ecuador","Calama, Juan León Mera, Mariscal Sucre, Quito, Pichincha, 170524, Ecuador",-0.2017165,-78.491057,shop,convenience,-0.2017669,-0.2016656,-78.4911034,-78.4910107
+Naciones Unidas Avenue,"Naciones Unidas Avenue, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Teniente Hugo Ortiz,"Teniente Hugo Ortiz, Quito, Ecuador","Teniente Hugo Ortiz, San Bartolo, Quito, Pichincha, Ecuador",-0.2652633,-78.5315676,place,neighbourhood,-0.2688577,-0.2619314,-78.5342456,-78.5274747
+Avenida Oswaldo Guayasamín,"Avenida Oswaldo Guayasamín, Quito, Ecuador","Avenida Oswaldo Guayasamín, Centro Comercial Cumbaya, San Juan, La Primavera, Cumbaya, Quito, Pichincha, 170157, Ecuador",-0.1975783,-78.4385752,highway,secondary,-0.1977746,-0.1973736,-78.4390779,-78.4380692
+Lumbisí,"Lumbisí, Quito, Ecuador","Lumbisí, Quito, Pichincha, 170904, Ecuador",-0.2320596,-78.4486412,place,village,-0.2520596,-0.2120596,-78.4686412,-78.4286412
+La Primavera,"La Primavera, Quito, Ecuador","La Primavera, Cumbaya, Quito, Pichincha, 170511, Ecuador",-0.2135265,-78.43209,place,village,-0.2335265,-0.1935265,-78.45209,-78.41209
+Nuema,"Nuema, Quito, Ecuador","Nuema, Belo Horizonte, La Paz, Iñaquito, Quito, Pichincha, 170517, Ecuador",-0.1982642,-78.4826,amenity,restaurant,-0.1983142,-0.1982142,-78.48265,-78.48255
+Urko,"Urko, Quito, Ecuador","Urko, Avenida Isabel La Católica, La Paz, Mariscal Sucre, Quito, Pichincha, 170109, Ecuador",-0.204427,-78.481739,amenity,restaurant,-0.204477,-0.204377,-78.481789,-78.481689
+Somos,"Somos, Quito, Ecuador","Somos, Avenida General Eloy Alfaro, Bellavista, Iñaquito, Quito, Pichincha, 170504, Ecuador",-0.1826829,-78.47599,amenity,restaurant,-0.1827775,-0.1826037,-78.4760743,-78.4759085
+El Sagrario,"El Sagrario, Quito, Ecuador","El Sagrario, 9 de Octubre, Mariscal Sucre, Quito, Pichincha, 170526, Ecuador",-0.2030136,-78.4954719,amenity,bank,-0.2030636,-0.2029636,-78.4955219,-78.4954219
+La Floresta market,"La Floresta market, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Plaza de las Conceptas,"Plaza de las Conceptas, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Galería Ecuador,"Galería Ecuador, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Scala Shopping centers,"Scala Shopping centers, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Zona Rosa,"Zona Rosa, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Parque Metropolitano Guápulo,"Parque Metropolitano Guápulo, Quito, Ecuador","Parque Guápulo, Guápulo, Itchimbia, Quito, Pichincha, Ecuador",-0.1965486,-78.4728132,leisure,park,-0.1984783,-0.1945244,-78.4751808,-78.4685801
+Museo Interactivo de Ciencias,"Museo Interactivo de Ciencias, Quito, Ecuador","Museo Interactivo de Ciencias, Tababela, Villaflora, La Magdalena, Quito, Pichincha, 170121, Ecuador",-0.2360676,-78.5159924,tourism,museum,-0.2361176,-0.2360176,-78.5160424,-78.5159424
+Parque Metropolitano Guanguiltagua,"Parque Metropolitano Guanguiltagua, Quito, Ecuador","Parque Metropolitano Guangüiltangua, Iñaquito, Comuna Miraflores, Quito, Pichincha, Ecuador",-0.1782957,-78.4634846,leisure,park,-0.1937337,-0.1633436,-78.4740936,-78.4513284
+LatAmerica,"LatAmerica, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+República de El Salvador avenue,"República de El Salvador avenue, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+González Suárez district,"González Suárez district, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Pontificia Universidad Católica,"Pontificia Universidad Católica, Quito, Ecuador","Pontificia Universidad Católica del Ecuador (PUCE), Avenida 12 de Octubre, La Floresta, Mariscal Sucre, Quito, Pichincha, 170413, Ecuador",-0.2100419,-78.4917316,amenity,university,-0.2114791,-0.2082467,-78.4935366,-78.4890909
+Plaza de las Conchas Acústicas,"Plaza de las Conchas Acústicas, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Pichincha mountain,"Pichincha mountain, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+My abuelita,"My abuelita, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+el Centro Histórico,"el Centro Histórico, Quito, Ecuador","Levapan del Ecuador, El Batan, Iñaquito, Quito, Pichincha, Ecuador",-0.1794395,-78.4769555,landuse,commercial,-0.1795078,-0.1793713,-78.477025,-78.4768861
+la Mitad del Mundo,"la Mitad del Mundo, Quito, Ecuador","La Mitad Del Mundo, San Antonio, Quito, Pichincha, 170180, Ecuador",-0.001102,-78.4545966,highway,footway,-0.001103,-0.001101,-78.4547663,-78.454427
+Earth,"Earth, Quito, Ecuador","Mar y tierra restaurant, Vía Calacalí - La Independencia, San Pedro de la Sucia, Puerto Quito, Pichincha, 171204, Ecuador",0.1237669,-79.2366456,amenity,restaurant,0.1237169,0.1238169,-79.2366956,-79.2365956
+Metro line,"Metro line, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Iglesia de La Compañía,"Iglesia de La Compañía, Quito, Ecuador","Iglesia de la Compañia de Jesus, Sucre, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2207891,-78.5138343,amenity,place_of_worship,-0.221081,-0.2204368,-78.5140981,-78.5135235
+San Francisco Church and Monastery,"San Francisco Church and Monastery, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Mercado Artesanal,"Mercado Artesanal, Quito, Ecuador","Mercado Artesanal, Mercado Artesanal El Aborigen, Juan León Mera, Mariscal Sucre, Quito, Pichincha, 170526, Ecuador",-0.2063249,-78.4953893,shop,yes,-0.2065,-0.2061638,-78.4955316,-78.4952571
+Mariscal Sucre district,"Mariscal Sucre district, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Monastery of San Francisco,"Monastery of San Francisco, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+NNUU,"NNUU, Quito, Ecuador","Ingreso Av. NNUU Subsuelo 1, La Carolina, Iñaquito, Quito, Pichincha, 170135, Ecuador",-0.176164,-78.4849447,highway,service,-0.1762237,-0.1760151,-78.485183,-78.4846433
+Archbishop's palace,"Archbishop's palace, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Parque Metropolitan Guangüiltagua,"Parque Metropolitan Guangüiltagua, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+La Ipiales market,"La Ipiales market, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Calle Rocafuerte,"Calle Rocafuerte, Quito, Ecuador","Vicente Rocafuerte, La Loma, San Marcos, Centro Histórico, Quito, Pichincha, 170114, Ecuador",-0.2265928,-78.5108058,highway,residential,-0.2280759,-0.2251153,-78.5120676,-78.5095505
+Terminal Terrestre de Quitumbe,"Terminal Terrestre de Quitumbe, Quito, Ecuador","Quitumbe, Avenida Condor Ñan, Quitumbe, Quito, Pichincha, 170702, Ecuador",-0.2940859,-78.5556267,highway,bus_stop,-0.2941359,-0.2940359,-78.5556767,-78.5555767
+La Mena,"La Mena, Quito, Ecuador","La Mena, Quito, Pichincha, 170607, Ecuador",-0.2598632,-78.5608984,boundary,administrative,-0.276709,-0.2431194,-78.5768954,-78.5419146
+Calle Guayaquil,"Calle Guayaquil, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Virgen del Quinche,"Virgen del Quinche, Quito, Ecuador","Virgen del Quinche, Las Viñas, Tumbaco, Quito, Pichincha, 170902, Ecuador",-0.2072723,-78.4021579,highway,residential,-0.2082689,-0.2068018,-78.4039621,-78.4001414
+World Heritage site,"World Heritage site, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Chaquiñán cycling trail,"Chaquiñán cycling trail, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Cumbayá valley,"Cumbayá valley, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+González Suárez neighborhood,"González Suárez neighborhood, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Andean basin,"Andean basin, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Colegio Menor,"Colegio Menor, Quito, Ecuador","Colegio Menor, Manuela Sáenz, La Primavera, Cumbaya, Quito, Pichincha, 170901, Ecuador",-0.1981402,-78.4254873,amenity,school,-0.2000344,-0.196644,-78.4267738,-78.4241112
+Universidad San Francisco de Quito,"Universidad San Francisco de Quito, Quito, Ecuador","Universidad San Francisco de Quito, Diego de Robles, San Juan, La Primavera, Cumbaya, Quito, Pichincha, 170157, Ecuador",-0.1968868,-78.4359243,amenity,university,-0.1983516,-0.1953711,-78.4370513,-78.4344395
+Plaza de Cumbayá,"Plaza de Cumbayá, Quito, Ecuador","Antara Plaza Gourmet, Diego de Robles, San Juan, La Primavera, Cumbaya, Quito, Pichincha, 170157, Ecuador",-0.197216,-78.4371138,building,commercial,-0.1974441,-0.1969909,-78.4373054,-78.4369197
+Nayón,"Nayón, Quito, Ecuador","Nayón, Nayon, Quito, Pichincha, 170529, Ecuador",-0.1570206,-78.4393882,place,village,-0.1770206,-0.1370206,-78.4593882,-78.4193882
+Paseo San Francisco mall,"Paseo San Francisco mall, Quito, Ecuador","Paseo San Francisco, Bárbara Esparza, El Aromito, La Primavera, Cumbaya, Quito, Pichincha, 170157, Ecuador",-0.1992504,-78.4371897,shop,mall,-0.1999537,-0.1985632,-78.4375136,-78.4357565
+Avenida Interoceánica,"Avenida Interoceánica, Quito, Ecuador","Avenida Interoceánica, Libertad de Puembo, Puembo, Quito, Pichincha, 170175, Ecuador",-0.2100984,-78.3644508,highway,trunk,-0.2106137,-0.2095752,-78.3649934,-78.3639008
+Simón Bolívar highway,"Simón Bolívar highway, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Guayasamín tunnel,"Guayasamín tunnel, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+González Suárez area,"González Suárez area, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+República del Salvador financial district,"República del Salvador financial district, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+San Francisco monastery,"San Francisco monastery, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Iglesia and monastery of San Francisco,"Iglesia and monastery of San Francisco, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Iglesia de Santo Domingo,"Iglesia de Santo Domingo, Quito, Ecuador","Iglesia de Santo Domingo, Vicente Rocafuerte, San Marcos, Centro Histórico, Quito, Pichincha, 170403, Ecuador",-0.2243117,-78.5124587,amenity,place_of_worship,-0.2246502,-0.2239627,-78.5127496,-78.5122637
+My faith,"My faith, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Bible,"Bible, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Calle Flores,"Calle Flores, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Egypt,"Egypt, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Syria,"Syria, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Middle East,"Middle East, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+TelefériQo cable car,"TelefériQo cable car, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Jumu'ah,"Jumu'ah, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Islamic center,"Islamic center, Quito, Ecuador","El Centro Islamico Del Ecuador - Mezquita Assalam, E8 - 61, 18 de Septiembre, Mariscal Sucre, Quito, Pichincha, 170526, Ecuador",-0.2085652,-78.4944073,amenity,place_of_worship,-0.2087315,-0.2083774,-78.4945908,-78.494226
+ISKCON-affiliated,"ISKCON-affiliated, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Andean sun,"Andean sun, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Mount Pichincha,"Mount Pichincha, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+UNESCO-listed,"UNESCO-listed, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Check,"Check, Quito, Ecuador","Check Point Servicios Automotrices, E11-75, Joel Polanco, El Inca 1, Las Acacias, Los Laureles, Jipijapa, Quito, Pichincha, 170513, Ecuador",-0.1646485,-78.4736171,shop,car_repair,-0.1646985,-0.1645985,-78.4736671,-78.4735671
+El Sur,"El Sur, Quito, Ecuador","Primera Iglesia Católica del Ecuador (1534) - María Natividad de Balbanera, Panamericana Sur, El Troje Columbe Colta, Yanacocha, Santiago de Quito, Colta, Chimborazo, 060410, Ecuador",-1.7234811,-78.7625499,amenity,place_of_worship,-1.7236303,-1.723278,-78.7626667,-78.7624737
+Iñaquito station,"Iñaquito station, Quito, Ecuador","Iñaquito, Japón, La Carolina, Iñaquito, Quito, Pichincha, 170135, Ecuador",-0.1767476,-78.4838488,railway,station,-0.1817476,-0.1717476,-78.4888488,-78.4788488
+Ecuadorian Andes,"Ecuadorian Andes, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Gaspar de Villarroel,"Gaspar de Villarroel, Quito, Ecuador","Gaspar de Villarroel, Auqui Chico, La Primavera, Cumbaya, Quito, Pichincha, 170157, Ecuador",-0.2025199,-78.4319237,highway,residential,-0.2030138,-0.2020248,-78.4330921,-78.4307547
+Mezquita Assalam,"Mezquita Assalam, Quito, Ecuador","El Centro Islamico Del Ecuador - Mezquita Assalam, E8 - 61, 18 de Septiembre, Mariscal Sucre, Quito, Pichincha, 170526, Ecuador",-0.2085652,-78.4944073,amenity,place_of_worship,-0.2087315,-0.2083774,-78.4945908,-78.494226
+Cuero y Caicedo,"Cuero y Caicedo, Quito, Ecuador","Cuero y Caicedo, La Pradera, Iñaquito, Quito, Pichincha, 170519, Ecuador",-0.1919826,-78.4927805,highway,residential,-0.1922036,-0.191771,-78.4932227,-78.4923429
+Middle Eastern eatery,"Middle Eastern eatery, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+UNESCO World Heritage city,"UNESCO World Heritage city, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Himalayas,"Himalayas, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Himalayan,"Himalayan, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Quitu,"Quitu, Quito, Ecuador","Quito, Pichincha, 170130, Ecuador",-0.2201641,-78.5123274,place,city,-0.3801641,-0.0601641,-78.6723274,-78.3523274
+World Cultural Heritage Sites,"World Cultural Heritage Sites, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+San Antonio,"San Antonio, Quito, Ecuador","San Antonio, Quito, Pichincha, 170180, Ecuador",0.0450112,-78.4504347,boundary,administrative,-0.0423115,0.1320047,-78.491266,-78.3972774
+History,"History, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ilaló volcano,"Ilaló volcano, Quito, Ecuador","Ilaló, Guangopolo, Quito, Pichincha, 170151, Ecuador",-0.2628054,-78.4193935,natural,volcano,-0.2628554,-0.2627554,-78.4194435,-78.4193435
+EI Inga,"EI Inga, Quito, Ecuador","Inga, San José de Morán, Carapungo, Calderon, Quito, Pichincha, 170204, Ecuador",-0.0818677,-78.4433514,highway,service,-0.0823005,-0.0814352,-78.4434481,-78.4432533
+Juan de Velasco,"Juan de Velasco, Quito, Ecuador","Juan de Velasco, La Colón, Mariscal Sucre, Quito, Pichincha, 170522, Ecuador",-0.1979095,-78.4916829,highway,residential,-0.1989504,-0.1968686,-78.4919574,-78.4914083
+Marcos de Niza,"Marcos de Niza, Quito, Ecuador","Marcos de Niza, Pambachupa, Belisario Quevedo, Quito, Pichincha, 170520, Ecuador",-0.1944394,-78.5031388,highway,residential,-0.1946894,-0.1941894,-78.503313,-78.5029646
+La Florida,"La Florida, Quito, Ecuador","La Florida, La Concepción, Quito, Pichincha, 170301, Ecuador",-0.1444526,-78.4967512,place,suburb,-0.1644526,-0.1244526,-78.5167512,-78.4767512
+Museo de Sitio La Florida,"Museo de Sitio La Florida, Quito, Ecuador","Museo de sitio La Florida, Antonio Costas, Pinar Alto, Cochapamba, Quito, Pichincha, 170103, Ecuador",-0.1468956,-78.5073416,tourism,museum,-0.1469456,-0.1468456,-78.5073916,-78.5072916
+Colonial period,"Colonial period, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Santiago de Quito,"Santiago de Quito, Quito, Ecuador","Santiago de Quito, San Bartolo Sindipamba, Santiago de Quito, Colta, Chimborazo, Ecuador",-1.782314,-78.7056792,place,hamlet,-1.802314,-1.762314,-78.7256792,-78.6856792
+Colta,"Colta, Quito, Ecuador","Colta, Chimbacalle, La Ferroviaria, Quito, Pichincha, 170609, Ecuador",-0.2499175,-78.5120672,highway,residential,-0.2502938,-0.249632,-78.5128327,-78.5112545
+Real Audiencia,"Real Audiencia, Quito, Ecuador","Real Audiencia, Melo, La Floresta, La Merced, Quito, Pichincha, Ecuador",-0.3171835,-78.3938065,highway,residential,-0.3246722,-0.3085328,-78.3968197,-78.3932004
+Viceroyalty of Peru,"Viceroyalty of Peru, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Viceroyalty of New Granada,"Viceroyalty of New Granada, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Roman Catholicism,"Roman Catholicism, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+El Belén,"El Belén, Quito, Ecuador","El Belén, Pifo, Quito, Pichincha, Ecuador",-0.2796567,-78.3511019,place,hamlet,-0.2996567,-0.2596567,-78.3711019,-78.3311019
+San Francisco Convent,"San Francisco Convent, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Republican Period,"Republican Period, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Archbishop José Ignacio Checa y Barba,"Archbishop José Ignacio Checa y Barba, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Bicententennial Park,"Bicententennial Park, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Geography,"Geography, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Nearby volcanoes,"Nearby volcanoes, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Guagua Pichincha,"Guagua Pichincha, Quito, Ecuador","Guagua Pichincha, Lloa, Quito, Pichincha, Ecuador",-0.1745309,-78.6007202,natural,peak,-0.1745809,-0.1744809,-78.6007702,-78.6006702
+Geophysical institute,"Geophysical institute, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Reventador,"Reventador, Quito, Ecuador","Reventador, El Condado, Quito, Pichincha, 170134, Ecuador",-0.1072558,-78.5048456,highway,service,-0.107741,-0.1067705,-78.5052497,-78.5044414
+Sincholagua,"Sincholagua, Quito, Ecuador","Sincholagua, San Antonio, Quito, Pichincha, 170180, Ecuador",0.0351004,-78.4655803,natural,peak,0.0350504,0.0351504,-78.4656303,-78.4655303
+Illiniza,"Illiniza, Quito, Ecuador","Illiniza, San José de Morán, Carapungo, Calderon, Quito, Pichincha, 170302, Ecuador",-0.093417,-78.4536505,highway,residential,-0.0934905,-0.0934092,-78.4537808,-78.4535592
+Atacazo,"Atacazo, Quito, Ecuador","Atacazo, Lloa, Quito, Pichincha, Ecuador",-0.3535146,-78.6215109,natural,volcano,-0.3535646,-0.3534646,-78.6215609,-78.6214609
+Pululahua,"Pululahua, Quito, Ecuador","Pululahua, Calacali, Quito, Pichincha, 170180, Ecuador",0.0393815,-78.4830782,place,hamlet,0.0193815,0.0593815,-78.5030782,-78.4630782
+Water,"Water, Distrito Metropolitano de Quito, Ecuador","Water Trail (W), Nanegalito, Quito, Pichincha, Ecuador",-0.0171587,-78.6835814,highway,path,-0.0173988,-0.0170533,-78.6844083,-78.6827691
+EPMAPS,"EPMAPS, Quito, Ecuador","EPMAPS, Sigsipamba, La Argelia, Quito, Pichincha, 170605, Ecuador",-0.2818841,-78.5310295,building,yes,-0.2819453,-0.2818016,-78.5311064,-78.5309526
+Nature Conservancy,"Nature Conservancy, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+FONAG,"FONAG, Quito, Ecuador","FONAG, Avenida Mariana de Jesús, Mariana de Jesús, Rumipamba, Quito, Pichincha, 170521, Ecuador",-0.184889,-78.4988591,tourism,camp_site,-0.184939,-0.184839,-78.4989091,-78.4988091
+Instituto Nacional de Meteorología e Hidrología,"Instituto Nacional de Meteorología e Hidrología, Quito, Ecuador","Instituto Nacional de Meteorología e Hidrología (INAMHI), N36-14, Iñaquito, La Carolina, Iñaquito, Quito, Pichincha, 170135, Ecuador",-0.1779132,-78.4877159,office,government,-0.178635,-0.177157,-78.4881101,-78.4872932
+INAMHI,"INAMHI, Quito, Ecuador","Instituto Nacional de Meteorología e Hidrología (INAMHI), N36-14, Iñaquito, La Carolina, Iñaquito, Quito, Pichincha, 170135, Ecuador",-0.1779132,-78.4877159,office,government,-0.178635,-0.177157,-78.4881101,-78.4872932
+Historical Archives,"Historical Archives, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Topographical zones,"Topographical zones, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Southern,"Southern, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Northern,"Northern, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Economy,"Economy, Quito, Ecuador","Economy Lab Laborátorio Clínico, Avenida Oswaldo Guayasamín, Tumbaco Central, Tumbaco, Quito, Pichincha, 170181, Ecuador",-0.2147811,-78.4061206,amenity,clinic,-0.2148311,-0.2147311,-78.4061706,-78.4060706
+Headquarters,"Headquarters, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+World according to GaWC,"World according to GaWC, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Beta city,"Beta city, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Catholic Church,"Catholic Church, Quito, Ecuador","Iglesia Católica Santa Narcisa de Jesús, S41B, Nuevos Horizontes del Sur, Quitumbe, Quito, Pichincha, 171606, Ecuador",-0.3074542,-78.5332268,amenity,place_of_worship,-0.3075042,-0.3074042,-78.5332768,-78.5331768
+Public transport,"Public transport, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Red Integrada de Transporte Público,"Red Integrada de Transporte Público, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+north-east Ecovía,"north-east Ecovía, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+north-west Central Corridor,"north-west Central Corridor, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Highways,"Highways, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Roads,"Roads, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Avenue Oriental,"Avenue Oriental, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Corridor Periférico Oriental,"Corridor Periférico Oriental, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Avenue Occidental,"Avenue Occidental, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Aviation,"Aviation, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Tababela parish,"Tababela parish, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Railways,"Railways, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Estación de Chimbacalle,"Estación de Chimbacalle, Quito, Ecuador","Estación Universidad Central Metro de Quito, Avenida América, Santa Clara, Belisario Quevedo, Quito, Pichincha, 170520, Ecuador",-0.1966769,-78.4995636,railway,station,-0.2016769,-0.1916769,-78.5045636,-78.4945636
+Historic center,"Historic center, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Carondelet's Palace,"Carondelet's Palace, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Municipal Palace,"Municipal Palace, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Palace,"Palace, Quito, Ecuador","Palacio de Pizarro, Chile, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2194384,-78.5119912,building,hotel,-0.2196308,-0.2192994,-78.512171,-78.5118515
+Plaza de La Independencia,"Plaza de La Independencia, Quito, Ecuador","Plaza de la Independencia, San Marcos, Centro Histórico, Quito, Pichincha, Ecuador",-0.2201114,-78.5120937,leisure,park,-0.2206212,-0.2196124,-78.5126475,-78.5115382
+neo-Gothic main altar,"neo-Gothic main altar, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Mudéjar style church,"Mudéjar style church, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Saint Dominic de Guzmán,"Saint Dominic de Guzmán, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Saint John of God,"Saint John of God, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Saint Thomas Aquinas,"Saint Thomas Aquinas, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Chapel of Nuestra Señora del Rosario,"Chapel of Nuestra Señora del Rosario, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Oblates,"Oblates, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Guanguiltagua Metropolitan Park,"Guanguiltagua Metropolitan Park, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Av. Río Amazonas,"Av. Río Amazonas, Quito, Ecuador","Avenida Río Amazonas, La Pradera, Iñaquito, Quito, Pichincha, 170518, Ecuador",-0.192345,-78.4884009,highway,secondary,-0.1924654,-0.1922246,-78.4884101,-78.4883916
+Av. de los Shyris,"Av. de los Shyris, Quito, Ecuador","Avenida de los Shyris, Jipijapa, Iñaquito, Jipijapa, Quito, Pichincha, 170501, Ecuador",-0.1654223,-78.4789471,highway,secondary,-0.1656997,-0.1651445,-78.4789956,-78.4789012
+Dirección Metropolitana de Planificación Territorial,"Dirección Metropolitana de Planificación Territorial, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+DMPT,"DMPT, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Cruz del Papa,"Cruz del Papa, Quito, Ecuador","Cruz del Papa Francisco, Bicentenario (Ingreso), El Carmen, Kennedy, Quito, Pichincha, 170512, Ecuador",-0.1451827,-78.486643,historic,monument,-0.1452842,-0.1450926,-78.4868031,-78.486492
+Pope's Cross,"Pope's Cross, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Metropolitan,"Metropolitan, Quito, Ecuador","Metropolitan, Avenida Naciones Unidas, La Carolina, Iñaquito, Quito, Pichincha, 170135, Ecuador",-0.1760722,-78.48728,building,office,-0.1762778,-0.1758597,-78.4876066,-78.4869487
+Bicentenario,"Bicentenario, Quito, Ecuador","Bicentenario (Ingreso), El Carmen, Kennedy, Quito, Pichincha, 170512, Ecuador",-0.1474804,-78.4884386,highway,service,-0.1475939,-0.147367,-78.4886698,-78.4882074
+González Suárez Street,"González Suárez Street, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Amazon Jungle,"Amazon Jungle, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Calle de los Conquistadores,"Calle de los Conquistadores, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Guapuleños,"Guapuleños, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Aerial tramway Station,"Aerial tramway Station, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Go Karts,"Go Karts, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Paint Ball,"Paint Ball, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Coriolis,"Coriolis, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Pululahua volcano,"Pululahua volcano, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Guayllabamba,"Guayllabamba, Quito, Ecuador","Guayllabamba, Quito, Pichincha, Ecuador",-0.0587708,-78.3455041,boundary,administrative,-0.1023099,-0.0185591,-78.3893098,-78.2728869
+Zoo,"Zoo, Quito, Ecuador","Zoo de Quito, Pircapamba, La Concepción, Guayllabamba, Quito, Pichincha, Ecuador",-0.0710866,-78.3586636,tourism,zoo,-0.0728751,-0.0692126,-78.361021,-78.3554939
+Nanegal,"Nanegal, Quito, Ecuador","Nanegal, Quito, Pichincha, Ecuador",0.1372498,-78.6757532,boundary,administrative,0.0229536,0.2379193,-78.7089783,-78.485384
+IBA,"IBA, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Bellavista Cloud Forest Reserve,"Bellavista Cloud Forest Reserve, Quito, Ecuador","Bellavista Cloud Forest Reserve, Ecoruta El Quinde, Mindo, San Miguel de Los Bancos, Pichincha, Ecuador",-0.0159818,-78.6808876,tourism,attraction,-0.0160318,-0.0159318,-78.6809376,-78.6808376
+Cayambe – Coca Ecological Reserve,"Cayambe – Coca Ecological Reserve, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Papallacta & Oyacachi thermal springs,"Papallacta & Oyacachi thermal springs, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Mindo Nambillo cloud forest,"Mindo Nambillo cloud forest, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Illiniza volcano,"Illiniza volcano, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Pasochoa Wildlife Refuge,"Pasochoa Wildlife Refuge, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Wawa Pichincha,"Wawa Pichincha, Quito, Ecuador","Pañalera Wawa Consentido, De las Nueces, San José de Morán, Carapungo, Calderon, Quito, Pichincha, 170204, Ecuador",-0.0809743,-78.4431334,shop,convenience,-0.0810438,-0.0809029,-78.4431719,-78.4430923
+Church of San Francisco,"Church of San Francisco, Quito, Ecuador","Iglesia de la Compañia de Jesus, Sucre, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2207891,-78.5138343,amenity,place_of_worship,-0.221081,-0.2204368,-78.5140981,-78.5135235
+Education,"Education, Quito, Ecuador","Software Education, Joaquin Pinto, Mariscal Sucre, Quito, Pichincha, 170524, Ecuador",-0.2015483,-78.4927004,office,educational_institution,-0.2015891,-0.2015086,-78.4927446,-78.4926562
+Universities,"Universities, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+National Council for Higher Education of Ecuador,"National Council for Higher Education of Ecuador, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+CONESUP,"CONESUP, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Libraries,"Libraries, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Central University Library,"Central University Library, Quito, Ecuador","Universidad Central, Camino entrada a Fac. Arqui. y Ubanis., Belisario Quevedo, Quito, Pichincha, 170411, Ecuador",-0.2002018,-78.5061746,amenity,library,-0.2002518,-0.2001518,-78.5062246,-78.5061246
+Aurelio Espinoza Polit,"Aurelio Espinoza Polit, Quito, Ecuador","Aurelio Espinoza Polit, San Virgilio, Conocoto, Quito, Pichincha, 170910, Ecuador",-0.2599157,-78.4601376,highway,residential,-0.260015,-0.2598185,-78.4603608,-78.4599154
+Casas de la Cultura,"Casas de la Cultura, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Catholic University,"Catholic University, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+House of Ecuadorian Culture,"House of Ecuadorian Culture, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+San Juan de Dios Hospital,"San Juan de Dios Hospital, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+La Capilla del Hombre,"La Capilla del Hombre, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ecuador National Museum of Medicine,"Ecuador National Museum of Medicine, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Archives of the Royal Botanical Gardens,"Archives of the Royal Botanical Gardens, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Museum House of Sucre,"Museum House of Sucre, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Sports,"Sports, Quito, Ecuador","Chacal Sports, Isla Floreana, Jipijapa, Iñaquito, Jipijapa, Quito, Pichincha, 170137, Ecuador",-0.167537,-78.4828091,amenity,restaurant,-0.1676009,-0.1674729,-78.4828729,-78.4827452
+Aucas,"Aucas, Quito, Ecuador","Aucas, Pinar, La Florida, La Concepción, Quito, Pichincha, 170103, Ecuador",-0.1443632,-78.4987684,highway,residential,-0.1457623,-0.1429547,-78.4990468,-78.4984874
+Liga Deportiva Universitaria,"Liga Deportiva Universitaria, Quito, Ecuador","Estadio Rodrigo Paz Delgado, General sur 4, Ponceano, El Condado, Quito, Pichincha, 170315, Ecuador",-0.1077231,-78.4890768,leisure,stadium,-0.1087761,-0.1066555,-78.489907,-78.4882355
+LDU,"LDU, Quito, Ecuador","Canchas Escuela de Fútbol LDU Tumbaco, Antonio de Sierra, Buena Esperanza, Tumbaco, Quito, Pichincha, 170902, Ecuador",-0.1985326,-78.3833028,leisure,pitch,-0.1990718,-0.1975268,-78.3839989,-78.3828241
+Ecuadorian national team,"Ecuadorian national team, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Teresa de Ahumada,"Teresa de Ahumada, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Discalced Carmelite,"Discalced Carmelite, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ana Estrella Santos,"Ana Estrella Santos, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ecuadorian professor,"Ecuadorian professor, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Juana Miranda,"Juana Miranda, Quito, Ecuador","Juana Miranda, Teresa Silva, Belisario Quevedo, Quito, Pichincha, 170527, Ecuador",-0.1915837,-78.5157674,highway,residential,-0.1931634,-0.1910486,-78.5203487,-78.5130283
+Mariana de Jesús de Paredes,"Mariana de Jesús de Paredes, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Catholic saint,"Catholic saint, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Christian Zurita,"Christian Zurita, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+16 convents and monasteries,"16 convents and monasteries, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Old town,"Old town, Quito, Ecuador","Old Town Quito Suites, José Antepara, San Blas, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2185104,-78.5052352,tourism,hotel,-0.2185604,-0.2184604,-78.5052852,-78.5051852
+Independence Plaza,"Independence Plaza, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Presidential residence,"Presidential residence, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Reliquary of the Americas,"Reliquary of the Americas, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+National Museum,"National Museum, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+China,"China, Quito, Ecuador","Embajada de la República China, 349, Avenida Atahualpa, La Carolina, Iñaquito, Quito, Pichincha, 170507, Ecuador",-0.1821086,-78.487167,office,diplomatic,-0.1821586,-0.1820586,-78.487217,-78.487117
+Spanish schools,"Spanish schools, Quito, Ecuador","Atahualpa Spanish School, N20-29, Luis Godín, La Vicentina, Guápulo, Itchimbia, Quito, Pichincha, 170112, Ecuador",-0.214999,-78.4890226,amenity,school,-0.215049,-0.214949,-78.4890726,-78.4889726
+Pinchincha,"Pinchincha, Quito, Ecuador","Pinchincha Mi Vecino, Venezuela, América, San Juan, Quito, Pichincha, 170401, Ecuador",-0.2090158,-78.5052266,amenity,internet_cafe,-0.2090614,-0.2089703,-78.5052968,-78.5051565
+Tourist office,"Tourist office, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+International Arrivals terminal,"International Arrivals terminal, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Parque Gabriela Mistral,"Parque Gabriela Mistral, Quito, Ecuador","Parque Gabriela Mistral, Mariscal Sucre, Quito, Pichincha, Ecuador",-0.2023395,-78.4886943,leisure,park,-0.2024511,-0.202022,-78.4889953,-78.4885576
+Mariscal quarter,"Mariscal quarter, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Banco Central Museum,"Banco Central Museum, Quito, Ecuador","Museo del Banco Central, Avenida 6 de Diciembre, Mariscal Sucre, Itchimbia, Quito, Pichincha, 170526, Ecuador",-0.2096882,-78.4954683,tourism,museum,-0.2097382,-0.2096382,-78.4955183,-78.4954183
+Palacio Municipal,"Palacio Municipal, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ministry of Tourism,"Ministry of Tourism, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Simón Bolívar ecovia stop,"Simón Bolívar ecovia stop, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+UIO Aeropuerto Internacional Mariscal Sucre,"UIO Aeropuerto Internacional Mariscal Sucre, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+VIP lounge,"VIP lounge, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+TGI Fridays,"TGI Fridays, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Claro,"Claro, Quito, Ecuador","Claro, Avenida de la Prensa, Chaupicruz, Rumipamba, Quito, Pichincha, 170510, Ecuador",-0.162386,-78.4875358,shop,mobile_phone,-0.1624162,-0.1623549,-78.4876292,-78.4874423
+Rio Coca bus station,"Rio Coca bus station, Quito, Ecuador","Bus Terminal Rio Coca, Avenida Río Coca, Las Acacias, Iñaquito, Jipijapa, Quito, Pichincha, 170307, Ecuador",-0.163486,-78.4757039,amenity,bus_station,-0.1635501,-0.1634004,-78.4758512,-78.4754956
+Labrador metro station,"Labrador metro station, Quito, Ecuador","Estación Labrador Metro de Quito, Avenida Río Amazonas, Maldonado, El Carmen, Kennedy, Quito, Pichincha, 170510, Ecuador",-0.1562543,-78.485923,railway,station,-0.1612543,-0.1512543,-78.490923,-78.480923
+Quitumba,"Quitumba, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Carcelen Bus Terminal,"Carcelen Bus Terminal, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Terminal Terrestre,"Terminal Terrestre, Quito, Ecuador","Quitumbe, Avenida Condor Ñan, Quitumbe, Quito, Pichincha, 170702, Ecuador",-0.2940859,-78.5556267,highway,bus_stop,-0.2941359,-0.2940359,-78.5556767,-78.5555767
+Amazonian provinces,"Amazonian provinces, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+TransEsmeraldas,"TransEsmeraldas, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+la Colon,"la Colon, Quito, Ecuador","La Colón, Mariscal Sucre, Quito, Pichincha, 170522, Ecuador",-0.198993,-78.4890843,place,neighbourhood,-0.2021023,-0.1960262,-78.4957891,-78.4843496
+Flota Imbabura,"Flota Imbabura, Quito, Ecuador","Estación Flota Imbabura, Portoviejo, Larrea, San Juan, Quito, Pichincha, 170411, Ecuador",-0.2060267,-78.500922,amenity,bus_station,-0.2060767,-0.2059767,-78.500972,-78.500872
+America Avenue,"America Avenue, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Prensa Ave,"Prensa Ave, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Diego de Vasquez Ave,"Diego de Vasquez Ave, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Mitad del Mundo monument,"Mitad del Mundo monument, Quito, Ecuador","Manuela Saenz, San Francisco de la Pita, San Antonio, Quito, Pichincha, 170180, Ecuador",-0.0021805,-78.4558344,historic,monument,-0.0022224,-0.0021399,-78.4558844,-78.4557851
+Rio Coca Station,"Rio Coca Station, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+La Marin Station,"La Marin Station, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Estadio Olímpico,"Estadio Olímpico, Quito, Ecuador","Estadio Olimpico, Avenida Naciones Unidas, La Carolina, Iñaquito, Quito, Pichincha, 170505, Ecuador",-0.1772521,-78.4788466,highway,bus_stop,-0.1773021,-0.1772021,-78.4788966,-78.4787966
+Quito Mariscal,"Quito Mariscal, Quito, Ecuador","Pontificia Universidad Católica del Ecuador (PUCE), Avenida 12 de Octubre, La Floresta, Mariscal Sucre, Quito, Pichincha, 170136, Ecuador",-0.2100419,-78.4917316,amenity,university,-0.2114791,-0.2082467,-78.4935366,-78.4890909
+By train,"By train, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Visitors' Bureau,"Visitors' Bureau, Quito, Ecuador","Quito Visitors Bureau, Venezuela, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.220393,-78.511581,tourism,information,-0.220443,-0.220343,-78.511631,-78.511531
+Ecuador Freedom Bike Rental,"Ecuador Freedom Bike Rental, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Sector la Carolina,"Sector la Carolina, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Av. Tarqui,"Av. Tarqui, Quito, Ecuador","Avenida Tarqui, Itchimbia, Quito, Pichincha, 170118, Ecuador",-0.211881,-78.4972685,highway,secondary,-0.2123187,-0.2114473,-78.4977633,-78.4967774
+Maldonado street,"Maldonado street, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+La Ronda street,"La Ronda street, Quito, Ecuador","Calle de la Ronda, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170405, Ecuador",-0.22374,-78.5151438,highway,pedestrian,-0.2243465,-0.2229901,-78.5164359,-78.5137805
+Av. 24 de Mayo,"Av. 24 de Mayo, Quito, Ecuador","Avenida 24 de Mayo, La Victoria, San Marcos, Centro Histórico, Quito, Pichincha, 170405, Ecuador",-0.222985,-78.5167653,highway,secondary,-0.2243368,-0.2216332,-78.5183367,-78.515194
+Sucre street,"Sucre street, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Main (independence) Square,"Main (independence) Square, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Museums and culture,"Museums and culture, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Museo Nacional -- MuNa,"Museo Nacional -- MuNa, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Museo del Banco Central,"Museo del Banco Central, Quito, Ecuador","Museo del Banco Central, Avenida 6 de Diciembre, Mariscal Sucre, Itchimbia, Quito, Pichincha, 170526, Ecuador",-0.2096882,-78.4954683,tourism,museum,-0.2097382,-0.2096382,-78.4955183,-78.4954183
+Banco Central,"Banco Central, Quito, Ecuador","Banco Central, Avenida Pichincha, San Blas, San Marcos, Centro Histórico, Quito, Pichincha, 170402, Ecuador",-0.2169918,-78.5052255,highway,bus_stop,-0.2170418,-0.2169418,-78.5052755,-78.5051755
+Ecovía bus,"Ecovía bus, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
++593 2 902 262,"+593 2 902 262, Distrito Metropolitano de Quito, Ecuador","2, San Mateo, Chillogallo, Quito, Pichincha, 170721, Ecuador",-0.2779746,-78.5668475,highway,residential,-0.2782915,-0.2776578,-78.566911,-78.566784
+Carmen Alto monastery,"Carmen Alto monastery, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Museo Etnohistorico de Artesanias del Ecuador Mindalae,"Museo Etnohistorico de Artesanias del Ecuador Mindalae, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ethnohistoric Museum of Handicrafts of Ecuador Mindalae,"Ethnohistoric Museum of Handicrafts of Ecuador Mindalae, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Reina Victoria N26 – 166 y La Niña,"Reina Victoria N26 – 166 y La Niña, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Itchimbia cultural complex,"Itchimbia cultural complex, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Jose Maria Aguirre,"Jose Maria Aguirre, Quito, Ecuador","José María Aguirre, Itchimbia, La Tola, Itchimbia, Quito, Pichincha, 170114, Ecuador",-0.2251938,-78.5026087,highway,residential,-0.2258972,-0.2244954,-78.5026092,-78.5024963
+Museo Guayasamin,"Museo Guayasamin, Quito, Ecuador","Museo Oswaldo Guayasamín, Feliza Pazmiño, Bellavista, Iñaquito, Quito, Pichincha, 170504, Ecuador",-0.1904692,-78.4690071,tourism,museum,-0.191121,-0.1899274,-78.4698951,-78.468041
+Mariano Calvache y Lorenzo Chávez,"Mariano Calvache y Lorenzo Chávez, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Casa del Alabado Museum,"Casa del Alabado Museum, Quito, Ecuador","Museo de Arte Precolombino Casa del Alabado, Cuenca, San Roque, San Marcos, Centro Histórico, Quito, Pichincha, 170405, Ecuador",-0.221416,-78.5160231,tourism,museum,-0.2215563,-0.2212362,-78.5161203,-78.5157726
+Bolívar,"Bolívar, Quito, Ecuador","Bolívar, San Roque, San Marcos, Centro Histórico, Quito, Pichincha, 170405, Ecuador",-0.2190513,-78.5183591,highway,residential,-0.2194073,-0.2186952,-78.5188859,-78.5178322
+Alabado,"Alabado, Quito, Ecuador","Museo de Arte Precolombino Casa del Alabado, Cuenca, San Roque, San Marcos, Centro Histórico, Quito, Pichincha, 170405, Ecuador",-0.221416,-78.5160231,tourism,museum,-0.2215563,-0.2212362,-78.5161203,-78.5157726
+Yaku Water Museum,"Yaku Water Museum, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+El Placer,"El Placer, Quito, Ecuador","El Placer, San Juan, Quito, Pichincha, 170405, Ecuador",-0.212082,-78.5253294,highway,residential,-0.2160989,-0.2070903,-78.5283725,-78.5211224
+Metropolitan Cultural Center,"Metropolitan Cultural Center, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Museo Alberto Mena Camaño,"Museo Alberto Mena Camaño, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Contemporary Art Center,"Contemporary Art Center, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Montevideo,"Montevideo, Quito, Ecuador","Montevideo, San Juan, Quito, Pichincha, 170401, Ecuador",-0.2102488,-78.5071741,highway,residential,-0.2121996,-0.2093795,-78.5098274,-78.5063323
+Antiguo Hospital Militar,"Antiguo Hospital Militar, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Modern art museum,"Modern art museum, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Museo Templo del Sol Pintor Cristobal Ortega Maila,"Museo Templo del Sol Pintor Cristobal Ortega Maila, Quito, Ecuador","Museo Templo del Sol ""Pintor Cristobal Ortega Maila"", Eduardo Kingman, Caspigasi del Carmen, Calacali, San Antonio, Quito, Pichincha, 170180, Ecuador",0.0233621,-78.4810616,tourism,museum,0.0232686,0.0234555,-78.4811551,-78.4809681
+Puluahua Geobotanical Preserve,"Puluahua Geobotanical Preserve, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Landmarks,"Landmarks, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Occidental,"Occidental, Quito, Ecuador","Nueva Avenida Occidental, Sierra Hermosa, Paquisha, Guamaní, Quito, Pichincha, 170705, Ecuador",-0.3254555,-78.5691198,highway,residential,-0.3269159,-0.3239944,-78.5695533,-78.568684
+Av. America,"Av. America, Quito, Ecuador","Avenida América, Barrio Belisario Quevedo, Belisario Quevedo, Quito, Pichincha, 170520, Ecuador",-0.1935778,-78.4983446,highway,primary,-0.1939221,-0.1932335,-78.4984953,-78.498194
+Religious buildings,"Religious buildings, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+St Francis,"St Francis, Quito, Ecuador","Francis White, Ferroviaria Baja, La Ferroviaria, Quito, Pichincha, 170609, Ecuador",-0.2560659,-78.5167582,highway,residential,-0.2562217,-0.2560264,-78.5175831,-78.5159993
+Panecillo hill,"Panecillo hill, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Church of the Jesuits,"Church of the Jesuits, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+In the Old City,"In the Old City, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Getty Foundation,"Getty Foundation, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Neo-Gothic basilica,"Neo-Gothic basilica, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Old convent,"Old convent, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Streets,"Streets, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Main plaza,"Main plaza, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Pasaje # 34,"Pasaje # 34, Quito, Ecuador","Pasaje, Chiche Obraje, Puembo, Quito, Pichincha, 170179, Ecuador",-0.2045615,-78.3682311,highway,unclassified,-0.2046637,-0.2044594,-78.3685409,-78.3679214
+Fri-Sun 10ː00-15ː00,"Fri-Sun 10ː00-15ː00, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+La Virgin del Panecillo,"La Virgin del Panecillo, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Urb,"Urb, Quito, Ecuador","IBM del Ecuador, Diego de Almagro, Santa Rosa de Nayón, Urbanización Juan Montalvo / Erika Jiménez, San Pedro del Valle, Tanda, Nayon, Quito, Pichincha, 170901, Ecuador",-0.1934427,-78.4824009,building,yes,-0.1937503,-0.1931323,-78.4827114,-78.4820089
+Huertos Familiares,"Huertos Familiares, Quito, Ecuador","Parque y Canchas Deportivas Barrio Huertos Familiares Siete de Agosto, S-6, San Francisco de Alpahuma, San Elias, Quito, Alangasi, Quito, Pichincha, Ecuador",-0.3301034,-78.4072648,leisure,park,-0.330937,-0.3293238,-78.4081453,-78.4064816
+Astronomical Observatory,"Astronomical Observatory, Quito, Ecuador","Museo Astronómico, Avenida Gran Colombia, Itchimbia, Quito, Pichincha, 170402, Ecuador",-0.2148929,-78.5025156,man_made,tower,-0.215025,-0.2147559,-78.5026323,-78.5023983
+Av Gran Colombia y 10 de Agosto,"Av Gran Colombia y 10 de Agosto, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Park of the Alameda,"Park of the Alameda, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Planetarium,"Planetarium, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Parque de las Comidas,"Parque de las Comidas, Quito, Ecuador","Parque Jose Navarro, Mariscal Sucre, Quito, Pichincha, Ecuador",-0.21311,-78.4846527,leisure,park,-0.2132889,-0.2125943,-78.4850978,-78.4842931
+TelefériQo station,"TelefériQo station, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Guagua Pichincha Volcano,"Guagua Pichincha Volcano, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Green Horse Ranch,"Green Horse Ranch, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Pululahua Crater,"Pululahua Crater, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+El Quinde,"El Quinde, Quito, Ecuador","El Quinde, N23-58, Toledo, La Floresta, Mariscal Sucre, Quito, Pichincha, 123456, Ecuador",-0.2094183,-78.4863177,amenity,restaurant,-0.2094616,-0.2093757,-78.4863612,-78.4862742
+Museo Mindalae,"Museo Mindalae, Quito, Ecuador","Museo Mindalae, La Niña, La Colón, Mariscal Sucre, Quito, Pichincha, 170522, Ecuador",-0.1989768,-78.4876633,tourism,museum,-0.1990819,-0.1988717,-78.487757,-78.4875696
+El Bosque,"El Bosque, Quito, Ecuador","El Bosque, Cochapamba, Quito, Pichincha, 170104, Ecuador",-0.1602699,-78.4981826,place,quarter,-0.1702699,-0.1502699,-78.5081826,-78.4881826
+Ventura Mall,"Ventura Mall, Quito, Ecuador","Ventura Mall, Avenida Oswaldo Guayasamín, El Sauce, Tolagasi, Tumbaco, Quito, Pichincha, 170903, Ecuador",-0.211413,-78.4155571,building,retail,-0.2126057,-0.2106968,-78.4164764,-78.4149313
+San Luis,"San Luis, Quito, Ecuador","San Luis, Chillogallo, Quito, Pichincha, 170721, Ecuador",-0.2752077,-78.5688039,place,quarter,-0.2852077,-0.2652077,-78.5788039,-78.5588039
+Mom and Pop,"Mom and Pop, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+MNG,"MNG, Quito, Ecuador","MNG, El Comercio, Batan Bajo, Iñaquito, Quito, Pichincha, 170505, Ecuador",-0.1761112,-78.479597,shop,yes,-0.1761511,-0.176071,-78.4796305,-78.4795636
+Benetton,"Benetton, Quito, Ecuador","Auto Servicios Benetton, De los Nogales, Union y Progreso, San Miguel de Amagasi, San Isidro del Inca, Quito, Pichincha, 170138, Ecuador",-0.1449654,-78.4626075,shop,car_repair,-0.1450154,-0.1449154,-78.4626575,-78.4625575
+Lacoste,"Lacoste, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Guess,"Guess, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Fossil,"Fossil, Quito, Ecuador","Fossil, Avenida de la Prensa, Ponceano, El Condado, Quito, Pichincha, 170315, Ecuador",-0.1041099,-78.4911159,shop,convenience,-0.1041599,-0.1040599,-78.4911659,-78.4910659
+Bohno,"Bohno, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Diesel,"Diesel, Quito, Ecuador","Full Diesel, Avenida Alonso de Angulo, Atahualpa E, Villaflora, La Magdalena, Quito, Pichincha, 170601, Ecuador",-0.2491132,-78.5290206,shop,yes,-0.2491632,-0.2490632,-78.5290706,-78.5289706
+NrgyBlast,"NrgyBlast, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Pura+,"Pura+, Quito, Ecuador","Laboratorio Clinico Pura Vida, Capitán Ramón Borja, Baker, El Carmen, Kennedy, Quito, Pichincha, 170512, Ecuador",-0.1415755,-78.4832227,office,medical,-0.1416115,-0.1415287,-78.4833058,-78.4831386
+Mercado Artesanal La Mariscal,"Mercado Artesanal La Mariscal, Quito, Ecuador","Mercado artesanal La Mariscal, Jorge Washington, Mariscal Sucre, Quito, Pichincha, 170526, Ecuador",-0.2069931,-78.4951728,tourism,information,-0.2070431,-0.2069431,-78.4952228,-78.4951228
+Jorge Washington,"Jorge Washington, Quito, Ecuador","Jorge Washington, Mariscal Sucre, Quito, Pichincha, 170526, Ecuador",-0.2071231,-78.49493,highway,residential,-0.2076801,-0.2065801,-78.4953693,-78.4945077
+Zapytal,"Zapytal, Quito, Ecuador","Zapytal, Joaquin Pinto, Mariscal Sucre, Quito, Pichincha, 170524, Ecuador",-0.2013351,-78.4926927,shop,shoes,-0.2013593,-0.201311,-78.4927178,-78.4926675
+Joaquín Pinto 467,"Joaquín Pinto 467, Quito, Ecuador","Joaquin Pinto, Mariscal Sucre, Quito, Pichincha, 170524, Ecuador",-0.2017346,-78.4924834,highway,residential,-0.2031553,-0.2002514,-78.4932938,-78.4914702
+Guitarras Guacan,"Guitarras Guacan, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Virgin del Panecillo,"Virgin del Panecillo, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Avenida Orellana 1172,"Avenida Orellana 1172, Quito, Ecuador","Avenida Francisco de Orellana, La Pradera, Iñaquito, Quito, Pichincha, 170122, Ecuador",-0.1968063,-78.491167,highway,secondary,-0.1969776,-0.196635,-78.4917811,-78.490553
+Galeria de Arte Creacion,"Galeria de Arte Creacion, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Art studio,"Art studio, Quito, Ecuador","Art Studio, Gonzalo Cordero, El Condado, Pichincha, 170134, Ecuador",-0.1034457,-78.5001332,tourism,gallery,-0.1034957,-0.1033957,-78.5001832,-78.5000832
+Mariott,"Mariott, Quito, Ecuador","C Mariott, Avenida Amazonas, Zaldumbide, El Carmen, Kennedy, Quito, Pichincha, 170307, Ecuador",-0.196458,-78.4895064,highway,bus_stop,-0.196508,-0.196408,-78.4895564,-78.4894564
+Hilton,"Hilton, Quito, Ecuador","Hotel Hilton Colón, Avenida Río Amazonas, Mariscal Sucre, Quito, Pichincha, 170526, Ecuador",-0.2074466,-78.4965454,building,hotel,-0.2078758,-0.2070938,-78.4968821,-78.4962461
+Swiss Hotel,"Swiss Hotel, Quito, Ecuador","Swiss Hotel, Avenida Isabel La Católica, La Floresta, Mariscal Sucre, Quito, Pichincha, 170109, Ecuador",-0.2060845,-78.4849215,tourism,hotel,-0.2061345,-0.2060345,-78.4849715,-78.4848715
+Torre Boreal,"Torre Boreal, Quito, Ecuador","Torre Boreal, Avenida 12 de Octubre, Mariscal Sucre, Quito, Pichincha, 170109, Ecuador",-0.2037107,-78.4836522,building,commercial,-0.2038863,-0.2035389,-78.4838895,-78.4834151
+El Jardin,"El Jardin, Quito, Ecuador","El Jardin, Pomasqui, Quito, Pichincha, 170120, Ecuador",-0.0671222,-78.471462,highway,residential,-0.068006,-0.0662384,-78.4718985,-78.4710256
+República Esquina,"República Esquina, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Eat,"Eat, Quito, Ecuador","KOBE: All You Can Eat, Toledo, La Floresta, Mariscal Sucre, Quito, Pichincha, 170525, Ecuador",-0.2061315,-78.482853,amenity,restaurant,-0.2061815,-0.2060815,-78.482903,-78.482803
+Plaza El Quinde,"Plaza El Quinde, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Foch y Reina Victoria,"Foch y Reina Victoria, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Churrasco,"Churrasco, Quito, Ecuador","Don Churrasco, Avenida Real Audiencia de Quito, Rumiñahui, La Luz, Kennedy, Quito, Pichincha, 170315, Ecuador",-0.1261024,-78.4867391,amenity,restaurant,-0.1261566,-0.1260483,-78.4868187,-78.4866594
+Tallarin,"Tallarin, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Chifas,"Chifas, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+"Pim's, Gral. Melchor Aymerich","Pim's, Gral. Melchor Aymerich, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Restaurant Techo del Mundo,"Restaurant Techo del Mundo, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Restaurante El Techo del Mundo,"Restaurante El Techo del Mundo, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+7th floor,"7th floor, Quito, Ecuador","Quito, Pichincha, 170130, Ecuador",-0.2201641,-78.5123274,place,city,-0.3801641,-0.0601641,-78.6723274,-78.3523274
+Hotel Quito,"Hotel Quito, Quito, Ecuador","Hotel Quito, N27-142, Avenida González Suárez, Mariscal Sucre, Quito, Pichincha, 170107, Ecuador",-0.2016629,-78.4798503,building,hotel,-0.2020884,-0.2012683,-78.4800626,-78.4796442
+5-star hotel,"5-star hotel, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+La Concha de la Lora,"La Concha de la Lora, Quito, Ecuador","La Concha de la lora, Valladolid, La Floresta, Mariscal Sucre, Quito, Pichincha, 170525, Ecuador",-0.207074,-78.4829787,amenity,restaurant,-0.207124,-0.207024,-78.4830287,-78.4829287
+Cebiches de la Rumiñahui,"Cebiches de la Rumiñahui, Quito, Ecuador","Los Cebiches de la Rumiñahui, Isla Isabela, Jipijapa, Iñaquito, Jipijapa, Quito, Pichincha, 170137, Ecuador",-0.1663413,-78.4828803,building,commercial,-0.1663859,-0.1662954,-78.482925,-78.4828356
+Qiuto,"Qiuto, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ceviches,"Ceviches, Quito, Ecuador","Los Ceviches de la Selvalegre, Ruíz de Castilla, Barrio Belisario Quevedo, Belisario Quevedo, Quito, Pichincha, 170520, Ecuador",-0.1920477,-78.4990421,building,yes,-0.1921212,-0.1919735,-78.4991091,-78.498975
+Mongos,"Mongos, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Sin Culpa,"Sin Culpa, Quito, Ecuador","Sin Culpa, José Mejía, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2193877,-78.5114071,amenity,restaurant,-0.2194377,-0.2193377,-78.5114571,-78.5113571
+Chile y Venezuela,"Chile y Venezuela, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Second floor,"Second floor, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Mariano Aguilera 331,"Mariano Aguilera 331, Quito, Ecuador","Mariano Aguilera, La Pradera, Iñaquito, Quito, Pichincha, 170518, Ecuador",-0.1947213,-78.4852234,highway,residential,-0.1963302,-0.1931305,-78.4859235,-78.484589
+Pilsener,"Pilsener, Quito, Ecuador","Pilsener, Selva Alegre, Barrio Belisario Quevedo, Belisario Quevedo, Quito, Pichincha, 170147, Ecuador",-0.1880964,-78.5060186,shop,convenience,-0.1881262,-0.1880667,-78.5060441,-78.5059931
+Club,"Club, Distrito Metropolitano de Quito, Ecuador","Club Deportivo El Nacional, Tumbaco, Quito, Pichincha, Ecuador",-0.2091948,-78.4206938,landuse,recreation_ground,-0.2107799,-0.2075407,-78.4230926,-78.4176269
+Mistelas,"Mistelas, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Sport Planet,"Sport Planet, Quito, Ecuador","Sport Planet, Avenida Isabel La Católica, La Floresta, Mariscal Sucre, Quito, Pichincha, 170109, Ecuador",-0.2057933,-78.4848169,amenity,bar,-0.2058433,-0.2057433,-78.4848669,-78.4847669
+Plaza de las Americas,"Plaza de las Americas, Quito, Ecuador","Parqueadero Plaza de las Americas, Veracruz, Rumipamba, Voz de los Andes, Rumipamba, Quito, Pichincha, 170508, Ecuador",-0.1753644,-78.4911974,amenity,parking,-0.1756223,-0.1750184,-78.4914129,-78.4910599
+Planet Hollywood,"Planet Hollywood, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Cherusker,"Cherusker, Quito, Ecuador","Cherusker, E7-85, Joaquin Pinto, Mariscal Sucre, Quito, Pichincha, 170524, Ecuador",-0.203744,-78.4908657,amenity,pub,-0.203794,-0.203694,-78.4909157,-78.4908157
+Joaquin Pinto y Diego de Almagro,"Joaquin Pinto y Diego de Almagro, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Finn McCools,"Finn McCools, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Finn Mc Cool,"Finn Mc Cool, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Diego de Almagro y Joaquin Pinto,"Diego de Almagro y Joaquin Pinto, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+República del Cacao,"República del Cacao, Quito, Ecuador","República del cacao, Julio Zaldumbide, La Paz, Mariscal Sucre, Quito, Pichincha, 170408, Ecuador",-0.2054285,-78.480506,amenity,cafe,-0.2054785,-0.2053785,-78.480556,-78.480456
+Xandu Bar Discoteca,"Xandu Bar Discoteca, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Jose Calama y Diego de Almagro,"Jose Calama y Diego de Almagro, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Nice,"Nice, Quito, Ecuador","Nice Dent, San Juan de Dios, Playa Chica 2, San Pedro del Tingo, Alangasi, Quito, Pichincha, 171102, Ecuador",-0.3035067,-78.4501746,amenity,dentist,-0.3035567,-0.3034567,-78.4502246,-78.4501246
+Strawberry Fields Forever,"Strawberry Fields Forever, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Av Federico Gonzalez Suarez,"Av Federico Gonzalez Suarez, Quito, Ecuador","Federico Gonzalez Suarez, Barrio Bellavista, San Juan de Calderón, San José de Morán, Calderón, Calderon, Quito, Pichincha, 170206, Ecuador",-0.0677966,-78.4226748,highway,residential,-0.0679833,-0.0676005,-78.424626,-78.4207226
+Beatle Bar,"Beatle Bar, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Puembo,"Puembo, Quito, Ecuador","Puembo, Quito, Pichincha, Ecuador",-0.1776776,-78.3579719,boundary,administrative,-0.2178753,-0.1196697,-78.3975901,-78.3399118
+Hostal Marsella,"Hostal Marsella, Quito, Ecuador","Hostal Marsella, Los Rios, La Alameda, San Marcos, Itchimbia, Quito, Pichincha, 170402, Ecuador",-0.2164375,-78.5019519,building,hotel,-0.2165211,-0.2163507,-78.5020353,-78.5018834
+Parque Alameda,"Parque Alameda, Quito, Ecuador","La Alameda, Itchimbia, Quito, Pichincha, Ecuador",-0.2147518,-78.5019026,leisure,park,-0.2163057,-0.2131568,-78.5042843,-78.5005812
+Panacillo/Angel,"Panacillo/Angel, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Casa Amalia,"Casa Amalia, Quito, Ecuador","Casa Amalia, General Ignacio de Veintimilla, Mariscal Sucre, Quito, Pichincha, 170136, Ecuador",-0.2061419,-78.4916921,tourism,hotel,-0.2062693,-0.2060975,-78.491811,-78.4916164
+Casa Helbling,"Casa Helbling, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+General Veintimilla 531 y 6 de Diciembre,"General Veintimilla 531 y 6 de Diciembre, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+559 Andalucía St,"559 Andalucía St, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+El Cafecito Cafe,"El Cafecito Cafe, Quito, Ecuador","El Cafecito, Luis Cordero, Mariscal Sucre, Quito, Pichincha, 170524, Ecuador",-0.2016782,-78.4894422,amenity,cafe,-0.201715,-0.2016414,-78.4894734,-78.489411
+Luis Cordero E6 43,"Luis Cordero E6 43, Quito, Ecuador","Luis Cordero, Inchapincho, Nayón, Nayon, Quito, Pichincha, 170529, Ecuador",-0.1595586,-78.4328069,highway,residential,-0.1600057,-0.1590925,-78.4329668,-78.4327056
+Hostal El Centro Del Mundo,"Hostal El Centro Del Mundo, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+José Calama,"José Calama, Quito, Ecuador","José Calama, Mariscal Sucre, Quito, Pichincha, 170524, Ecuador",-0.2026302,-78.4905255,highway,living_street,-0.204114,-0.2011659,-78.4915759,-78.4895029
+Hostel Belmont Plaza,"Hostel Belmont Plaza, Quito, Ecuador","Hostal Belmont Plaza, 413, José Antepara, San Blas, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2187136,-78.5052618,tourism,hostel,-0.2187636,-0.2186636,-78.5053118,-78.5052118
+José de Antepara,"José de Antepara, Quito, Ecuador","José de Antepara, Los Retoños, Conjuntos San Mateo, Conjunto Mirador del Valle, Conocoto, Quito, Pichincha, 170910, Ecuador",-0.2677328,-78.4736696,highway,residential,-0.2692551,-0.2661115,-78.4742578,-78.4735522
+Rooftop,"Rooftop, Quito, Ecuador","Origen Rooftop, Bolívar, San Roque, San Marcos, Centro Histórico, Quito, Pichincha, 170405, Ecuador",-0.2210049,-78.5155925,amenity,restaurant,-0.2210549,-0.2209549,-78.5156425,-78.5155425
+SNES,"SNES, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Itchimbia park,"Itchimbia park, Quito, Ecuador","Parque Itchimbía, La Tola, Itchimbia, Quito, Pichincha, Ecuador",-0.2230614,-78.4997529,leisure,park,-0.2272222,-0.2190279,-78.5027064,-78.4963247
+Suites,"Suites, Quito, Ecuador","Suites la Rábida, Mariscal Sucre, Quito, Pichincha, 170522, Ecuador",-0.2003165,-78.4894148,landuse,residential,-0.2004883,-0.2001643,-78.4895678,-78.4892648
+A/C,"A/C, Quito, Ecuador","Quito, Pichincha, 170130, Ecuador",-0.2201641,-78.5123274,place,city,-0.3801641,-0.0601641,-78.6723274,-78.3523274
+Travellers Inn,"Travellers Inn, Quito, Ecuador","Travellers Inn Hostel, La Pinta, La Colón, Mariscal Sucre, Quito, Pichincha, 170522, Ecuador",-0.1987023,-78.4898501,tourism,hostel,-0.1987523,-0.1986523,-78.4899001,-78.4898001
+Marriott hotel,"Marriott hotel, Quito, Ecuador","JW Marriott, Avenida Río Amazonas, La Pradera, Iñaquito, Quito, Pichincha, 170518, Ecuador",-0.1966452,-78.4886821,tourism,hotel,-0.1971968,-0.1960248,-78.4890307,-78.4882936
+Av. Orellana 1172,"Av. Orellana 1172, Quito, Ecuador","Avenida Francisco de Orellana, La Colón, Mariscal Sucre, Quito, Pichincha, 170522, Ecuador",-0.1977611,-78.4880854,highway,secondary,-0.1979939,-0.1975274,-78.4889553,-78.4872152
+Luxury hotel,"Luxury hotel, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Japanese Restaurant and Fondue,"Japanese Restaurant and Fondue, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+L'Auberge Inn,"L'Auberge Inn, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Av. Colombia 1138,"Av. Colombia 1138, Quito, Ecuador","Avenida Colombia, El Paraiso, Pacto, Quito, Pichincha, Ecuador",0.1761332,-78.7767825,highway,residential,0.175014,0.1773113,-78.7769196,-78.7765186
+Yaguachi,"Yaguachi, Quito, Ecuador","Yaguachi, Itchimbia, Quito, Pichincha, 170413, Ecuador",-0.218227,-78.4961766,highway,residential,-0.2183521,-0.218102,-78.4962642,-78.496089
+Community Hostel,"Community Hostel, Quito, Ecuador","Community Hostel, N6-78, Pedro Fermin Cevallos, San Blas, San Marcos, Centro Histórico, Quito, Pichincha, 170403, Ecuador",-0.2210063,-78.5070365,tourism,hostel,-0.2210563,-0.2209563,-78.5070865,-78.5069865
+Olmedo,"Olmedo, Quito, Ecuador","Olmedo, La Merced, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2169405,-78.5128328,highway,tertiary,-0.2171964,-0.2166846,-78.5131782,-78.5124874
+Hotel Huasi Continental,"Hotel Huasi Continental, Quito, Ecuador","Hotel Huasi Continental, Sucre, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170403, Ecuador",-0.2228986,-78.5114606,tourism,hotel,-0.2229486,-0.2228486,-78.5115106,-78.5114106
+Flores,"Flores, Quito, Ecuador","Flores, San Juan, La Primavera, Cumbaya, Quito, Pichincha, 170157, Ecuador",-0.2008193,-78.4374175,highway,residential,-0.2009608,-0.2006181,-78.4377684,-78.4370199
+Calle Flores 308,"Calle Flores 308, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Latins Rooftop House,"Latins Rooftop House, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Latinos Brothers,"Latinos Brothers, Quito, Ecuador","Latinos Brothers, E1-71, Esmeraldas, San Blas, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2194731,-78.5067793,tourism,hostel,-0.2195231,-0.2194231,-78.5068293,-78.5067293
+Hostel,"Hostel, Quito, Ecuador","Solera House Adventure Hostel, 1, Venezuela, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170405, Ecuador",-0.2235554,-78.5142223,building,hotel,-0.2236922,-0.2234176,-78.5143793,-78.5140374
+Secret Garden,"Secret Garden, Quito, Ecuador","Secret Garden Quito, E4-50, José Antepara, San Blas, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2189848,-78.5045083,tourism,hostel,-0.2190348,-0.2189348,-78.5045583,-78.5044583
+Santo Domingo Trole station,"Santo Domingo Trole station, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+El Relicario del Carmen,"El Relicario del Carmen, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Patio Andaluz,"Patio Andaluz, Quito, Ecuador","Patio Andaluz, N6-52, García Moreno, González Suárez, San Juan, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2186064,-78.5111432,tourism,hotel,-0.2187639,-0.2184487,-78.5113086,-78.5109782
+Plaza Domingo,"Plaza Domingo, Quito, Ecuador","Plaza Santo Domingo, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, Ecuador",-0.2236566,-78.5127412,place,square,-0.2241703,-0.2232982,-78.51315,-78.5123386
+Hospital Militar,"Hospital Militar, Quito, Ecuador","Hospital Militar, Avenida Velasco Ibarra, La Vicentina, Guápulo, Itchimbia, Quito, Pichincha, 170413, Ecuador",-0.2153976,-78.4907189,highway,bus_stop,-0.2154476,-0.2153476,-78.4907689,-78.4906689
+Solano,"Solano, Quito, Ecuador","Solano, Guangacalle, Itchimbia, Quito, Pichincha, 170413, Ecuador",-0.212338,-78.4964546,highway,residential,-0.2125234,-0.212152,-78.4965397,-78.4963681
+Casa Bambu Hostel,"Casa Bambu Hostel, Quito, Ecuador","Casa Bambú, E5-27, Solano, Guangacalle, Itchimbia, Quito, Pichincha, 170413, Ecuador",-0.2139352,-78.4957505,tourism,hostel,-0.2139852,-0.2138852,-78.4958005,-78.4957005
+La Bota,"La Bota, Quito, Ecuador","La Bota, Comite del Pueblo, Quito, Pichincha, Ecuador",-0.1171761,-78.4568728,leisure,park,-0.1174747,-0.1168722,-78.4572832,-78.4564633
+Drugs,"Drugs, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ecuadorian National Police,"Ecuadorian National Police, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Visitor Safety Service offices,"Visitor Safety Service offices, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Roca y Reina Victoria,"Roca y Reina Victoria, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Edif. Relaciones Exteriores,"Edif. Relaciones Exteriores, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Historic Centre. Plaza Grande,"Historic Centre. Plaza Grande, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+calle Chile,"calle Chile, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Edif. Casa de los Alcaldes,"Edif. Casa de los Alcaldes, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Connect,"Connect, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Airport Center,"Airport Center, Quito, Ecuador","Quito Airport Center, Llegadas/Arrivals, Tababela, Quito, Pichincha, 170907, Ecuador",-0.1243642,-78.3612723,building,retail,-0.1248432,-0.1238505,-78.3615327,-78.3610089
+Yaguarcocha,"Yaguarcocha, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+San Pablo,"San Pablo, Quito, Ecuador","San Pablo, Pacto, Quito, Pichincha, 171819, Ecuador",0.1435624,-78.7913704,place,hamlet,0.1235624,0.1635624,-78.8113704,-78.7713704
+Cayambe National Park,"Cayambe National Park, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+3rd largest volcano,"3rd largest volcano, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Indigenous market,"Indigenous market, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Cloudforest,"Cloudforest, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ofelia bus station,"Ofelia bus station, Quito, Ecuador","Terminal La Ofelia Metro Q, Avenida Diego Vasquez de Cepeda, Ponceano, El Condado, Quito, Pichincha, 170315, Ecuador",-0.1099405,-78.4889564,amenity,bus_station,-0.1099905,-0.1098905,-78.4890064,-78.4889064
+North bus terminal,"North bus terminal, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Cumbaya bus station,"Cumbaya bus station, Quito, Ecuador","Intercambiador Cumbaya, Avenida Simón Bolívar, Iñaquito, Quito, Pichincha, 170515, Ecuador",-0.1820583,-78.4511572,amenity,bus_station,-0.1821083,-0.1820083,-78.4512072,-78.4511072
+Logistics,"Logistics, Quito, Ecuador","Premium Logistics, Agustin Zambrano, Pinar, La Florida, La Concepción, Quito, Pichincha, 170104, Ecuador",-0.151837,-78.4959361,office,moving_company,-0.1519159,-0.1517587,-78.496053,-78.4958195
+UIO,"UIO, Quito, Ecuador","Aeropuerto Internacional Mariscal Antonio José de Sucre, Corredor Alpachaca, Tababela, Quito, Pichincha, 170907, Ecuador",-0.1274219,-78.3566377,aeroway,aerodrome,-0.1538138,-0.1010567,-78.3619063,-78.3488153
+Houston,"Houston, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Atlanta,"Atlanta, Quito, Ecuador","Atlanta, San José de Morán, Carapungo, Calderon, Quito, Pichincha, 170204, Ecuador",-0.0840287,-78.445386,highway,residential,-0.0847741,-0.083758,-78.4461018,-78.4437414
+Panamá City,"Panamá City, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Airport,"Airport, Distrito Metropolitano de Quito, Ecuador","Aeropuerto Internacional Mariscal Antonio José de Sucre, Via Collas Tababela, Tababela, Quito, Pichincha, 170907, Ecuador",-0.1274219,-78.3566377,aeroway,aerodrome,-0.1538138,-0.1010567,-78.3619063,-78.3488153
+Airport Taxi,"Airport Taxi, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Aeroservicios Express Bus,"Aeroservicios Express Bus, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Rideshare,"Rideshare, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Church and Convent of San Francisco,"Church and Convent of San Francisco, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+16th-century complex,"16th-century complex, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Golden Church,"Golden Church, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+neo-Gothic cathedral,"neo-Gothic cathedral, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Notre-Dame,"Notre-Dame, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Rucu Pichincha hiking trail,"Rucu Pichincha hiking trail, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Guayasamín Museum & Capilla del Hombre,"Guayasamín Museum & Capilla del Hombre, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Parque La Carolina greenhouse,"Parque La Carolina greenhouse, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Otavalo Market,"Otavalo Market, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Shop for Hats,"Shop for Hats, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Andean textiles,"Andean textiles, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ecuadorian hats,"Ecuadorian hats, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Panama Hat,"Panama Hat, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+MuNa,"MuNa, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+pre-Columbian pottery,"pre-Columbian pottery, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Locro de Papa,"Locro de Papa, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Empanadas Quiteñas,"Empanadas Quiteñas, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ceviche,"Ceviche, Quito, Ecuador","Guapulo Ceviche, E16-124, Leonidas Plaza Lasso, Guápulo, Itchimbia, Quito, Pichincha, 170107, Ecuador",-0.2006959,-78.4771463,amenity,restaurant,-0.2007459,-0.2006459,-78.4771963,-78.4770963
+Ecuador-style,"Ecuador-style, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+La Purísima,"La Purísima, Quito, Ecuador","La Purísima, E2-27, Junín, San Marcos, Centro Histórico, Quito, Pichincha, 170403, Ecuador",-0.2229785,-78.5102453,amenity,restaurant,-0.2230285,-0.2229285,-78.5102953,-78.5101953
+Bandido Brewing,"Bandido Brewing, Quito, Ecuador","Bandido Brewing, Pedro Fermin Cevallos, San Blas, San Marcos, Centro Histórico, Quito, Pichincha, 170403, Ecuador",-0.221283,-78.5073504,craft,brewery,-0.2213422,-0.2212094,-78.5074306,-78.507312
+Great pizza,"Great pizza, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Laguna Limpiopungo,"Laguna Limpiopungo, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Peguche Waterfall,"Peguche Waterfall, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Cuicocha Crater Lake,"Cuicocha Crater Lake, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Cloud forest,"Cloud forest, Quito, Ecuador","Hostal Cloud Forest Latacunga, 16-39, Quito, La Matriz, Latacunga, Cotopaxi, 050150, Ecuador",-0.9328682,-78.6156843,tourism,hostel,-0.9329182,-0.9328182,-78.6157343,-78.6156343
+Junior Graphic Designer,"Junior Graphic Designer, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Holy cow,"Holy cow, Quito, Ecuador","Holy Cow, Austria, La Carolina, Iñaquito, Quito, Pichincha, 170504, Ecuador",-0.1845177,-78.4798866,amenity,ice_cream,-0.1845677,-0.1844677,-78.4799366,-78.4798366
+DHL,"DHL, Quito, Ecuador","DHL, Avenida Cristóbal Colón, Mariscal Sucre, Quito, Pichincha, 170524, Ecuador",-0.199857,-78.492329,amenity,post_office,-0.199907,-0.199807,-78.492379,-78.492279
+Valles,"Valles, Quito, Ecuador","Hospital de los Valles, km 12.5, Avenida Oswaldo Guayasamín, Auqui Chico, La Primavera, Cumbaya, Quito, Pichincha, 170901, Ecuador",-0.2083898,-78.4245274,amenity,hospital,-0.2089799,-0.2077728,-78.4248529,-78.423986
+Naciones Unidas Boulevard,"Naciones Unidas Boulevard, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Río Coca,"Río Coca, Quito, Ecuador","Río Coca, San Carlos, San Pedro del Tingo, Alangasi, Quito, Pichincha, 170804, Ecuador",-0.2931615,-78.4545568,highway,residential,-0.2945478,-0.2916664,-78.4552954,-78.4540905
+Iñaquito market,"Iñaquito market, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+García Moreno street,"García Moreno street, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Liga,"Liga, Quito, Ecuador","liga, Juan Borgoñón, Chimbacalle, Quito, Pichincha, 170603, Ecuador",-0.2450693,-78.5138593,leisure,sports_centre,-0.2451193,-0.2450193,-78.5139093,-78.5138093
+La Basílica,"La Basílica, Quito, Ecuador","Basílica Católica Nuestra Señora de La Merced, Cuenca, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2180178,-78.5137265,amenity,place_of_worship,-0.2180678,-0.2179678,-78.5137765,-78.5136765
+Calle Venezuela,"Calle Venezuela, Quito, Ecuador","Venezuela, González Suárez, San Marcos, Centro Histórico, Quito, Pichincha, 170130, Ecuador",-0.2206204,-78.5119547,highway,residential,-0.2218544,-0.2193811,-78.5129835,-78.5109324
+Palacio de Cristal,"Palacio de Cristal, Quito, Ecuador","Palacio de Cristal Centro cultural Itchimbia, Manuel Lopera, Itchimbia, La Tola, Itchimbia, Quito, Pichincha, 170403, Ecuador",-0.21998,-78.5017789,amenity,arts_centre,-0.2202409,-0.2197191,-78.5020377,-78.5015202
+24 de Mayo,"24 de Mayo, Quito, Ecuador","24 de Mayo, La Dolorosa, San Felipe, Llano Chico, Quito, Pichincha, 170529, Ecuador",-0.1394877,-78.4389919,highway,residential,-0.1413738,-0.1375685,-78.439592,-78.4385118
+Fybeca,"Fybeca, Quito, Ecuador","Fybeca, Avenida Naciones Unidas, Iñaquito, Quito, Pichincha, 170135, Ecuador",-0.1754628,-78.4850229,amenity,pharmacy,-0.1755128,-0.1754128,-78.4850729,-78.4849729
+Quitumbe Terminal,"Quitumbe Terminal, Quito, Ecuador","Terminal Terrestre Urbano e Interprovincial Quitumbe, Avenida Condor Ñan, Quitumbe, Quito, Pichincha, 170702, Ecuador",-0.295713,-78.5563262,amenity,bus_station,-0.2963799,-0.2950737,-78.5570467,-78.5556676
+Calle Chile,"Calle Chile, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Sheraton,"Sheraton, Quito, Ecuador","Sheraton, 36-212, Avenida República de El Salvador, La Carolina, Iñaquito, Quito, Pichincha, 170504, Ecuador",-0.1780867,-78.479339,tourism,hotel,-0.1781907,-0.1779155,-78.4794616,-78.4789545
+Iñaquito area,"Iñaquito area, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Quicentro Sur,"Quicentro Sur, Quito, Ecuador","Quicentro Sur, S31, Quitumbe, Quito, Pichincha, 170146, Ecuador",-0.2859762,-78.5431996,building,retail,-0.2872408,-0.2847362,-78.5445956,-78.5417723
+La Tejedora,"La Tejedora, Quito, Ecuador","La Tejedora, Cumbayá, La Praga, Cabecera Cumbaya, Auqui Chico, La Primavera, Cumbaya, Quito, Pichincha, 170901, Ecuador",-0.205824,-78.4285374,amenity,restaurant,-0.205874,-0.205774,-78.4285874,-78.4284874
+Street of the Seven Crosses,"Street of the Seven Crosses, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Calderón,"Calderón, Quito, Ecuador","Calderon, Quito, Pichincha, Ecuador",-0.0805104,-78.416043,boundary,administrative,-0.1369768,-0.0239702,-78.461448,-78.3715925
+Andalucía,"Andalucía, Quito, Ecuador","Andalucía, Jorge Piedra, La Florida, La Concepción, Quito, Pichincha, 170301, Ecuador",-0.1395474,-78.4961894,amenity,bank,-0.1396308,-0.1394639,-78.4963159,-78.4960629
+Avenida Napo,"Avenida Napo, Quito, Ecuador","Avenida Napo, México, Chimbacalle, Quito, Pichincha, 170121, Ecuador",-0.2410095,-78.5120935,highway,primary,-0.2447912,-0.2377069,-78.5142013,-78.5092337
+Avenida Pedro Vicente Maldonado,"Avenida Pedro Vicente Maldonado, Quito, Ecuador","Avenida Pedro Vicente Maldonado, Santo Tomás, Turubamba, Quito, Pichincha, 170711, Ecuador",-0.3313919,-78.5504434,highway,primary,-0.3317096,-0.3310742,-78.550468,-78.5504178
+El Recreo mall,"El Recreo mall, Quito, Ecuador","Centro Comercial El Recreo, Avenida Pedro Vicente Maldonado, Villaflora, La Magdalena, Quito, Pichincha, 170609, Ecuador",-0.2528222,-78.5221892,shop,mall,-0.2528722,-0.2527722,-78.5222392,-78.5221392
+Intervalles,"Intervalles, Quito, Ecuador","intervalles, Ruta Viva, San Antonio, Tumbaco, Quito, Pichincha, 170184, Ecuador",-0.2212651,-78.4204188,highway,bus_stop,-0.2213151,-0.2212151,-78.4204688,-78.4203688
+Avenida Río Amazonas,"Avenida Río Amazonas, Quito, Ecuador","Avenida Río Amazonas, Las Acacias, Policia Nacional, Jipijapa, Quito, Pichincha, 170307, Ecuador",-0.161415,-78.4829422,highway,secondary,-0.1619611,-0.1608638,-78.4830617,-78.4828485
+ATM,"ATM, Quito, Ecuador","Bitcoin ATM CCI Gamers Pro, Avenida Naciones Unidas, La Carolina, Iñaquito, Quito, Pichincha, 170506, Ecuador",-0.1779735,-78.4848872,amenity,atm,-0.1780235,-0.1779235,-78.4849372,-78.4848372
+Avenida Isabel La Católica,"Avenida Isabel La Católica, Quito, Ecuador","Avenida Isabel La Católica, La Floresta, Mariscal Sucre, Quito, Pichincha, 170136, Ecuador",-0.2080041,-78.4880109,highway,tertiary,-0.2086035,-0.2074054,-78.4889549,-78.4870663
+San Francisco square,"San Francisco square, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Las Cuadras,"Las Cuadras, Quito, Ecuador","Las Cuadras (Chillogallo), Avenida Mariscal Sucre, Quitumbe, Quito, Pichincha, 171810, Ecuador",-0.2810033,-78.5526124,amenity,marketplace,-0.2816253,-0.2804027,-78.5533815,-78.5519658
+Plaza del Teatro,"Plaza del Teatro, Quito, Ecuador","Plaza del Teatro, San Marcos, Centro Histórico, Quito, Pichincha, Ecuador",-0.218902,-78.508594,leisure,park,-0.219129,-0.2185933,-78.5089319,-78.5082935
+Plaza Lagos,"Plaza Lagos, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+La Virgen del Panecillo,"La Virgen del Panecillo, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Teleférico cable car,"Teleférico cable car, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ecovía/Trole,"Ecovía/Trole, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Scala area,"Scala area, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+La Dolorosa,"La Dolorosa, Quito, Ecuador","La Dolorosa, Tumbaco, Quito, Pichincha, Ecuador",-0.2190608,-78.4081578,place,quarter,-0.2246598,-0.213704,-78.4159433,-78.4040194
+Santa Teresita,"Santa Teresita, Quito, Ecuador","Santa Teresita, Puerto Quito, Pichincha, Ecuador",0.0638581,-79.3440772,place,hamlet,0.0438581,0.0838581,-79.3640772,-79.3240772
+Autopista General Rumiñahui,"Autopista General Rumiñahui, Quito, Ecuador","Autopista General Rumiñahui, Puertas del sol Las Acacias, Edén del Valle, Conocoto, Quito, Pichincha, 170410, Ecuador",-0.2437861,-78.4854309,highway,trunk,-0.2439498,-0.2436225,-78.4854767,-78.4853852
+Quicentro Shopping area,"Quicentro Shopping area, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Recreo,"Recreo, Quito, Ecuador","RECREO, Villaflora, La Magdalena, Quito, Pichincha, Ecuador",-0.2525888,-78.5229949,landuse,commercial,-0.2537331,-0.2514561,-78.5241543,-78.521985
+Avenida Rodrigo de Chávez,"Avenida Rodrigo de Chávez, Quito, Ecuador","Avenida Rodrigo de Chávez, Villaflora, La Magdalena, Quito, Pichincha, 170119, Ecuador",-0.2441521,-78.5193378,highway,secondary,-0.2443459,-0.2439942,-78.5194641,-78.5192923
+Avenida Teniente Hugo Ortiz,"Avenida Teniente Hugo Ortiz, Quito, Ecuador","Avenida Teniente Hugo Ortiz, Quito Sur, Solanda, Quito, Pichincha, 170248, Ecuador",-0.2685398,-78.5325465,highway,secondary,-0.2686309,-0.2683293,-78.532885,-78.5322961
+Quitos,"Quitos, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+La Kennedy,"La Kennedy, Quito, Ecuador","La Kennedy, Fátima 1, Kennedy, Quito, Pichincha, Ecuador",-0.1389931,-78.4780776,place,neighbourhood,-0.1414441,-0.1368283,-78.4828951,-78.4733982
+Checa,"Checa, Quito, Ecuador","Checa, Checa - Chilpa, Quito, Pichincha, 170183, Ecuador",-0.1275878,-78.3125537,place,village,-0.1475878,-0.1075878,-78.3325537,-78.2925537
+yoga or Pilates studio,"yoga or Pilates studio, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Arrayanes,"Arrayanes, Quito, Ecuador","Arrayanes, Cuendina, Santa Rosa de Cuendina, Amaguaña, Quito, Pichincha, 170809, Ecuador",-0.3721134,-78.4832161,highway,residential,-0.3735498,-0.3707109,-78.484061,-78.4824115
+Ecuadorian fine dining,"Ecuadorian fine dining, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Portugal streets,"Portugal streets, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Passion of Christ,"Passion of Christ, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+South Asia,"South Asia, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Africa,"Africa, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Bhagavad Gita,"Bhagavad Gita, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+González Suárez sector,"González Suárez sector, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Mall El Bosque,"Mall El Bosque, Quito, Ecuador","El Bosque, Oe8, Rumipamba, Quito, Pichincha, 170104, Ecuador",-0.162062,-78.4983415,shop,mall,-0.162112,-0.162012,-78.4983915,-78.4982915
+Universidad Politécnica Salesiana,"Universidad Politécnica Salesiana, Quito, Ecuador","Universidad Politécnica Salesiana, Avenida Isabel La Católica, La Floresta, Mariscal Sucre, Quito, Pichincha, 170136, Ecuador",-0.2084694,-78.4883181,amenity,university,-0.2087062,-0.2080981,-78.4886352,-78.4877854
+Escuela Politécnica Nacional,"Escuela Politécnica Nacional, Quito, Ecuador","Escuela Politécnica Nacional (EPN), Avenida 12 de Octubre, Mariscal Sucre, Quito, Pichincha, 170136, Ecuador",-0.2102789,-78.488861,amenity,university,-0.2126378,-0.2083026,-78.492321,-78.4862273
+Veintimilla,"Veintimilla, Quito, Ecuador","General Ignacio de Veintimilla, Mariscal Sucre, Quito, Pichincha, 170526, Ecuador",-0.2043959,-78.4927039,highway,residential,-0.2054811,-0.2033335,-78.4934538,-78.4919874
+Asamblea Nacional,"Asamblea Nacional, Quito, Ecuador","Asamblea Nacional del Ecuador, Avenida Vicente Piedrahíta, Itchimbia, Quito, Pichincha, 170118, Ecuador",-0.2130882,-78.4987392,office,government,-0.2135597,-0.2125539,-78.4993069,-78.4983878
+Quito Metro,"Quito Metro, Quito, Ecuador","Línea 1 del Metro de Quito, Cayambe, Los Andes, Chimbacalle, Quito, Pichincha, 170119, Ecuador",-0.2449163,-78.5193513,railway,subway,-0.2659231,-0.2206002,-78.535305,-78.5143198
+Diego de Almagro,"Diego de Almagro, Quito, Ecuador","Diego de Almagro, Santa Rosa de Nayón, Urbanización Juan Montalvo / Erika Jiménez, San Pedro del Valle, Tanda, Nayon, Quito, Pichincha, 170901, Ecuador",-0.1813139,-78.4203473,highway,residential,-0.1824974,-0.1801384,-78.4205927,-78.4201442
+Mariana de Jesús,"Mariana de Jesús, Quito, Ecuador","Mariana de Jesús, Rumipamba, Quito, Pichincha, 170147, Ecuador",-0.1825905,-78.503106,place,quarter,-0.1925905,-0.1725905,-78.513106,-78.493106
+neo-Gothic,"neo-Gothic, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Fundación Guayasamín,"Fundación Guayasamín, Quito, Ecuador","Fundación Visual, Avenida Oswaldo Guayasamín, Tumbaco Central, Tumbaco, Quito, Pichincha, 170181, Ecuador",-0.2153419,-78.4049102,shop,optician,-0.2153846,-0.2152968,-78.4049423,-78.4048769
+Plataforma Gubernamental,"Plataforma Gubernamental, Quito, Ecuador","Plataforma Gubernamental de Gestión Financiera, Avenida Río Amazonas, Jipijapa, Iñaquito, Quito, Pichincha, 170135, Ecuador",-0.1733064,-78.484122,building,public,-0.1748496,-0.1717836,-78.4846638,-78.4835993
+La Plaza de San Francisco,"La Plaza de San Francisco, Quito, Ecuador","Orquesta Sinfónica Nacional del Ecuador, General Leonidas Plaza Gutierrez, Mariscal Sucre, Quito, Pichincha, 170136, Ecuador",-0.209331,-78.4941516,amenity,concert_hall,-0.2094527,-0.2092393,-78.4942268,-78.4940596
+Ecovía station,"Ecovía station, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Cyrano,"Cyrano, Quito, Ecuador","Cyrano, Avenida 6 de Diciembre, Bellavista, Iñaquito, Quito, Pichincha, 170504, Ecuador",-0.18409,-78.4787217,shop,bakery,-0.1841561,-0.1840626,-78.4787802,-78.4786292
+Juan Valdez,"Juan Valdez, Quito, Ecuador","Juan Valdez Café, 428, Avenida de la Prensa, Ponceano, El Condado, Quito, Pichincha, 170315, Ecuador",-0.1030352,-78.4902928,amenity,cafe,-0.1030852,-0.1029852,-78.4903428,-78.4902428
+Sweet & Coffee,"Sweet & Coffee, Quito, Ecuador","Sweet & Coffee, Jose Maria Ayora, Jipijapa, Iñaquito, Quito, Pichincha, 170506, Ecuador",-0.1725941,-78.4842118,amenity,cafe,-0.1726441,-0.1725441,-78.4842618,-78.4841618
+Granda Centeno,"Granda Centeno, Quito, Ecuador","Granda Centeno, Rumipamba, Quito, Pichincha, 170100, Ecuador",-0.1741283,-78.495791,place,quarter,-0.1841283,-0.1641283,-78.505791,-78.485791
+Miravalle,"Miravalle, Quito, Ecuador","Miravalle, Nayon, Quito, Pichincha, 170157, Ecuador",-0.1875826,-78.4443784,place,village,-0.2075826,-0.1675826,-78.4643784,-78.4243784
+La Villaflora,"La Villaflora, Quito, Ecuador","Textil Ecuador, Avenida Alonso de Angulo, Atahualpa E, Villaflora, La Magdalena, Quito, Pichincha, 170601, Ecuador",-0.2488543,-78.5282591,shop,yes,-0.2488872,-0.248821,-78.528296,-78.5282226
+Procesión Jesús del Gran Poder,"Procesión Jesús del Gran Poder, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Calle Sucre,"Calle Sucre, Quito, Ecuador","Fundación Abuelitos & Abuelitas de la Calle, Avenida Alfredo Mena Caamaño, La Floresta, Mariscal Sucre, Quito, Pichincha, 170136, Ecuador",-0.208253,-78.4890925,amenity,social_facility,-0.2084398,-0.208044,-78.4892757,-78.4888493
+Islamic cultural center,"Islamic cultural center, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Pontevedra,"Pontevedra, Quito, Ecuador","Pontevedra, San Mateo, Chillogallo, Quito, Pichincha, Ecuador",-0.2822844,-78.560423,landuse,residential,-0.2832796,-0.28135,-78.5612777,-78.5596128
+Latin American,"Latin American, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Benalcázar,"Benalcázar, Quito, Ecuador","Benalcázar, La Carolina, Iñaquito, Quito, Pichincha, Ecuador",-0.1830433,-78.4804872,place,neighbourhood,-0.1891278,-0.1769797,-78.4833007,-78.4781245
+Supermarkets,"Supermarkets, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+La Católica,"La Católica, Quito, Ecuador","La Católica, San Juan, La Primavera, Cumbaya, Quito, Pichincha, Ecuador",-0.2058695,-78.4395133,landuse,residential,-0.207448,-0.2041671,-78.4421294,-78.4359807
+Museo Interactivo de Ciencia,"Museo Interactivo de Ciencia, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Yaku,"Yaku, Quito, Ecuador","Yaku (Museo de Agua), Oe9E, San Juan, Quito, Pichincha, 170405, Ecuador",-0.218042,-78.5197996,amenity,parking,-0.218092,-0.217992,-78.5198496,-78.5197496
+Liga de Quito,"Liga de Quito, Quito, Ecuador","liga, Juan Borgoñón, Chimbacalle, Quito, Pichincha, 170603, Ecuador",-0.2450693,-78.5138593,leisure,sports_centre,-0.2451193,-0.2450193,-78.5139093,-78.5138093
+San Luis Shopping,"San Luis Shopping, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Carolina/Shyris,"Carolina/Shyris, Quito, Ecuador","Pista Atlética La Carolina, Avenida de los Shyris, La Carolina, Iñaquito, Quito, Pichincha, 170504, Ecuador",-0.1829865,-78.4852426,leisure,track,-0.1842835,-0.1815883,-78.4853581,-78.4835307
+La Foch,"La Foch, Quito, Ecuador","Takoyaki de la Foch, Joaquin Pinto, Mariscal Sucre, Quito, Pichincha, 170524, Ecuador",-0.2033597,-78.4913994,amenity,restaurant,-0.2034097,-0.2033097,-78.4914494,-78.4913494
+Avenida Reina Victoria,"Avenida Reina Victoria, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Atahualpa,"Atahualpa, Quito, Ecuador","Atahualpa (Babaspamba), Quito, Pichincha, Ecuador",0.1534984,-78.3482942,boundary,administrative,0.1038348,0.2033332,-78.4095127,-78.2957572
+Vozandes,"Vozandes, Quito, Ecuador","Centro de Rehabilitaciones Físicas Vozandes, Veracruz, Voz de los Andes, Rumipamba, Quito, Pichincha, 170102, Ecuador",-0.1726901,-78.4905697,amenity,hospital,-0.1731316,-0.1724229,-78.490959,-78.4902586
+Quicentro sector,"Quicentro sector, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ecuadorian animals,"Ecuadorian animals, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Coffee shops,"Coffee shops, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Plaza Borja Yerovi,"Plaza Borja Yerovi, Quito, Ecuador","Plaza Borja Yerovi, Mariscal Sucre, Quito, Pichincha, Ecuador",-0.203158,-78.4956987,leisure,park,-0.2033116,-0.2029227,-78.495903,-78.4954832
+El Centro,"El Centro, Quito, Ecuador","Centro Comercial El Recreo, S/N, Avenida Pedro Vicente Maldonado, El Camal, La Magdalena, Quito, Pichincha, 170609, Ecuador",-0.2525036,-78.5229323,building,retail,-0.2537331,-0.2514561,-78.5240788,-78.521985
+Labrador,"Labrador, Quito, Ecuador","El Labrador, Isaac Albéniz, El Carmen, Kennedy, Quito, Pichincha, 170510, Ecuador",-0.1546296,-78.4863401,railway,station,-0.1596296,-0.1496296,-78.4913401,-78.4813401
+Turubamba,"Turubamba, Quito, Ecuador","Turubamba, Quito, Pichincha, Ecuador",-0.3361839,-78.5323747,boundary,administrative,-0.3620436,-0.3102481,-78.5511035,-78.513075
+Ferroviaria,"Ferroviaria, Quito, Ecuador","Ferroviaria, Neptali Jarrin, La Ferroviaria, Quito, Pichincha, 170611, Ecuador",-0.2646242,-78.5148679,highway,bus_stop,-0.2646742,-0.2645742,-78.5149179,-78.5148179
+La Plaza de Santo Domingo,"La Plaza de Santo Domingo, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+IESS,"IESS, Quito, Ecuador","IESS, Avenida Tarqui, Itchimbia, Quito, Pichincha, 170118, Ecuador",-0.2119037,-78.5011121,building,commercial,-0.2120542,-0.2117251,-78.5012611,-78.5009789
+Registro Civil,"Registro Civil, Quito, Ecuador","Registro Civil, Avenida Teniente Hugo Ortiz, Turubamba, Unión Popular, Solanda, Quito, Pichincha, 170605, Ecuador",-0.2787781,-78.5427482,highway,platform,-0.2789037,-0.2786525,-78.5427785,-78.542718
+San Carlos,"San Carlos, Quito, Ecuador","San Carlos, Cotocollao, Atucucho, Quito, Pichincha, 170315, Ecuador",-0.1254403,-78.4958563,place,suburb,-0.1454403,-0.1054403,-78.5158563,-78.4758563
+Ponceano,"Ponceano, Quito, Ecuador","Ponceano, El Condado, Quito, Pichincha, Ecuador",-0.1085586,-78.4877381,boundary,administrative,-0.1262633,-0.0909038,-78.4982541,-78.4676662
+Metrobus-Q,"Metrobus-Q, Quito, Ecuador","Metrobus Q, De los Eucaliptos, Agua Clara, Ponceano, El Condado, Quito, Pichincha, 170315, Ecuador",-0.1105351,-78.4881002,amenity,parking,-0.1105851,-0.1104851,-78.4881502,-78.4880502
+Hospital Metropolitano,"Hospital Metropolitano, Quito, Ecuador","Hospital Metropolitano, N31-190, Calle B, Gabriela Marina, Iñaquito, Comuna Miraflores, Quito, Pichincha, 170521, Ecuador",-0.1845885,-78.5035597,building,hospital,-0.1851733,-0.1838364,-78.5038209,-78.5026672
+Clínica Pichincha,"Clínica Pichincha, Quito, Ecuador","Clínica Pichincha, General Ignacio de Veintimilla, Mariscal Sucre, Quito, Pichincha, 170526, Ecuador",-0.2017488,-78.495443,amenity,clinic,-0.2019889,-0.2014995,-78.4957182,-78.4951643
+Samborondón-style,"Samborondón-style, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Pifo,"Pifo, Quito, Ecuador","Pifo, Quito, Pichincha, 170175, Ecuador",-0.2258886,-78.3388777,boundary,administrative,-0.3841288,-0.1953955,-78.3698804,-78.1853121
+Portugal street,"Portugal street, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Christian congregation,"Christian congregation, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Ruco Pichincha,"Ruco Pichincha, Quito, Ecuador","Ruco Pichincha, Ruta paso de la Muerte, Belisario Quevedo, Lloa, Quito, Pichincha, Ecuador",-0.1627238,-78.5666798,amenity,doctors,-0.1627738,-0.1626738,-78.5667298,-78.5666298
+Catholic colonial architecture,"Catholic colonial architecture, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Parque Navarro,"Parque Navarro, Quito, Ecuador","Parque Jose Navarro, Mariscal Sucre, Quito, Pichincha, Ecuador",-0.21311,-78.4846527,leisure,park,-0.2132889,-0.2125943,-78.4850978,-78.4842931
+Morán Valverde,"Morán Valverde, Quito, Ecuador","Morán Valverde, Ciclovía Rumichaca Ñan, Turubamba, Santa Rita, Quitumbe, Quito, Pichincha, 170128, Ecuador",-0.2809148,-78.5487668,railway,station,-0.2859148,-0.2759148,-78.5537668,-78.5437668
+San Roque market,"San Roque market, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Guayasamín,"Guayasamín, Quito, Ecuador","Guayasamín, Quito, Pichincha, Ecuador",-0.2465059,-78.617971,natural,peak,-0.2465559,-0.2464559,-78.618021,-78.617921
+Makkah,"Makkah, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Los Shyris,"Los Shyris, Quito, Ecuador","Avenida de los Shyris, Jipijapa, Iñaquito, Jipijapa, Quito, Pichincha, 170501, Ecuador",-0.1654223,-78.4789471,highway,secondary,-0.1656997,-0.1651445,-78.4789956,-78.4789012
+Maghrib,"Maghrib, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Asr,"Asr, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Muslim-majority cities,"Muslim-majority cities, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,
+Delhi,"Delhi, Quito, Ecuador","Nueva Delhi, Bellavista, Marianitas, Calderón, Calderon, Quito, Pichincha, 170206, Ecuador",-0.072036,-78.4180221,highway,residential,-0.0732297,-0.070838,-78.4182769,-78.4177888
+Mumbai,"Mumbai, Distrito Metropolitano de Quito, Ecuador",,,,,,,,,

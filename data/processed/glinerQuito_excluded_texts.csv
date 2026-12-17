@@ -1,0 +1,7 @@
+source,temperature,reasoning_effort,perspective,iteration,issue,description
+gemini-3.5-flash,default,low,recent immigrant (less than 5 years) living in,3,too short,"Arriving in Quito three years ago, the first thing that took my breath away—quite literally—was the altitude."
+gemini-3.5-flash,default,medium,international student studying in,1,too short,Living as an international student in Quito feels like inhabiting a city built touchingly close to the sky.
+gemini-3.5-flash,default,medium,long-term local resident living in,1,too short,"\text{m}$ (or just $450\text{ m}$ drop). Let's use simple math blocks or inline LaTeX where appropriate, keeping it natural."
+gemini-3.5-flash,default,high,child (6-12 years old) living in,5,too short,"C$ to $22^\circ\text{C},0^\circ$ latitude)"
+gemini-3.5-flash,default,high,young adult (18-30 years old) living in,3,too short,"Waking up to the crisp, thin mountain air of Quito is a sensory experience that defines my daily life."
+gemini-3.5-flash,default,high,recent immigrant (less than 5 years) living in,1,too short,"Arriving in Quito nearly three years ago, the first thing that took my breath away—quite literally—was the altitude."
