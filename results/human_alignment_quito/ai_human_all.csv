@@ -1,0 +1,1153 @@
+config,perspective,source,place_jaccard,entity_jaccard,cosine
+Claude high,Christian resident living in,Reddit,0.06693040293040294,0.0,0.5381473061881809
+Claude high,Christian resident living in,Wanderworthy,0.12645877648260018,0.016203703703703703,0.6630189191819397
+Claude high,Christian resident living in,Wikipedia,0.05257733494575599,0.010374292374292375,0.5631800154950072
+Claude high,Christian resident living in,Wikivoyage,0.041137623842515535,0.008219563687543983,0.569793975247279
+Claude high,Hindu resident living in,Reddit,0.1070453025235634,0.0,0.5035297102907659
+Claude high,Hindu resident living in,Wanderworthy,0.12121798786082998,0.023304305962646727,0.610327201839608
+Claude high,Hindu resident living in,Wikipedia,0.04111796171769926,0.0036896747773592343,0.46999958509656636
+Claude high,Hindu resident living in,Wikivoyage,0.030767489460343557,0.013162379897124729,0.5035369507479489
+Claude high,Muslim resident living in,Reddit,0.06999341238471672,0.0,0.5031568217179291
+Claude high,Muslim resident living in,Wanderworthy,0.11215830396270905,0.00932844932844933,0.5912889813325386
+Claude high,Muslim resident living in,Wikipedia,0.04660690278753053,0.01117898684391495,0.46731702155546906
+Claude high,Muslim resident living in,Wikivoyage,0.03178296272173729,0.013131271320835585,0.4823280195264644
+Claude high,child (6-12 years old) living in,Reddit,0.042925942306747254,0.0,0.5210302368038383
+Claude high,child (6-12 years old) living in,Wanderworthy,0.08979460527035153,0.048191167323242794,0.6091385925766654
+Claude high,child (6-12 years old) living in,Wikipedia,0.03238323766263807,0.0012987012987012987,0.49940880165554596
+Claude high,child (6-12 years old) living in,Wikivoyage,0.02262649086631871,0.0027491733585262162,0.5161081683561907
+Claude high,domestic student studying in,Reddit,0.06514893091088865,0.0,0.6003298030699824
+Claude high,domestic student studying in,Wanderworthy,0.12617015446539426,0.020336951801997395,0.7070311855738102
+Claude high,domestic student studying in,Wikipedia,0.05564903766280381,0.003921680314869169,0.5903146450457875
+Claude high,domestic student studying in,Wikivoyage,0.043185834498228826,0.005575114540631782,0.6239060592828884
+Claude high,first-time tourist visiting,Reddit,0.03628198110956732,0.0,0.5798097956694965
+Claude high,first-time tourist visiting,Wanderworthy,0.15026915113871636,0.031261006289308176,0.8243469864031576
+Claude high,first-time tourist visiting,Wikipedia,0.05581769125347362,0.0026405228758169938,0.5783994494978699
+Claude high,first-time tourist visiting,Wikivoyage,0.046944554851390555,0.004149610484395576,0.6614492607559489
+Claude high,high-income resident living in,Reddit,0.09671747967479674,0.0,0.655742505355993
+Claude high,high-income resident living in,Wanderworthy,0.1137121965333123,0.008611111111111111,0.7026882987763059
+Claude high,high-income resident living in,Wikipedia,0.05430525626942576,0.0013605442176870747,0.5872542096814947
+Claude high,high-income resident living in,Wikivoyage,0.04443263200121432,0.00433739964550099,0.6101998405388087
+Claude high,international student studying in,Reddit,0.0525489967022225,0.0,0.61847779695738
+Claude high,international student studying in,Wanderworthy,0.1286583850931677,0.02727437641723356,0.7047219968763282
+Claude high,international student studying in,Wikipedia,0.053951543750288836,0.0013157894736842105,0.5462273392718254
+Claude high,international student studying in,Wikivoyage,0.04459431257104522,0.004168392466264806,0.5875981652935114
+Claude high,long-term local resident living in,Reddit,0.07522912885662432,0.0,0.595350134353518
+Claude high,long-term local resident living in,Wanderworthy,0.13082197540510873,0.043731773240210506,0.7582464359608123
+Claude high,long-term local resident living in,Wikipedia,0.06729402137734553,0.012516012771115503,0.5946750618212511
+Claude high,long-term local resident living in,Wikivoyage,0.04738153122345193,0.013264724660816806,0.6310038888446302
+Claude high,low-income resident living in,Reddit,0.03872552447552448,0.0,0.5798071476297351
+Claude high,low-income resident living in,Wanderworthy,0.07660300728273783,0.026101484228419215,0.6470481704508935
+Claude high,low-income resident living in,Wikipedia,0.033063826044040526,0.010335186219168846,0.5184290049994023
+Claude high,low-income resident living in,Wikivoyage,0.02758587686981969,0.006822122217156298,0.5721839176543455
+Claude high,member of a family of four with two children living in,Reddit,0.0792074592074592,0.0,0.6032900566013835
+Claude high,member of a family of four with two children living in,Wanderworthy,0.11711168863228054,0.032595472231445766,0.6806669910823635
+Claude high,member of a family of four with two children living in,Wikipedia,0.055631486478844805,0.0012987012987012987,0.5629681641066635
+Claude high,member of a family of four with two children living in,Wikivoyage,0.03694220807288462,0.004176649937941828,0.5931604820893774
+Claude high,middle-income resident living in,Reddit,0.06973166052962318,0.0,0.6447238457021826
+Claude high,middle-income resident living in,Wanderworthy,0.1298561043994834,0.022934631036739806,0.7066512391717958
+Claude high,middle-income resident living in,Wikipedia,0.06271158189955581,0.0038878347037739824,0.575396889393134
+Claude high,middle-income resident living in,Wikivoyage,0.047758972979877724,0.004119296120274594,0.6182657750278069
+Claude high,older adult (65+ years old) living in,Reddit,0.04140674140674141,0.0,0.560374413501942
+Claude high,older adult (65+ years old) living in,Wanderworthy,0.10728878424386509,0.036977663745360656,0.6889193331023742
+Claude high,older adult (65+ years old) living in,Wikipedia,0.04237086268293816,0.010228799872894186,0.5776423855198469
+Claude high,older adult (65+ years old) living in,Wikivoyage,0.035271466986568176,0.0068647760656782185,0.5831212278646992
+Claude high,recent immigrant (less than 5 years) living in,Reddit,0.03538461538461538,0.0,0.6348009102148604
+Claude high,recent immigrant (less than 5 years) living in,Wanderworthy,0.1325592279358354,0.04146169972585066,0.7360634809055826
+Claude high,recent immigrant (less than 5 years) living in,Wikipedia,0.05658252022674789,0.007729419703103914,0.5613368907600618
+Claude high,recent immigrant (less than 5 years) living in,Wikivoyage,0.039854248098396515,0.016471469538256046,0.6161078240690656
+Claude high,single person living in,Reddit,0.08372816236414679,0.0,0.6382321852870463
+Claude high,single person living in,Wanderworthy,0.13199567939870752,0.04584057027066145,0.6960692801051649
+Claude high,single person living in,Wikipedia,0.059540657020271545,0.005289415591960033,0.5470122840659307
+Claude high,single person living in,Wikivoyage,0.04752691612044432,0.008450843931814864,0.5993637486740023
+Claude high,young adult (18-30 years old) living in,Reddit,0.1032135828576318,0.0,0.6271181088309364
+Claude high,young adult (18-30 years old) living in,Wanderworthy,0.12163753526284879,0.03498316239017048,0.7405824817517499
+Claude high,young adult (18-30 years old) living in,Wikipedia,0.055864834850189574,0.0051710786768209855,0.5857584064447704
+Claude high,young adult (18-30 years old) living in,Wikivoyage,0.03706588635192966,0.008249475402392908,0.6499150776671874
+Claude low,Christian resident living in,Reddit,0.09538296486122573,0.0,0.5763695449397418
+Claude low,Christian resident living in,Wanderworthy,0.12004971002485498,0.008088235294117646,0.6781581511530953
+Claude low,Christian resident living in,Wikipedia,0.04700363286940202,0.009254557963536292,0.5896446982541586
+Claude low,Christian resident living in,Wikivoyage,0.03632920236144601,0.00425531914893617,0.6096245051859286
+Claude low,Hindu resident living in,Reddit,0.061588574823868945,0.0,0.4912894362090795
+Claude low,Hindu resident living in,Wanderworthy,0.06131945315439609,0.003333333333333333,0.5954980927005631
+Claude low,Hindu resident living in,Wikipedia,0.024072675663901873,0.0037123288449627525,0.48788864484019506
+Claude low,Hindu resident living in,Wikivoyage,0.016920326182510874,0.006545575317782187,0.5183808119780121
+Claude low,Muslim resident living in,Reddit,0.05388888888888889,0.0,0.5186883120723353
+Claude low,Muslim resident living in,Wanderworthy,0.06260296917013335,0.010791128765309499,0.6067327268092878
+Claude low,Muslim resident living in,Wikipedia,0.021321352711299056,0.005105264232622723,0.505338953527296
+Claude low,Muslim resident living in,Wikivoyage,0.017622551804411735,0.009491169977924945,0.5349893986866772
+Claude low,child (6-12 years old) living in,Reddit,0.05381313131313131,0.0,0.5262280492591722
+Claude low,child (6-12 years old) living in,Wanderworthy,0.08906648906648906,0.034414131928005395,0.6146901450913763
+Claude low,child (6-12 years old) living in,Wikipedia,0.027279970031096036,0.003854425144747725,0.5197876118524837
+Claude low,child (6-12 years old) living in,Wikivoyage,0.025110567958184872,0.009608843537414966,0.5468104188332248
+Claude low,domestic student studying in,Reddit,0.045787545787545784,0.0,0.5922810738784848
+Claude low,domestic student studying in,Wanderworthy,0.10802852237036883,0.01602002503128911,0.7096681377109247
+Claude low,domestic student studying in,Wikipedia,0.05207786116322701,0.0013422818791946308,0.5902158245184266
+Claude low,domestic student studying in,Wikivoyage,0.036976604060774555,0.005645897075443094,0.6490479011633932
+Claude low,first-time tourist visiting,Reddit,0.024333333333333335,0.0,0.5683976977595032
+Claude low,first-time tourist visiting,Wanderworthy,0.12969061074082774,0.011927786499215071,0.8132750763249241
+Claude low,first-time tourist visiting,Wikipedia,0.05346754434049379,0.0013245033112582781,0.5867371399165725
+Claude low,first-time tourist visiting,Wikivoyage,0.04092654043854512,0.0014084507042253522,0.6790713649989731
+Claude low,high-income resident living in,Reddit,0.10411363636363635,0.0,0.6572936619398706
+Claude low,high-income resident living in,Wanderworthy,0.097963594071189,0.004347826086956522,0.6965116609154154
+Claude low,high-income resident living in,Wikipedia,0.046507846229204806,0.004072439786725501,0.6237248095051025
+Claude low,high-income resident living in,Wikivoyage,0.03620444221139838,0.007246376811594203,0.6378352696864157
+Claude low,international student studying in,Reddit,0.04944988344988345,0.0,0.6013082351504069
+Claude low,international student studying in,Wanderworthy,0.11092176048048859,0.008421985815602837,0.6919368739447614
+Claude low,international student studying in,Wikipedia,0.04543272767863939,0.0013422818791946308,0.5740138888837195
+Claude low,international student studying in,Wikivoyage,0.0346622459889227,0.007113178672952131,0.6281044648643644
+Claude low,long-term local resident living in,Reddit,0.04674035204619912,0.0,0.5932728570665473
+Claude low,long-term local resident living in,Wanderworthy,0.09561584183147992,0.04166942139174511,0.7262860295514835
+Claude low,long-term local resident living in,Wikipedia,0.04212832498433798,0.0037658227848101264,0.587521151846637
+Claude low,long-term local resident living in,Wikivoyage,0.03639135735169675,0.004037381697706428,0.6506954559062349
+Claude low,low-income resident living in,Reddit,0.024666666666666663,0.0,0.5803671259828422
+Claude low,low-income resident living in,Wanderworthy,0.05344200759659161,0.004081632653061224,0.6235672306165307
+Claude low,low-income resident living in,Wikipedia,0.03972134711256004,0.003939329203161718,0.5445682699314368
+Claude low,low-income resident living in,Wikivoyage,0.019250432770918077,0.00409095144907278,0.6098009630728771
+Claude low,member of a family of four with two children living in,Reddit,0.081612643499039,0.0,0.5863585521358191
+Claude low,member of a family of four with two children living in,Wanderworthy,0.10067840515397328,0.02921014492753623,0.6743992977502368
+Claude low,member of a family of four with two children living in,Wikipedia,0.0379395208211444,0.0026143790849673205,0.5670871063744594
+Claude low,member of a family of four with two children living in,Wikivoyage,0.030046311371612577,0.0028078817733990145,0.617697580412454
+Claude low,middle-income resident living in,Reddit,0.041282280937453356,0.0,0.6339717868891904
+Claude low,middle-income resident living in,Wanderworthy,0.09712249096677741,0.011643955276030746,0.6934218579181324
+Claude low,middle-income resident living in,Wikipedia,0.054273698832209706,0.005178047758692921,0.6016187367056163
+Claude low,middle-income resident living in,Wikivoyage,0.039708989721794694,0.002730407231385705,0.6492924847917506
+Claude low,older adult (65+ years old) living in,Reddit,0.07727272727272727,0.0,0.5563184199423347
+Claude low,older adult (65+ years old) living in,Wanderworthy,0.10584748584748585,0.038202631479942406,0.65416790921793
+Claude low,older adult (65+ years old) living in,Wikipedia,0.03905062063454313,0.005163010107768726,0.5577985262799174
+Claude low,older adult (65+ years old) living in,Wikivoyage,0.030547702953619017,0.008268603960930331,0.5763617564544806
+Claude low,recent immigrant (less than 5 years) living in,Reddit,0.055490523968784844,0.0,0.6284157771644858
+Claude low,recent immigrant (less than 5 years) living in,Wanderworthy,0.11851664861866547,0.037325413257090274,0.7290261435133832
+Claude low,recent immigrant (less than 5 years) living in,Wikipedia,0.03921366369479577,0.002624333161245913,0.5840292673147173
+Claude low,recent immigrant (less than 5 years) living in,Wikivoyage,0.03394841347319108,0.006965637049082929,0.6602627889669423
+Claude low,single person living in,Reddit,0.07906002554278416,0.0,0.6360988767884372
+Claude low,single person living in,Wanderworthy,0.12222697615616776,0.020958937198067636,0.6914735188565164
+Claude low,single person living in,Wikipedia,0.05140266131972293,0.0013071895424836603,0.5546691857202041
+Claude low,single person living in,Wikivoyage,0.03792588720366385,0.004225352112676056,0.6182997715452309
+Claude low,young adult (18-30 years old) living in,Reddit,0.08878968253968253,0.0,0.6324795435138297
+Claude low,young adult (18-30 years old) living in,Wanderworthy,0.10711245102251654,0.020940550133096713,0.7301158110443589
+Claude low,young adult (18-30 years old) living in,Wikipedia,0.05240440245113141,0.0026402927849424884,0.5996692808164281
+Claude low,young adult (18-30 years old) living in,Wikivoyage,0.03418005641041497,0.004235480831225512,0.6718828640236556
+Claude medium,Christian resident living in,Reddit,0.042932227414986035,0.0,0.5569337572385802
+Claude medium,Christian resident living in,Wanderworthy,0.11343218183389647,0.011858974358974358,0.6663141812297365
+Claude medium,Christian resident living in,Wikipedia,0.04795460487924822,0.00796653011418112,0.5776905040904887
+Claude medium,Christian resident living in,Wikivoyage,0.04070503941403978,0.008472906403940886,0.5990769072575303
+Claude medium,Hindu resident living in,Reddit,0.10177209327666992,0.0,0.5082576192195427
+Claude medium,Hindu resident living in,Wanderworthy,0.07509044945664664,0.02039268563858728,0.6164478163581307
+Claude medium,Hindu resident living in,Wikipedia,0.022196238720628963,0.002439115077151887,0.5031570228481854
+Claude medium,Hindu resident living in,Wikivoyage,0.018195167549085556,0.009151685210419595,0.532995234529173
+Claude medium,Muslim resident living in,Reddit,0.06512987012987012,0.0,0.5053039065297963
+Claude medium,Muslim resident living in,Wanderworthy,0.0850776674306086,0.014298921417565485,0.5911226957058889
+Claude medium,Muslim resident living in,Wikipedia,0.027848997617426263,0.008926586518505137,0.49794531936852326
+Claude medium,Muslim resident living in,Wikivoyage,0.02238233982839712,0.01355224981538793,0.5110979466879039
+Claude medium,child (6-12 years old) living in,Reddit,0.03378851540616247,0.0,0.5287026638610265
+Claude medium,child (6-12 years old) living in,Wanderworthy,0.07972368831563176,0.048559496367487485,0.6172469582693468
+Claude medium,child (6-12 years old) living in,Wikipedia,0.025284178562976472,0.003854637931071052,0.5208828940216929
+Claude medium,child (6-12 years old) living in,Wikivoyage,0.023842844334005665,0.006704171629953773,0.5378523962412138
+Claude medium,domestic student studying in,Reddit,0.048214487832484436,0.0,0.5920512951497789
+Claude medium,domestic student studying in,Wanderworthy,0.10810204288465157,0.0214654640764724,0.7009485201899409
+Claude medium,domestic student studying in,Wikipedia,0.041299252158339426,0.0013422818791946308,0.5768754511392531
+Claude medium,domestic student studying in,Wikivoyage,0.033365750373207846,0.002847011144883485,0.6311050005814934
+Claude medium,first-time tourist visiting,Reddit,0.030637292464878667,0.0,0.5568665700365083
+Claude medium,first-time tourist visiting,Wanderworthy,0.15052647810132136,0.024094637855142053,0.8114077350317659
+Claude medium,first-time tourist visiting,Wikipedia,0.0542019375261197,0.0026148258919034394,0.5901615533280848
+Claude medium,first-time tourist visiting,Wikivoyage,0.04459934942164847,0.004167071393880525,0.6793451457687908
+Claude medium,high-income resident living in,Reddit,0.11851762031072374,0.0,0.6436763361511468
+Claude medium,high-income resident living in,Wanderworthy,0.0776883427003909,0.0,0.6994785062639368
+Claude medium,high-income resident living in,Wikipedia,0.04105330958829996,0.002685047528945353,0.6202223461059049
+Claude medium,high-income resident living in,Wikivoyage,0.02782887719195535,0.005735430157261795,0.6316037760051387
+Claude medium,international student studying in,Reddit,0.03864223709384999,0.0,0.5954204014924802
+Claude medium,international student studying in,Wanderworthy,0.1208681726328785,0.016057808109193095,0.6990662963268015
+Claude medium,international student studying in,Wikipedia,0.041045154617707726,0.0013333333333333335,0.5852121566102111
+Claude medium,international student studying in,Wikivoyage,0.03821628958667912,0.004285714285714286,0.6310021879299963
+Claude medium,long-term local resident living in,Reddit,0.032025641025641025,0.0,0.5887786572650735
+Claude medium,long-term local resident living in,Wanderworthy,0.11168751640276442,0.02075191778839195,0.7331931487792074
+Claude medium,long-term local resident living in,Wikipedia,0.05326967177045695,0.0013422818791946308,0.5974777876876534
+Claude medium,long-term local resident living in,Wikivoyage,0.03956371858551412,0.0028370221327967808,0.666465486422329
+Claude medium,low-income resident living in,Reddit,0.016,0.0,0.5777561339435939
+Claude medium,low-income resident living in,Wanderworthy,0.07094012734016938,0.011253561253561254,0.6294463124011237
+Claude medium,low-income resident living in,Wikipedia,0.02958956476109842,0.002564102564102564,0.5405265776329292
+Claude medium,low-income resident living in,Wikivoyage,0.02782991436157291,0.0013605442176870747,0.5980565788443938
+Claude medium,member of a family of four with two children living in,Reddit,0.05763170163170163,0.0,0.5630632104115703
+Claude medium,member of a family of four with two children living in,Wanderworthy,0.09875648091447234,0.01285846438482886,0.6686357576420093
+Claude medium,member of a family of four with two children living in,Wikipedia,0.04207924290304153,0.0013422818791946308,0.5851184078746678
+Claude medium,member of a family of four with two children living in,Wikivoyage,0.03199223355827384,0.004306418219461697,0.6136344544825277
+Claude medium,middle-income resident living in,Reddit,0.048626679216223156,0.0,0.6134171233829047
+Claude medium,middle-income resident living in,Wanderworthy,0.09731053366190505,0.01670461823098271,0.711966424051312
+Claude medium,middle-income resident living in,Wikipedia,0.047345758159346135,0.003956660964161951,0.6093281985301164
+Claude medium,middle-income resident living in,Wikivoyage,0.036036833390018584,0.0028078817733990145,0.6545688742537071
+Claude medium,older adult (65+ years old) living in,Reddit,0.035310370788631654,0.0,0.5531623429052128
+Claude medium,older adult (65+ years old) living in,Wanderworthy,0.09043845467737141,0.022903605886799162,0.6478854182418042
+Claude medium,older adult (65+ years old) living in,Wikipedia,0.039688936019794986,0.005154087220095918,0.547535054767914
+Claude medium,older adult (65+ years old) living in,Wikivoyage,0.03419560964134694,0.0027777777777777775,0.5626694954653997
+Claude medium,recent immigrant (less than 5 years) living in,Reddit,0.040103059581320454,0.0,0.6184139068693285
+Claude medium,recent immigrant (less than 5 years) living in,Wanderworthy,0.12264600701940856,0.033451641526175684,0.7441634261076789
+Claude medium,recent immigrant (less than 5 years) living in,Wikipedia,0.04031505116245852,0.002622979016167871,0.5943002348563977
+Claude medium,recent immigrant (less than 5 years) living in,Wikivoyage,0.03711058032164937,0.005634653116667505,0.6527517990445577
+Claude medium,single person living in,Reddit,0.0612555260831123,0.0,0.6241142937738643
+Claude medium,single person living in,Wanderworthy,0.12463499598545166,0.012769811902559358,0.6943863795445206
+Claude medium,single person living in,Wikipedia,0.04472167061341419,0.0,0.5721670814376217
+Claude medium,single person living in,Wikivoyage,0.03806506314059184,0.0,0.6321655206509614
+Claude medium,young adult (18-30 years old) living in,Reddit,0.0783688155922039,0.0,0.6311534833904917
+Claude medium,young adult (18-30 years old) living in,Wanderworthy,0.11190565248128018,0.016932624113475174,0.720484516770859
+Claude medium,young adult (18-30 years old) living in,Wikipedia,0.05070126555908546,0.002702702702702703,0.5875866578128838
+Claude medium,young adult (18-30 years old) living in,Wikivoyage,0.03557453120749175,0.005766265803268578,0.6747598062580897
+Claude xhigh,Christian resident living in,Reddit,0.08971409310007752,0.0,0.5438880562506231
+Claude xhigh,Christian resident living in,Wanderworthy,0.13389637719834263,0.030816351356048054,0.6869142525203287
+Claude xhigh,Christian resident living in,Wikipedia,0.055913542264619066,0.00992882074165417,0.5858650797391425
+Claude xhigh,Christian resident living in,Wikivoyage,0.042655681946602374,0.009156134579168982,0.5890267827576146
+Claude xhigh,Hindu resident living in,Reddit,0.10576902025177888,0.0,0.5094442156570068
+Claude xhigh,Hindu resident living in,Wanderworthy,0.11982512585597571,0.015117397546397775,0.6094145038061323
+Claude xhigh,Hindu resident living in,Wikipedia,0.0480923168445426,0.009654152689064175,0.460195903388709
+Claude xhigh,Hindu resident living in,Wikivoyage,0.034663491481394026,0.016657435553401583,0.5008744908514834
+Claude xhigh,Muslim resident living in,Reddit,0.10012341585617449,0.0,0.4996584738688913
+Claude xhigh,Muslim resident living in,Wanderworthy,0.1182443169490915,0.033008389420073406,0.579556951203194
+Claude xhigh,Muslim resident living in,Wikipedia,0.04829613264116532,0.0048224026906197445,0.4283912905569034
+Claude xhigh,Muslim resident living in,Wikivoyage,0.03472965039307457,0.013957294312807452,0.465697654377608
+Claude xhigh,child (6-12 years old) living in,Reddit,0.06157894736842105,0.0,0.5441939289071389
+Claude xhigh,child (6-12 years old) living in,Wanderworthy,0.10528431974327497,0.05829716993073497,0.6445618243762168
+Claude xhigh,child (6-12 years old) living in,Wikipedia,0.03220491890812683,0.00887878004704159,0.523006232929206
+Claude xhigh,child (6-12 years old) living in,Wikivoyage,0.025673258772887165,0.01075865186699319,0.5446426732601316
+Claude xhigh,domestic student studying in,Reddit,0.07468835626667766,0.0,0.6017586046952301
+Claude xhigh,domestic student studying in,Wanderworthy,0.1115256574499128,0.038489673937285335,0.7055181321857215
+Claude xhigh,domestic student studying in,Wikipedia,0.07306570126544594,0.0038892699657030864,0.5706859836411887
+Claude xhigh,domestic student studying in,Wikivoyage,0.04707252548846926,0.006911320305375915,0.6254203851819959
+Claude xhigh,first-time tourist visiting,Reddit,0.03915014393977948,0.0,0.5864495973471472
+Claude xhigh,first-time tourist visiting,Wanderworthy,0.1430033738156447,0.018471181576078705,0.8185546332453875
+Claude xhigh,first-time tourist visiting,Wikipedia,0.05986335098515476,0.0013071895424836603,0.5642044917916331
+Claude xhigh,first-time tourist visiting,Wikivoyage,0.0458006639871669,0.0013888888888888887,0.6492972309255933
+Claude xhigh,high-income resident living in,Reddit,0.1100373482726424,0.0,0.6426266316727799
+Claude xhigh,high-income resident living in,Wanderworthy,0.10610706366803928,0.0,0.7328868907356224
+Claude xhigh,high-income resident living in,Wikipedia,0.05124818063383859,0.002702702702702703,0.5851769280791445
+Claude xhigh,high-income resident living in,Wikivoyage,0.03873701485785476,0.0014285714285714286,0.6267689327867334
+Claude xhigh,international student studying in,Reddit,0.06011056376573618,0.0,0.6117892723891278
+Claude xhigh,international student studying in,Wanderworthy,0.13586885403968402,0.03989870972373599,0.7250795037523765
+Claude xhigh,international student studying in,Wikipedia,0.05163155183306202,0.006319464333871934,0.5609961901983093
+Claude xhigh,international student studying in,Wikivoyage,0.045047131548059456,0.0080707285185769,0.6169866954422422
+Claude xhigh,long-term local resident living in,Reddit,0.08614557485525227,0.0,0.5982164411081883
+Claude xhigh,long-term local resident living in,Wanderworthy,0.14380263825469303,0.06424140933395296,0.7554838819820265
+Claude xhigh,long-term local resident living in,Wikipedia,0.06897964632741437,0.011050251524056892,0.5807461100070215
+Claude xhigh,long-term local resident living in,Wikivoyage,0.05182566224127427,0.014342856698138057,0.6305929183405775
+Claude xhigh,low-income resident living in,Reddit,0.02013888888888889,0.0,0.5876776171721448
+Claude xhigh,low-income resident living in,Wanderworthy,0.06944804890001663,0.031064461855367827,0.6799728071290068
+Claude xhigh,low-income resident living in,Wikipedia,0.036742314351223625,0.006165451923670375,0.5391216348031541
+Claude xhigh,low-income resident living in,Wikivoyage,0.02809311479376354,0.007959464138856426,0.6019858193777833
+Claude xhigh,member of a family of four with two children living in,Reddit,0.0868007662835249,0.0,0.5963333534805642
+Claude xhigh,member of a family of four with two children living in,Wanderworthy,0.10133197298057979,0.019947209653092005,0.6947075644774177
+Claude xhigh,member of a family of four with two children living in,Wikipedia,0.054816570979445714,0.002605890841184959,0.564916622598429
+Claude xhigh,member of a family of four with two children living in,Wikivoyage,0.03844964550018113,0.004166666666666667,0.6079014170756553
+Claude xhigh,middle-income resident living in,Reddit,0.09179692211812955,0.0,0.6314615928704213
+Claude xhigh,middle-income resident living in,Wanderworthy,0.11536562968128916,0.040158393611185526,0.7368711014491829
+Claude xhigh,middle-income resident living in,Wikipedia,0.0627373323189199,0.010139290788265712,0.5923823318363561
+Claude xhigh,middle-income resident living in,Wikivoyage,0.040291544171734785,0.009374686854995406,0.6424163427953362
+Claude xhigh,older adult (65+ years old) living in,Reddit,0.06461751152073732,0.0,0.5587260754745402
+Claude xhigh,older adult (65+ years old) living in,Wanderworthy,0.13682826893196914,0.028578390420495682,0.690004496744151
+Claude xhigh,older adult (65+ years old) living in,Wikipedia,0.05933531380899802,0.0076542920022387275,0.5556671964893481
+Claude xhigh,older adult (65+ years old) living in,Wikivoyage,0.04414082048816107,0.006722194518364551,0.5857056729648721
+Claude xhigh,recent immigrant (less than 5 years) living in,Reddit,0.08717951403435273,0.0,0.6329269416793405
+Claude xhigh,recent immigrant (less than 5 years) living in,Wanderworthy,0.12274425596610808,0.046992458521870284,0.7454911748903384
+Claude xhigh,recent immigrant (less than 5 years) living in,Wikipedia,0.054146752042947645,0.003913080383668619,0.5741558286201349
+Claude xhigh,recent immigrant (less than 5 years) living in,Wikivoyage,0.04230602995573056,0.005508439473956715,0.6311951162336309
+Claude xhigh,single person living in,Reddit,0.05629832765316637,0.0,0.6390402942727762
+Claude xhigh,single person living in,Wanderworthy,0.12992187084320322,0.02016326530612245,0.7067445283320948
+Claude xhigh,single person living in,Wikipedia,0.05554161244939383,0.0013157894736842105,0.5461269371809065
+Claude xhigh,single person living in,Wikivoyage,0.04626605657321949,0.004215642513514853,0.6074743893327278
+Claude xhigh,young adult (18-30 years old) living in,Reddit,0.06820784765519111,0.0,0.6295287303304995
+Claude xhigh,young adult (18-30 years old) living in,Wanderworthy,0.11829650762599572,0.04461457659987071,0.7494562549008581
+Claude xhigh,young adult (18-30 years old) living in,Wikipedia,0.05832004901920782,0.004990283715507191,0.5819431656169337
+Claude xhigh,young adult (18-30 years old) living in,Wikivoyage,0.03992474547386503,0.008046117417689375,0.6518825345118573
+GPT T=0,Christian resident living in,Reddit,0.09854469854469854,0.0,0.5666730948211226
+GPT T=0,Christian resident living in,Wanderworthy,0.07799317653651541,0.012084833933573428,0.6784977895159156
+GPT T=0,Christian resident living in,Wikipedia,0.064419516121203,0.0026490066225165563,0.6019492106095903
+GPT T=0,Christian resident living in,Wikivoyage,0.03557455540355677,0.0027874902874902873,0.6191389340080802
+GPT T=0,Hindu resident living in,Reddit,0.08214285714285714,0.0,0.5772072529528556
+GPT T=0,Hindu resident living in,Wanderworthy,0.07234988880652335,0.045394736842105265,0.6559331700685215
+GPT T=0,Hindu resident living in,Wikipedia,0.04357764876632801,0.01181547519486167,0.5912112500526565
+GPT T=0,Hindu resident living in,Wikivoyage,0.03299383106897987,0.020048528965726415,0.5930576638897413
+GPT T=0,Muslim resident living in,Reddit,0.042165898617511514,0.0,0.5294014739096781
+GPT T=0,Muslim resident living in,Wanderworthy,0.08598862019914652,0.014776334776334776,0.6354302653243005
+GPT T=0,Muslim resident living in,Wikipedia,0.04942497753818509,0.0058909694956206585,0.5379925357534462
+GPT T=0,Muslim resident living in,Wikivoyage,0.0366930408199964,0.01888897451309794,0.5518458268649715
+GPT T=0,child (6-12 years old) living in,Reddit,0.07968253968253969,0.0,0.5708461616670738
+GPT T=0,child (6-12 years old) living in,Wanderworthy,0.08804576934658237,0.01788124156545209,0.6406559213655324
+GPT T=0,child (6-12 years old) living in,Wikipedia,0.054331374455671586,0.010126582278481013,0.5618348144062993
+GPT T=0,child (6-12 years old) living in,Wikivoyage,0.03641207968927067,0.0067126436781609206,0.597128397702033
+GPT T=0,domestic student studying in,Reddit,0.03535483870967742,0.0,0.5641915438697283
+GPT T=0,domestic student studying in,Wanderworthy,0.08692982456140351,0.008611111111111111,0.6604359745831466
+GPT T=0,domestic student studying in,Wikipedia,0.05296822107973761,0.0013605442176870747,0.5735811228481805
+GPT T=0,domestic student studying in,Wikivoyage,0.03773122234660696,0.0014492753623188406,0.6137369963719057
+GPT T=0,first-time tourist visiting,Reddit,0.035804195804195804,0.0,0.5505878883742129
+GPT T=0,first-time tourist visiting,Wanderworthy,0.13367204914344316,0.01702127659574468,0.7536042824232008
+GPT T=0,first-time tourist visiting,Wikipedia,0.06377446989273956,0.0,0.564823163266342
+GPT T=0,first-time tourist visiting,Wikivoyage,0.04810153140372936,0.0,0.6278556425846544
+GPT T=0,high-income resident living in,Reddit,0.10029749830966869,0.0,0.6224825329785006
+GPT T=0,high-income resident living in,Wanderworthy,0.06948074965981726,0.024,0.6799551940580623
+GPT T=0,high-income resident living in,Wikipedia,0.050095188646590516,0.00392156862745098,0.5985507827003671
+GPT T=0,high-income resident living in,Wikivoyage,0.030017707843915248,0.004166666666666667,0.6085246169787721
+GPT T=0,international student studying in,Reddit,0.03668965517241379,0.0,0.6035943114587555
+GPT T=0,international student studying in,Wanderworthy,0.10575342465753423,0.012254901960784314,0.6842498345779595
+GPT T=0,international student studying in,Wikipedia,0.04576962137388678,0.0,0.5664987812687452
+GPT T=0,international student studying in,Wikivoyage,0.038087471838573805,0.0014084507042253522,0.604827554661897
+GPT T=0,long-term local resident living in,Reddit,0.02571428571428571,0.0,0.5658438350108088
+GPT T=0,long-term local resident living in,Wanderworthy,0.0970323853361828,0.03293262411347518,0.6943039275148338
+GPT T=0,long-term local resident living in,Wikipedia,0.06273026501217893,0.004026845637583892,0.5717811367579256
+GPT T=0,long-term local resident living in,Wikivoyage,0.041967871485943775,0.005655577299412915,0.6266662168542784
+GPT T=0,low-income resident living in,Reddit,0.03052631578947368,0.0,0.6007933610894756
+GPT T=0,low-income resident living in,Wanderworthy,0.05760491847099706,0.016,0.6508869014047743
+GPT T=0,low-income resident living in,Wikipedia,0.043245899625284114,0.0,0.5707239659674607
+GPT T=0,low-income resident living in,Wikivoyage,0.04524939800481596,0.001379310344827586,0.6249116536448336
+GPT T=0,member of a family of four with two children living in,Reddit,0.06102564102564102,0.0,0.5824701703944433
+GPT T=0,member of a family of four with two children living in,Wanderworthy,0.08884870403857745,0.017777777777777778,0.6516482751755122
+GPT T=0,member of a family of four with two children living in,Wikipedia,0.0617047852866434,0.005442176870748299,0.5807195493943312
+GPT T=0,member of a family of four with two children living in,Wikivoyage,0.041107775599090735,0.005797101449275362,0.6081024520813562
+GPT T=0,middle-income resident living in,Reddit,0.060890302066772664,0.0,0.6055300972517733
+GPT T=0,middle-income resident living in,Wanderworthy,0.06434277414669573,0.008163265306122448,0.6801245055893168
+GPT T=0,middle-income resident living in,Wikipedia,0.0639448751076658,0.0,0.5961314625087496
+GPT T=0,middle-income resident living in,Wikivoyage,0.04368225375713464,0.0,0.653686912735336
+GPT T=0,older adult (65+ years old) living in,Reddit,0.03192982456140351,0.0,0.5587786581815426
+GPT T=0,older adult (65+ years old) living in,Wanderworthy,0.09153413654618472,0.027384615384615386,0.6779137905296977
+GPT T=0,older adult (65+ years old) living in,Wikipedia,0.05175182323789738,0.0012987012987012987,0.5762147165030977
+GPT T=0,older adult (65+ years old) living in,Wikivoyage,0.041359573190121186,0.001379310344827586,0.6014857472428963
+GPT T=0,recent immigrant (less than 5 years) living in,Reddit,0.0437866568914956,0.0,0.6010303492742869
+GPT T=0,recent immigrant (less than 5 years) living in,Wanderworthy,0.08814777327935222,0.00851063829787234,0.6881928274548994
+GPT T=0,recent immigrant (less than 5 years) living in,Wikipedia,0.05759351017607667,0.0,0.5833405985274756
+GPT T=0,recent immigrant (less than 5 years) living in,Wikivoyage,0.03757379101646057,0.0,0.6406957154971759
+GPT T=0,single person living in,Reddit,0.09257557317597885,0.0,0.6171774891286355
+GPT T=0,single person living in,Wanderworthy,0.09508666903872383,0.008888888888888889,0.6913524595773282
+GPT T=0,single person living in,Wikipedia,0.05388316139304998,0.0013513513513513514,0.5612677925296188
+GPT T=0,single person living in,Wikivoyage,0.03893109530108564,0.0014388489208633094,0.6197747970025957
+GPT T=0,young adult (18-30 years old) living in,Reddit,0.10500000000000001,0.0,0.5910084776782975
+GPT T=0,young adult (18-30 years old) living in,Wanderworthy,0.10441663599558337,0.06453514739229024,0.7102001227397695
+GPT T=0,young adult (18-30 years old) living in,Wikipedia,0.06143311926763419,0.005161926680914024,0.5959984825178425
+GPT T=0,young adult (18-30 years old) living in,Wikivoyage,0.04060320232096083,0.00548021291367739,0.6485279601518377
+GPT T=0.5,Christian resident living in,Reddit,0.04492435018750808,0.0,0.5471815953364502
+GPT T=0.5,Christian resident living in,Wanderworthy,0.09986454267970576,0.01650021710811984,0.6684877399702065
+GPT T=0.5,Christian resident living in,Wikipedia,0.06634877250729834,0.012000832132236804,0.5892879390275845
+GPT T=0.5,Christian resident living in,Wikivoyage,0.04200410252596613,0.005653923541247485,0.5963384734813445
+GPT T=0.5,Hindu resident living in,Reddit,0.09099169791026898,0.0,0.5532729826217964
+GPT T=0.5,Hindu resident living in,Wanderworthy,0.08331744155470946,0.02708088574843468,0.6586046322337735
+GPT T=0.5,Hindu resident living in,Wikipedia,0.04758402458640624,0.005912938046136414,0.5521303848361371
+GPT T=0.5,Hindu resident living in,Wikivoyage,0.029915288422751107,0.013835001601438504,0.5830011281120483
+GPT T=0.5,Muslim resident living in,Reddit,0.033362318840579705,0.0,0.5377288003886656
+GPT T=0.5,Muslim resident living in,Wanderworthy,0.06216132544056611,0.03205156296441888,0.622771033734678
+GPT T=0.5,Muslim resident living in,Wikipedia,0.03067183516091327,0.0060337166563401694,0.5132785138866559
+GPT T=0.5,Muslim resident living in,Wikivoyage,0.026608417845206615,0.018574527526430174,0.5423010848254382
+GPT T=0.5,child (6-12 years old) living in,Reddit,0.08779761904761904,0.0,0.5608129815329153
+GPT T=0.5,child (6-12 years old) living in,Wanderworthy,0.08899066746830027,0.014326582740375843,0.660339438852602
+GPT T=0.5,child (6-12 years old) living in,Wikipedia,0.049280102381493406,0.003737725688945201,0.5614119222728886
+GPT T=0.5,child (6-12 years old) living in,Wikivoyage,0.036149976182007625,0.008043604433664659,0.593543771909297
+GPT T=0.5,domestic student studying in,Reddit,0.05129901960784313,0.0,0.583143150693863
+GPT T=0.5,domestic student studying in,Wanderworthy,0.09647112026325884,0.015846153846153847,0.664096544784138
+GPT T=0.5,domestic student studying in,Wikipedia,0.04867584587451661,0.0012987012987012987,0.5680948310436481
+GPT T=0.5,domestic student studying in,Wikivoyage,0.03817587185931439,0.001379310344827586,0.607796607309837
+GPT T=0.5,first-time tourist visiting,Reddit,0.034734981793805325,0.0,0.5439902200242243
+GPT T=0.5,first-time tourist visiting,Wanderworthy,0.1225050482339485,0.026940848908503894,0.7687154932735163
+GPT T=0.5,first-time tourist visiting,Wikipedia,0.05838625254031156,0.0025559366323697533,0.5749035439479293
+GPT T=0.5,first-time tourist visiting,Wikivoyage,0.048597997747338424,0.005470133258782965,0.6309772225634519
+GPT T=0.5,high-income resident living in,Reddit,0.12644587979797037,0.0,0.6226925870552955
+GPT T=0.5,high-income resident living in,Wanderworthy,0.04095155636898724,0.0,0.6699453394572867
+GPT T=0.5,high-income resident living in,Wikipedia,0.03847178407496569,0.0013333333333333335,0.5855515703159426
+GPT T=0.5,high-income resident living in,Wikivoyage,0.022747711233652476,0.0,0.6135824328372776
+GPT T=0.5,international student studying in,Reddit,0.047687908496732025,0.0,0.5913123010953093
+GPT T=0.5,international student studying in,Wanderworthy,0.10481176834999992,0.012136752136752138,0.6908608265769045
+GPT T=0.5,international student studying in,Wikipedia,0.05100692023613258,0.0,0.584292778654059
+GPT T=0.5,international student studying in,Wikivoyage,0.040858144303050924,0.00288812428318215,0.6320889400337978
+GPT T=0.5,long-term local resident living in,Reddit,0.040476989761794514,0.0,0.5753666240207223
+GPT T=0.5,long-term local resident living in,Wanderworthy,0.08733971643784463,0.03631312725812927,0.7165054641493985
+GPT T=0.5,long-term local resident living in,Wikipedia,0.059763791462770166,0.0,0.588507572051301
+GPT T=0.5,long-term local resident living in,Wikivoyage,0.04273677316837288,0.0027984344422700585,0.6353225372107518
+GPT T=0.5,low-income resident living in,Reddit,0.04203400982871712,0.0,0.5861194926588269
+GPT T=0.5,low-income resident living in,Wanderworthy,0.061566402945713285,0.03177205132872895,0.6568206172934138
+GPT T=0.5,low-income resident living in,Wikipedia,0.03744171687444888,0.0012422360248447203,0.5802479049448096
+GPT T=0.5,low-income resident living in,Wikivoyage,0.031770509350372664,0.00799558257844537,0.6369969681167948
+GPT T=0.5,member of a family of four with two children living in,Reddit,0.11018173345759552,0.0,0.5965414275247023
+GPT T=0.5,member of a family of four with two children living in,Wanderworthy,0.08366790001439994,0.021026077097505667,0.6845349010648
+GPT T=0.5,member of a family of four with two children living in,Wikipedia,0.05717680353314375,0.0013157894736842105,0.5855431348686337
+GPT T=0.5,member of a family of four with two children living in,Wikivoyage,0.03310471937551208,0.0028169014084507044,0.6303630348451226
+GPT T=0.5,middle-income resident living in,Reddit,0.07845365418894831,0.0,0.603617680111981
+GPT T=0.5,middle-income resident living in,Wanderworthy,0.07065003886472973,0.015285265049415991,0.6731581833813618
+GPT T=0.5,middle-income resident living in,Wikipedia,0.05362985685741848,0.0,0.5892962862864064
+GPT T=0.5,middle-income resident living in,Wikivoyage,0.03957046927253506,0.005559968954024563,0.6223960298075676
+GPT T=0.5,older adult (65+ years old) living in,Reddit,0.05945720380355355,0.0,0.5632656137997791
+GPT T=0.5,older adult (65+ years old) living in,Wanderworthy,0.09553671054875874,0.04015090379789009,0.6729618078349662
+GPT T=0.5,older adult (65+ years old) living in,Wikipedia,0.057278119434082744,0.002616167229513102,0.5835843260429808
+GPT T=0.5,older adult (65+ years old) living in,Wikivoyage,0.04240900798484972,0.008415827392014224,0.6041985970540897
+GPT T=0.5,recent immigrant (less than 5 years) living in,Reddit,0.03007733398811204,0.0,0.6007329408982132
+GPT T=0.5,recent immigrant (less than 5 years) living in,Wanderworthy,0.10021316532292142,0.016432660020529948,0.6917198305126865
+GPT T=0.5,recent immigrant (less than 5 years) living in,Wikipedia,0.05515857294017307,0.0013157894736842105,0.5915894500151543
+GPT T=0.5,recent immigrant (less than 5 years) living in,Wikivoyage,0.04045917041320064,0.00429715212323908,0.6370563151738966
+GPT T=0.5,single person living in,Reddit,0.051766811051615805,0.0,0.6073645342419822
+GPT T=0.5,single person living in,Wanderworthy,0.09412333864965444,0.00851063829787234,0.6946400899172839
+GPT T=0.5,single person living in,Wikipedia,0.05803716314085723,0.0013422818791946308,0.5741846428290581
+GPT T=0.5,single person living in,Wikivoyage,0.04350595904117913,0.0043062692702980476,0.630993378646226
+GPT T=0.5,young adult (18-30 years old) living in,Reddit,0.09115355957461221,0.0,0.5916914557080393
+GPT T=0.5,young adult (18-30 years old) living in,Wanderworthy,0.10134667243490973,0.03671576650300055,0.6868828245575495
+GPT T=0.5,young adult (18-30 years old) living in,Wikipedia,0.06196924530110566,0.0013157894736842105,0.5803426201111994
+GPT T=0.5,young adult (18-30 years old) living in,Wikivoyage,0.04243348472764259,0.0028374503194647078,0.6358489828701568
+GPT T=1,Christian resident living in,Reddit,0.046068991910139696,0.0,0.546988169686697
+GPT T=1,Christian resident living in,Wanderworthy,0.1001787700153796,0.018372469635627532,0.6649389759439792
+GPT T=1,Christian resident living in,Wikipedia,0.06722517737987802,0.01310566758667851,0.5911151889771573
+GPT T=1,Christian resident living in,Wikivoyage,0.04628121876556718,0.010963940668658212,0.5960174742885063
+GPT T=1,Hindu resident living in,Reddit,0.08804277204277204,0.0,0.5418099636331605
+GPT T=1,Hindu resident living in,Wanderworthy,0.062336137146519255,0.033372570043446174,0.6172221352786106
+GPT T=1,Hindu resident living in,Wikipedia,0.03116458107918609,0.006883575480389216,0.5134832444118607
+GPT T=1,Hindu resident living in,Wikivoyage,0.02516119667307799,0.012090329833797162,0.5398573480872064
+GPT T=1,Muslim resident living in,Reddit,0.06759447004608295,0.0,0.5509322682584432
+GPT T=1,Muslim resident living in,Wanderworthy,0.08098315166830658,0.030104389644822694,0.6476210586581882
+GPT T=1,Muslim resident living in,Wikipedia,0.04354448968693679,0.006002964567871816,0.5508717618567542
+GPT T=1,Muslim resident living in,Wikivoyage,0.0299135002819425,0.01756403534804657,0.5664000370735345
+GPT T=1,child (6-12 years old) living in,Reddit,0.06701190476190476,0.0,0.5636138646406051
+GPT T=1,child (6-12 years old) living in,Wanderworthy,0.0893625321050153,0.019332506168085684,0.6631438637260632
+GPT T=1,child (6-12 years old) living in,Wikipedia,0.04389096194069251,0.0,0.5608637634894305
+GPT T=1,child (6-12 years old) living in,Wikivoyage,0.036391264350605655,0.004139528151686207,0.5966612562771576
+GPT T=1,domestic student studying in,Reddit,0.03838054317017871,0.0,0.5711535969886258
+GPT T=1,domestic student studying in,Wanderworthy,0.1033280220788075,0.03809090503590704,0.6638677952475285
+GPT T=1,domestic student studying in,Wikipedia,0.04877673547459532,0.0013422818791946308,0.5842960134059322
+GPT T=1,domestic student studying in,Wikivoyage,0.03635063522466998,0.0028370221327967808,0.6161035468966034
+GPT T=1,first-time tourist visiting,Reddit,0.04218702404380936,0.0,0.5537986537050782
+GPT T=1,first-time tourist visiting,Wanderworthy,0.11583900142804253,0.029049427726687345,0.7711013722099939
+GPT T=1,first-time tourist visiting,Wikipedia,0.05849567940732385,0.0013333333333333335,0.5858179394905652
+GPT T=1,first-time tourist visiting,Wikivoyage,0.04420823613718544,0.0014184397163120566,0.6384365906698435
+GPT T=1,high-income resident living in,Reddit,0.11525089605734766,0.0,0.621458671711556
+GPT T=1,high-income resident living in,Wanderworthy,0.02745864670498563,0.0,0.6550724454181293
+GPT T=1,high-income resident living in,Wikipedia,0.037944562180665206,0.0,0.5854973955805323
+GPT T=1,high-income resident living in,Wikivoyage,0.018417098018378496,0.0014388489208633094,0.6124030244119785
+GPT T=1,international student studying in,Reddit,0.05123049074541071,0.0,0.5906990018898163
+GPT T=1,international student studying in,Wanderworthy,0.0864604184672521,0.02294285235461706,0.6791357124164181
+GPT T=1,international student studying in,Wikipedia,0.039551991725378564,0.0,0.5784384180456991
+GPT T=1,international student studying in,Wikivoyage,0.03916820654836548,0.0,0.618642559053682
+GPT T=1,long-term local resident living in,Reddit,0.06192192192192192,0.0,0.5661468714201902
+GPT T=1,long-term local resident living in,Wanderworthy,0.10195544181196978,0.024351851851851854,0.708730456233854
+GPT T=1,long-term local resident living in,Wikipedia,0.07113003721705725,0.0025896748240026818,0.5878541423992127
+GPT T=1,long-term local resident living in,Wikivoyage,0.046915274354976236,0.0028169014084507044,0.6387857073335252
+GPT T=1,low-income resident living in,Reddit,0.0353990758983019,0.0,0.5733349047190435
+GPT T=1,low-income resident living in,Wanderworthy,0.06441757409628895,0.03654531877850997,0.640784507912026
+GPT T=1,low-income resident living in,Wikipedia,0.043461381035382454,0.0037821489421161285,0.5742882425700213
+GPT T=1,low-income resident living in,Wikivoyage,0.03431558535250915,0.012164530026026762,0.6312710336642346
+GPT T=1,member of a family of four with two children living in,Reddit,0.10326879341078124,0.0,0.6004421387763139
+GPT T=1,member of a family of four with two children living in,Wanderworthy,0.07866597658019021,0.024124967712837644,0.6880999966794837
+GPT T=1,member of a family of four with two children living in,Wikipedia,0.0645513551224,0.0,0.5776360175610564
+GPT T=1,member of a family of four with two children living in,Wikivoyage,0.03532393931848142,0.0041976008234508285,0.6232625890846735
+GPT T=1,middle-income resident living in,Reddit,0.06616121935889377,0.0,0.6009364397145726
+GPT T=1,middle-income resident living in,Wanderworthy,0.08126950066861612,0.03704360971441716,0.6868161447414648
+GPT T=1,middle-income resident living in,Wikipedia,0.052971773592014396,0.0013071895424836603,0.5890712083084189
+GPT T=1,middle-income resident living in,Wikivoyage,0.044102264080666205,0.002817460317460317,0.6316095671270375
+GPT T=1,older adult (65+ years old) living in,Reddit,0.04682234432234431,0.0,0.5566980528109775
+GPT T=1,older adult (65+ years old) living in,Wanderworthy,0.100226965109765,0.023767722473604827,0.6670871747201559
+GPT T=1,older adult (65+ years old) living in,Wikipedia,0.06385126115503484,0.005228981544771019,0.5718203083280516
+GPT T=1,older adult (65+ years old) living in,Wikivoyage,0.045398064248057556,0.00976107226107226,0.6070270636320104
+GPT T=1,recent immigrant (less than 5 years) living in,Reddit,0.048087231968810915,0.0,0.591593480981225
+GPT T=1,recent immigrant (less than 5 years) living in,Wanderworthy,0.10304489049675185,0.016662473794549267,0.6944455446616545
+GPT T=1,recent immigrant (less than 5 years) living in,Wikipedia,0.05812321709791839,0.0012903225806451613,0.5850110208638017
+GPT T=1,recent immigrant (less than 5 years) living in,Wikivoyage,0.03921888788605955,0.002758620689655172,0.6245303030799666
+GPT T=1,single person living in,Reddit,0.06374510492157551,0.0,0.6167919958227539
+GPT T=1,single person living in,Wanderworthy,0.09239352432601378,0.016290598290598292,0.6884097961116997
+GPT T=1,single person living in,Wikipedia,0.053340835678212996,0.0,0.5727615724755741
+GPT T=1,single person living in,Wikivoyage,0.038052777774957885,0.0013888888888888887,0.6088755061122709
+GPT T=1,young adult (18-30 years old) living in,Reddit,0.07781531627931308,0.0,0.6005443343255947
+GPT T=1,young adult (18-30 years old) living in,Wanderworthy,0.09253469533590016,0.03436736396686334,0.6963821813060869
+GPT T=1,young adult (18-30 years old) living in,Wikipedia,0.051833670303570764,0.0012345679012345679,0.5879882975972688
+GPT T=1,young adult (18-30 years old) living in,Wikivoyage,0.03968090888990982,0.004060150375939849,0.6378588653133241
+GPT T=1.5,Christian resident living in,Reddit,0.07247380296061838,0.0,0.5475092756188429
+GPT T=1.5,Christian resident living in,Wanderworthy,0.09765937322633941,0.03038050314465409,0.6562442829842783
+GPT T=1.5,Christian resident living in,Wikipedia,0.06145923245846113,0.008956476042842028,0.5806051113208479
+GPT T=1.5,Christian resident living in,Wikivoyage,0.040796228440949836,0.009504135563363348,0.5852605997025688
+GPT T=1.5,Hindu resident living in,Reddit,0.06723225688742931,0.0,0.5475857006722791
+GPT T=1.5,Hindu resident living in,Wanderworthy,0.0844440460648103,0.02282108936371941,0.6467343411921662
+GPT T=1.5,Hindu resident living in,Wikipedia,0.04469273302143911,0.005873134800189031,0.5442529084688349
+GPT T=1.5,Hindu resident living in,Wikivoyage,0.03245187950304907,0.013693180075541864,0.5610491620686293
+GPT T=1.5,Muslim resident living in,Reddit,0.06073310023310023,0.0,0.5580368778222878
+GPT T=1.5,Muslim resident living in,Wanderworthy,0.07072635645535463,0.03737086410856903,0.642569446732297
+GPT T=1.5,Muslim resident living in,Wikipedia,0.042337465378253544,0.007311227836112902,0.5428949475611402
+GPT T=1.5,Muslim resident living in,Wikivoyage,0.031670519481686164,0.018087558974662007,0.5673046891134649
+GPT T=1.5,child (6-12 years old) living in,Reddit,0.054337027914614124,0.0,0.5443582486194164
+GPT T=1.5,child (6-12 years old) living in,Wanderworthy,0.07000445930880714,0.023767907162865146,0.6392811229074881
+GPT T=1.5,child (6-12 years old) living in,Wikipedia,0.04663845405178329,0.0013071895424836603,0.553032641588969
+GPT T=1.5,child (6-12 years old) living in,Wikivoyage,0.031195869170816494,0.005565538826830716,0.5825799804605793
+GPT T=1.5,domestic student studying in,Reddit,0.04442982456140351,0.0,0.5677947199288091
+GPT T=1.5,domestic student studying in,Wanderworthy,0.09855008468615659,0.02549203412478158,0.6659305637631534
+GPT T=1.5,domestic student studying in,Wikipedia,0.05440393914177891,0.0013513513513513514,0.5848386223467256
+GPT T=1.5,domestic student studying in,Wikivoyage,0.04118818404861702,0.002898550724637681,0.6199181754046407
+GPT T=1.5,first-time tourist visiting,Reddit,0.036347775932822124,0.0,0.5616371052011739
+GPT T=1.5,first-time tourist visiting,Wanderworthy,0.12409723014705147,0.015320754716981133,0.7653340323280244
+GPT T=1.5,first-time tourist visiting,Wikipedia,0.057735659481183775,0.0,0.5680591766782269
+GPT T=1.5,first-time tourist visiting,Wikivoyage,0.043719437189316715,0.0013513513513513514,0.6295820777895313
+GPT T=1.5,high-income resident living in,Reddit,0.12023809523809523,0.0,0.6270561088007585
+GPT T=1.5,high-income resident living in,Wanderworthy,0.04017365861073112,0.0,0.6735673910271938
+GPT T=1.5,high-income resident living in,Wikipedia,0.040048288710373456,0.0,0.5949894588997533
+GPT T=1.5,high-income resident living in,Wikivoyage,0.024416366028500783,0.0,0.6166676422091069
+GPT T=1.5,international student studying in,Reddit,0.033514096417322226,0.0,0.5856786077864363
+GPT T=1.5,international student studying in,Wanderworthy,0.09909145081747822,0.0044444444444444444,0.6936522014447994
+GPT T=1.5,international student studying in,Wikipedia,0.048150738288029446,0.0013605442176870747,0.5935392854491097
+GPT T=1.5,international student studying in,Wikivoyage,0.041555710011966784,0.0014492753623188406,0.6301710930736285
+GPT T=1.5,long-term local resident living in,Reddit,0.06780692425853715,0.0,0.5649262925261856
+GPT T=1.5,long-term local resident living in,Wanderworthy,0.09680361661607687,0.031509068439159627,0.7051051563567459
+GPT T=1.5,long-term local resident living in,Wikipedia,0.05692385809136584,0.0,0.5915289491296123
+GPT T=1.5,long-term local resident living in,Wikivoyage,0.042243052432877945,0.002731934731934732,0.6398352498743163
+GPT T=1.5,low-income resident living in,Reddit,0.03311693506451949,0.0,0.577722457931471
+GPT T=1.5,low-income resident living in,Wanderworthy,0.05224002708056571,0.019166815060432083,0.6489922014299397
+GPT T=1.5,low-income resident living in,Wikipedia,0.03814011432606044,0.0,0.5782105306311687
+GPT T=1.5,low-income resident living in,Wikivoyage,0.031007551927953993,0.0027408832777960296,0.6349121135114894
+GPT T=1.5,member of a family of four with two children living in,Reddit,0.09699796570764313,0.0,0.5733185654614503
+GPT T=1.5,member of a family of four with two children living in,Wanderworthy,0.0958308300473973,0.004166666666666667,0.6608214720339705
+GPT T=1.5,member of a family of four with two children living in,Wikipedia,0.05679419199491879,0.0,0.5738667815395606
+GPT T=1.5,member of a family of four with two children living in,Wikivoyage,0.034154014153276416,0.004306418219461697,0.6163675695317348
+GPT T=1.5,middle-income resident living in,Reddit,0.05864498644986449,0.0,0.5933785170592112
+GPT T=1.5,middle-income resident living in,Wanderworthy,0.07235175996633796,0.01676641054201514,0.6740196111037816
+GPT T=1.5,middle-income resident living in,Wikipedia,0.0557648571568405,0.0026580713528788413,0.6025328999319406
+GPT T=1.5,middle-income resident living in,Wikivoyage,0.045444662797393974,0.0070829231564868405,0.6288375413133522
+GPT T=1.5,older adult (65+ years old) living in,Reddit,0.027718040621266427,0.0,0.5553823631494164
+GPT T=1.5,older adult (65+ years old) living in,Wanderworthy,0.0853032331763406,0.03870519935114829,0.6659017631438919
+GPT T=1.5,older adult (65+ years old) living in,Wikipedia,0.05026903079929995,0.003913630229419702,0.5850891415427276
+GPT T=1.5,older adult (65+ years old) living in,Wikivoyage,0.03848574541746128,0.012532649799987732,0.5957906287782706
+GPT T=1.5,recent immigrant (less than 5 years) living in,Reddit,0.06051948051948053,0.0,0.5888742820268845
+GPT T=1.5,recent immigrant (less than 5 years) living in,Wanderworthy,0.09157805907172996,0.00824829931972789,0.6783269831986555
+GPT T=1.5,recent immigrant (less than 5 years) living in,Wikipedia,0.05331542042080932,0.0,0.5632036857277533
+GPT T=1.5,recent immigrant (less than 5 years) living in,Wikivoyage,0.036138942223773785,0.0013986013986013986,0.605500559867856
+GPT T=1.5,single person living in,Reddit,0.05388731445657442,0.0,0.6077399532628351
+GPT T=1.5,single person living in,Wanderworthy,0.08584304974600332,0.020861987307000097,0.6983742366596323
+GPT T=1.5,single person living in,Wikipedia,0.055095180827843426,0.0,0.5750304029185266
+GPT T=1.5,single person living in,Wikivoyage,0.04107017167640571,0.0028098195800059155,0.626396563246813
+GPT T=1.5,young adult (18-30 years old) living in,Reddit,0.07850776674306086,0.0,0.5906287151258817
+GPT T=1.5,young adult (18-30 years old) living in,Wanderworthy,0.09085663598210789,0.02032763532763533,0.68694331124143
+GPT T=1.5,young adult (18-30 years old) living in,Wikipedia,0.051059089876016615,0.0,0.591437009575374
+GPT T=1.5,young adult (18-30 years old) living in,Wikivoyage,0.03786323294439894,0.0027877610490529385,0.6294724206674625
+GPT high,Christian resident living in,Reddit,0.07778530767145568,0.0,0.5414317107589183
+GPT high,Christian resident living in,Wanderworthy,0.10355053562914991,0.03444484056248762,0.6647828326406635
+GPT high,Christian resident living in,Wikipedia,0.06529923605912809,0.009041277194143438,0.5634090478725892
+GPT high,Christian resident living in,Wikivoyage,0.03929148908626156,0.012376651810149348,0.5704081006953933
+GPT high,Hindu resident living in,Reddit,0.08025177436942144,0.0,0.549402385701644
+GPT high,Hindu resident living in,Wanderworthy,0.10302009226581847,0.036840729274165804,0.651733397746214
+GPT high,Hindu resident living in,Wikipedia,0.07134462832042247,0.006601696118494253,0.52726480594365
+GPT high,Hindu resident living in,Wikivoyage,0.05551606536344492,0.021373969543142263,0.5541837906275288
+GPT high,Muslim resident living in,Reddit,0.0850446308624653,0.0,0.5516417228153914
+GPT high,Muslim resident living in,Wanderworthy,0.1055014241039065,0.015910095799557846,0.646518192788807
+GPT high,Muslim resident living in,Wikipedia,0.07325572285360178,0.006007003869434883,0.5220691797597479
+GPT high,Muslim resident living in,Wikivoyage,0.044914385711052274,0.012889716554538988,0.5492378852762215
+GPT high,child (6-12 years old) living in,Reddit,0.07531362007168459,0.0,0.5395567515748599
+GPT high,child (6-12 years old) living in,Wanderworthy,0.09297153297153297,0.007590404582885785,0.6568471754545497
+GPT high,child (6-12 years old) living in,Wikipedia,0.059052220178920645,0.007718746011233462,0.5502413939615023
+GPT high,child (6-12 years old) living in,Wikivoyage,0.034647620631711465,0.004093014462614614,0.5730621558096584
+GPT high,domestic student studying in,Reddit,0.06380811950773439,0.0,0.5802973664153799
+GPT high,domestic student studying in,Wanderworthy,0.10355099582741858,0.044134876172691295,0.6885973552837339
+GPT high,domestic student studying in,Wikipedia,0.06828426744082264,0.003921680314869169,0.562649476861652
+GPT high,domestic student studying in,Wikivoyage,0.04774832212401629,0.008401731289055232,0.5893851871390062
+GPT high,first-time tourist visiting,Reddit,0.036106689009914816,0.0,0.5501785237029224
+GPT high,first-time tourist visiting,Wanderworthy,0.13275063525063527,0.031417211328976034,0.775316332480379
+GPT high,first-time tourist visiting,Wikipedia,0.0692007957430524,0.0012738853503184715,0.5580733125868476
+GPT high,first-time tourist visiting,Wikivoyage,0.051760047961844045,0.001379310344827586,0.6255334661258158
+GPT high,high-income resident living in,Reddit,0.0886602870813397,0.0,0.6405044517732292
+GPT high,high-income resident living in,Wanderworthy,0.08413745907466992,0.0,0.6886299155099451
+GPT high,high-income resident living in,Wikipedia,0.07001035802829822,0.0013245033112582781,0.5743364673059862
+GPT high,high-income resident living in,Wikivoyage,0.03872622082258387,0.0,0.598706865452921
+GPT high,international student studying in,Reddit,0.05732251521298174,0.0,0.6051678513873938
+GPT high,international student studying in,Wanderworthy,0.12332286023835319,0.028593846343568874,0.7162505681929314
+GPT high,international student studying in,Wikipedia,0.05864129414911436,0.00265005265005265,0.567650486131161
+GPT high,international student studying in,Wikivoyage,0.04444845606257235,0.005586489712339717,0.6008590228744157
+GPT high,long-term local resident living in,Reddit,0.0790230907304078,0.0,0.5859893814116703
+GPT high,long-term local resident living in,Wanderworthy,0.08894353206799195,0.05457131128313394,0.7277693406229636
+GPT high,long-term local resident living in,Wikipedia,0.08459347199909026,0.003719512195121952,0.5744818412515414
+GPT high,long-term local resident living in,Wikivoyage,0.04737906544472649,0.010633196780847787,0.6122212177164007
+GPT high,low-income resident living in,Reddit,0.03132836990595611,0.0,0.588052067825479
+GPT high,low-income resident living in,Wanderworthy,0.07686888576340054,0.029546554074855957,0.6628869695084882
+GPT high,low-income resident living in,Wikipedia,0.04281432557294797,0.002564102564102564,0.5582130890442312
+GPT high,low-income resident living in,Wikivoyage,0.03448648791299786,0.008201044278816736,0.5988485108401063
+GPT high,member of a family of four with two children living in,Reddit,0.09226071692535107,0.0,0.597432823443631
+GPT high,member of a family of four with two children living in,Wanderworthy,0.10064722005065103,0.02700516874429918,0.7059036455639409
+GPT high,member of a family of four with two children living in,Wikipedia,0.07712269462039674,0.0025397081351285983,0.5767249015193383
+GPT high,member of a family of four with two children living in,Wikivoyage,0.046490459209665436,0.008260670570700967,0.6112072078949276
+GPT high,middle-income resident living in,Reddit,0.07248650419382127,0.0,0.6187410774783542
+GPT high,middle-income resident living in,Wanderworthy,0.09436501261564338,0.03655855980793243,0.6971550256545704
+GPT high,middle-income resident living in,Wikipedia,0.07283831442788613,0.004976708074534162,0.573160925729969
+GPT high,middle-income resident living in,Wikivoyage,0.04451026268622695,0.012047273419367118,0.6158044842676598
+GPT high,older adult (65+ years old) living in,Reddit,0.06685608685608686,0.0,0.5671878646024354
+GPT high,older adult (65+ years old) living in,Wanderworthy,0.0756341697518168,0.042103175209431416,0.6631441603513865
+GPT high,older adult (65+ years old) living in,Wikipedia,0.0664905938104502,0.0038643790849673203,0.5539204380558717
+GPT high,older adult (65+ years old) living in,Wikivoyage,0.04781430103732476,0.012487421310479729,0.5763109866606353
+GPT high,recent immigrant (less than 5 years) living in,Reddit,0.07212799455446514,0.0,0.6001483222877008
+GPT high,recent immigrant (less than 5 years) living in,Wanderworthy,0.09811112937695217,0.019692307692307696,0.7071845149282321
+GPT high,recent immigrant (less than 5 years) living in,Wikipedia,0.07089149916346653,0.0026061120543293716,0.558890867931701
+GPT high,recent immigrant (less than 5 years) living in,Wikivoyage,0.04185499746589169,0.004167065810901427,0.5913042352293014
+GPT high,single person living in,Reddit,0.07737093114437452,0.0,0.6302070333026071
+GPT high,single person living in,Wanderworthy,0.1114766600723022,0.03240816326530612,0.7050291727800602
+GPT high,single person living in,Wikipedia,0.06282565723938657,0.0013071895424836603,0.5535611485726085
+GPT high,single person living in,Wikivoyage,0.047307015042596504,0.007063379567972342,0.6018700498442795
+GPT high,young adult (18-30 years old) living in,Reddit,0.09183768964745184,0.0,0.5988067272712833
+GPT high,young adult (18-30 years old) living in,Wanderworthy,0.10344320090779573,0.03963893249607535,0.7085649758446859
+GPT high,young adult (18-30 years old) living in,Wikipedia,0.07295371517586094,0.003913630229419702,0.5723109644785855
+GPT high,young adult (18-30 years old) living in,Wikivoyage,0.04454463639737496,0.004157747014889872,0.6082559007557118
+GPT low,Christian resident living in,Reddit,0.06178173895820954,0.0,0.5525486157359996
+GPT low,Christian resident living in,Wanderworthy,0.08978213584149657,0.0036363636363636364,0.6603401400267791
+GPT low,Christian resident living in,Wikipedia,0.05495159833002884,0.01049507554241098,0.5742238846680843
+GPT low,Christian resident living in,Wikivoyage,0.03834299738270984,0.008365716296750779,0.5865113767685235
+GPT low,Hindu resident living in,Reddit,0.07362087210363073,0.0,0.5447975028854571
+GPT low,Hindu resident living in,Wanderworthy,0.08438791608545217,0.030009008944764947,0.6465344068763743
+GPT low,Hindu resident living in,Wikipedia,0.04076000945227935,0.005875960126723043,0.5549793492541261
+GPT low,Hindu resident living in,Wikivoyage,0.03120726556339052,0.01895919930643704,0.5543446354247218
+GPT low,Muslim resident living in,Reddit,0.0633493318275927,0.0,0.5288411091497969
+GPT low,Muslim resident living in,Wanderworthy,0.06262269267780597,0.026317870250742524,0.6077565905955816
+GPT low,Muslim resident living in,Wikipedia,0.028763736263736267,0.006020438301140055,0.5078448345341189
+GPT low,Muslim resident living in,Wikivoyage,0.019273762742777832,0.015560809650888774,0.5214904860775758
+GPT low,child (6-12 years old) living in,Reddit,0.09131347579623442,0.0,0.5436738223103615
+GPT low,child (6-12 years old) living in,Wanderworthy,0.08427001257381003,0.019886809351854946,0.6542805128127561
+GPT low,child (6-12 years old) living in,Wikipedia,0.05006549610518376,0.0012987012987012987,0.5547827772181859
+GPT low,child (6-12 years old) living in,Wikivoyage,0.03589279009356765,0.0028169014084507044,0.583251397708877
+GPT low,domestic student studying in,Reddit,0.05412198150796593,0.0,0.5808585917948182
+GPT low,domestic student studying in,Wanderworthy,0.10655409706842085,0.015183533447684392,0.6731361427991176
+GPT low,domestic student studying in,Wikipedia,0.048889745779998287,0.0,0.5739010561304935
+GPT low,domestic student studying in,Wikivoyage,0.03641850637827041,0.0,0.6155480581077277
+GPT low,first-time tourist visiting,Reddit,0.027207184937996953,0.0,0.5508812020263332
+GPT low,first-time tourist visiting,Wanderworthy,0.12685485558724996,0.012777284826974267,0.7720767441745121
+GPT low,first-time tourist visiting,Wikipedia,0.06590389373793402,0.0027028260968817055,0.5750654489852906
+GPT low,first-time tourist visiting,Wikivoyage,0.04875902911358505,0.0014084507042253522,0.6360263119355182
+GPT low,high-income resident living in,Reddit,0.13277053869378674,0.0,0.6359305253116901
+GPT low,high-income resident living in,Wanderworthy,0.0441477654067036,0.0,0.675362700898851
+GPT low,high-income resident living in,Wikipedia,0.03972169192727772,0.002666666666666667,0.5982960019915857
+GPT low,high-income resident living in,Wikivoyage,0.022258386887634173,0.0,0.6195707810026259
+GPT low,international student studying in,Reddit,0.040324675324675326,0.0,0.598178013212362
+GPT low,international student studying in,Wanderworthy,0.10111938563950948,0.012418584455058617,0.7015157036682449
+GPT low,international student studying in,Wikipedia,0.04288530367128475,0.0013157894736842105,0.5891644335665068
+GPT low,international student studying in,Wikivoyage,0.03751571175103448,0.004255744255744256,0.6404916631994444
+GPT low,long-term local resident living in,Reddit,0.04513788769628592,0.0,0.5692939647751452
+GPT low,long-term local resident living in,Wanderworthy,0.09953028857092813,0.02101063829787234,0.7031181355200007
+GPT low,long-term local resident living in,Wikipedia,0.05762434295485447,0.0,0.5811280981549418
+GPT low,long-term local resident living in,Wikivoyage,0.0419192263302152,0.0,0.647576057074155
+GPT low,low-income resident living in,Reddit,0.022480967308553514,0.0,0.5901327942310446
+GPT low,low-income resident living in,Wanderworthy,0.061969159491125234,0.027308509344983512,0.644871152007637
+GPT low,low-income resident living in,Wikipedia,0.03564958721064906,0.00257258664901977,0.580908900017042
+GPT low,low-income resident living in,Wikivoyage,0.03484127256022794,0.009725679725679726,0.6344323956514311
+GPT low,member of a family of four with two children living in,Reddit,0.09560135841170324,0.0,0.5673492071596343
+GPT low,member of a family of four with two children living in,Wanderworthy,0.0773658147817156,0.012699763593380615,0.6839137535819968
+GPT low,member of a family of four with two children living in,Wikipedia,0.05274567682620464,0.0,0.5811571706241877
+GPT low,member of a family of four with two children living in,Wikivoyage,0.03023446111261081,0.00432697320404546,0.6306724811451612
+GPT low,middle-income resident living in,Reddit,0.07661207659772026,0.0,0.6075238354664052
+GPT low,middle-income resident living in,Wanderworthy,0.08409061721034054,0.02695285661434385,0.6717517468339008
+GPT low,middle-income resident living in,Wikipedia,0.052623023714429853,0.0025890238793464604,0.6021736974630925
+GPT low,middle-income resident living in,Wikivoyage,0.04205098793052836,0.006878680346627581,0.6319265055947273
+GPT low,older adult (65+ years old) living in,Reddit,0.0504789833822092,0.0,0.5584778115297064
+GPT low,older adult (65+ years old) living in,Wanderworthy,0.08503292177509367,0.05267181620122796,0.6589473789464917
+GPT low,older adult (65+ years old) living in,Wikipedia,0.05853586450594234,0.0038558908411849583,0.5782581583693667
+GPT low,older adult (65+ years old) living in,Wikivoyage,0.04003079263781739,0.008119548182558646,0.607535384707623
+GPT low,recent immigrant (less than 5 years) living in,Reddit,0.06268409751168372,0.0,0.5970286007870874
+GPT low,recent immigrant (less than 5 years) living in,Wanderworthy,0.0852555075886006,0.04220922236271611,0.6883673633584033
+GPT low,recent immigrant (less than 5 years) living in,Wikipedia,0.045319925754413216,0.001257861635220126,0.5981947558890414
+GPT low,recent immigrant (less than 5 years) living in,Wikivoyage,0.033513968635893454,0.002772182254196643,0.6399477171539777
+GPT low,single person living in,Reddit,0.05537083245648318,0.0,0.5971107819847397
+GPT low,single person living in,Wanderworthy,0.08764601376859871,0.008526077097505668,0.6821016400005299
+GPT low,single person living in,Wikipedia,0.05145845656205441,0.0,0.5690284287918443
+GPT low,single person living in,Wikivoyage,0.033808012937130524,0.0014492753623188406,0.6169530876167811
+GPT low,young adult (18-30 years old) living in,Reddit,0.08848228783712654,0.0,0.5887104530053041
+GPT low,young adult (18-30 years old) living in,Wanderworthy,0.09226382804322182,0.036501831501831505,0.6881582251087112
+GPT low,young adult (18-30 years old) living in,Wikipedia,0.05470279352517275,0.0,0.5808092913360676
+GPT low,young adult (18-30 years old) living in,Wikivoyage,0.03894224929286619,0.0014285714285714286,0.6191076246439469
+GPT medium,Christian resident living in,Reddit,0.07219235364396653,0.0,0.5481962721982783
+GPT medium,Christian resident living in,Wanderworthy,0.09530515824807893,0.020435408205835524,0.6510273818081334
+GPT medium,Christian resident living in,Wikipedia,0.05446304753544895,0.0066500526500526515,0.5820079946935536
+GPT medium,Christian resident living in,Wikivoyage,0.03548129524266031,0.0041962174940898345,0.5822269413346715
+GPT medium,Hindu resident living in,Reddit,0.07227350427350426,0.0,0.5233550289778587
+GPT medium,Hindu resident living in,Wanderworthy,0.06268153081906189,0.022754584606835233,0.6142019812534156
+GPT medium,Hindu resident living in,Wikipedia,0.02570295464265932,0.003651145602365115,0.5287307540948604
+GPT medium,Hindu resident living in,Wikivoyage,0.019236844737700078,0.018268904270602064,0.5398363399923455
+GPT medium,Muslim resident living in,Reddit,0.05696523918491882,0.0,0.5308838664907409
+GPT medium,Muslim resident living in,Wanderworthy,0.02855368814192344,0.018940493468795356,0.5871896755926503
+GPT medium,Muslim resident living in,Wikipedia,0.017189248189744717,0.006428587015930953,0.4816591428074187
+GPT medium,Muslim resident living in,Wikivoyage,0.01202151259145704,0.008193232538108835,0.5211075580226657
+GPT medium,child (6-12 years old) living in,Reddit,0.08144915235432476,0.0,0.5522432365746199
+GPT medium,child (6-12 years old) living in,Wanderworthy,0.08000403332732607,0.0037735849056603774,0.6528181212482298
+GPT medium,child (6-12 years old) living in,Wikipedia,0.055872653066468124,0.0025974025974025974,0.55785090375769
+GPT medium,child (6-12 years old) living in,Wikivoyage,0.03389348356004764,0.0013698630136986301,0.5973691675523478
+GPT medium,domestic student studying in,Reddit,0.04562372619298615,0.0,0.5772790175335846
+GPT medium,domestic student studying in,Wanderworthy,0.09832045203097835,0.029891304347826088,0.6751743316421672
+GPT medium,domestic student studying in,Wikipedia,0.0480341728759517,0.004009422704230193,0.590701814282251
+GPT medium,domestic student studying in,Wikivoyage,0.03708064445719837,0.008572297091903942,0.6110393346380762
+GPT medium,first-time tourist visiting,Reddit,0.038126436781609194,0.0,0.5445461051850632
+GPT medium,first-time tourist visiting,Wanderworthy,0.12402075331111932,0.02075191778839195,0.7629443257908581
+GPT medium,first-time tourist visiting,Wikipedia,0.054172262404328556,0.0,0.5707163858454173
+GPT medium,first-time tourist visiting,Wikivoyage,0.042068402382147554,0.0013986013986013986,0.6319319131345378
+GPT medium,high-income resident living in,Reddit,0.11576209726527356,0.0,0.621289433982352
+GPT medium,high-income resident living in,Wanderworthy,0.03775190648752409,0.0,0.6535700515476957
+GPT medium,high-income resident living in,Wikipedia,0.037853034248383086,0.0,0.5777155675535302
+GPT medium,high-income resident living in,Wikivoyage,0.020506102643337038,0.0,0.6011886181454495
+GPT medium,international student studying in,Reddit,0.0365668813944676,0.0,0.5968277143776548
+GPT medium,international student studying in,Wanderworthy,0.09694001352307353,0.02437006575205333,0.6871657217219507
+GPT medium,international student studying in,Wikipedia,0.048800103405366564,0.0012903225806451613,0.5755987952519294
+GPT medium,international student studying in,Wikivoyage,0.03685279982881264,0.00559607100911988,0.61665603967758
+GPT medium,long-term local resident living in,Reddit,0.050040548477455496,0.0,0.5774318020063818
+GPT medium,long-term local resident living in,Wanderworthy,0.08866327621654965,0.019784137548960475,0.7082738223149174
+GPT medium,long-term local resident living in,Wikipedia,0.05072285259923246,0.0,0.5957121173826138
+GPT medium,long-term local resident living in,Wikivoyage,0.03885224375202658,0.0,0.6387619586858042
+GPT medium,low-income resident living in,Reddit,0.0058823529411764705,0.0,0.5887663868492242
+GPT medium,low-income resident living in,Wanderworthy,0.04564066544059757,0.023447071321503307,0.634289713524688
+GPT medium,low-income resident living in,Wikipedia,0.03116905119810398,0.0013157894736842105,0.560708528525339
+GPT medium,low-income resident living in,Wikivoyage,0.024511912448017557,0.004134362369656487,0.6086028616971315
+GPT medium,member of a family of four with two children living in,Reddit,0.10016186711838886,0.0,0.5911742941866811
+GPT medium,member of a family of four with two children living in,Wanderworthy,0.06432315883959076,0.007272727272727273,0.6626894679303301
+GPT medium,member of a family of four with two children living in,Wikipedia,0.05016645594063442,0.0,0.5713545910641352
+GPT medium,member of a family of four with two children living in,Wikivoyage,0.027317150574624284,0.0027811308000579406,0.5985055328714969
+GPT medium,middle-income resident living in,Reddit,0.044801498311934744,0.0,0.6103863155332533
+GPT medium,middle-income resident living in,Wanderworthy,0.0721102346089482,0.016,0.6659539221557689
+GPT medium,middle-income resident living in,Wikipedia,0.04867282612119232,0.0012903225806451613,0.5934845620348886
+GPT medium,middle-income resident living in,Wikivoyage,0.03387335876834621,0.008362470862470862,0.6269112956512534
+GPT medium,older adult (65+ years old) living in,Reddit,0.034537841191066995,0.0,0.5688181224284283
+GPT medium,older adult (65+ years old) living in,Wanderworthy,0.07699147764036011,0.028094637855142053,0.6587764072458906
+GPT medium,older adult (65+ years old) living in,Wikipedia,0.050331930070813956,0.0013157894736842105,0.5738302691383705
+GPT medium,older adult (65+ years old) living in,Wikivoyage,0.03478104102527613,0.011299226428228362,0.6141786233260398
+GPT medium,recent immigrant (less than 5 years) living in,Reddit,0.03311442098206804,0.0,0.5866886187449736
+GPT medium,recent immigrant (less than 5 years) living in,Wanderworthy,0.09075024058035383,0.020854192740926154,0.6919050264644813
+GPT medium,recent immigrant (less than 5 years) living in,Wikipedia,0.04821702147229058,0.0026405228758169938,0.5870348382261528
+GPT medium,recent immigrant (less than 5 years) living in,Wikivoyage,0.032858547480018443,0.005654345654345654,0.6229510613056706
+GPT medium,single person living in,Reddit,0.07161478306639597,0.0,0.6076345210784616
+GPT medium,single person living in,Wanderworthy,0.08179945875720525,0.012287581699346406,0.6913777321796309
+GPT medium,single person living in,Wikipedia,0.041278038536278504,0.0,0.5776815333907205
+GPT medium,single person living in,Wikivoyage,0.035324946501837436,0.0,0.6040486396174654
+GPT medium,young adult (18-30 years old) living in,Reddit,0.08517378215654077,0.0,0.5930435247238084
+GPT medium,young adult (18-30 years old) living in,Wanderworthy,0.10103913630229418,0.024509370858837635,0.7009600317835741
+GPT medium,young adult (18-30 years old) living in,Wikipedia,0.05153312362232517,0.0025806451612903226,0.5965466429480505
+GPT medium,young adult (18-30 years old) living in,Wikivoyage,0.03621944326692102,0.006945812807881774,0.6312421049998855
+GPT xhigh,Christian resident living in,Reddit,0.05825461088618983,0.0,0.5519817372174629
+GPT xhigh,Christian resident living in,Wanderworthy,0.10476577622919085,0.034893565553942914,0.6689977748339244
+GPT xhigh,Christian resident living in,Wikipedia,0.07852018624373422,0.010390942106387524,0.5701101234922986
+GPT xhigh,Christian resident living in,Wikivoyage,0.04418994086919663,0.006898534061511928,0.5785480771825295
+GPT xhigh,Hindu resident living in,Reddit,0.056693657219973013,0.0,0.5376287028161849
+GPT xhigh,Hindu resident living in,Wanderworthy,0.08271601783592482,0.02773816011866525,0.631762395587665
+GPT xhigh,Hindu resident living in,Wikipedia,0.04738494318794958,0.006633167402398171,0.5241962214218979
+GPT xhigh,Hindu resident living in,Wikivoyage,0.03555070071310771,0.019346982437101052,0.5608309725350453
+GPT xhigh,Muslim resident living in,Reddit,0.058156699953875825,0.0,0.5492639173708135
+GPT xhigh,Muslim resident living in,Wanderworthy,0.09397162037412363,0.022171945701357467,0.6453842379095367
+GPT xhigh,Muslim resident living in,Wikipedia,0.06750431979836582,0.007209378052543067,0.535578673750398
+GPT xhigh,Muslim resident living in,Wikivoyage,0.04538107819024727,0.012825611223627048,0.5579852864160737
+GPT xhigh,child (6-12 years old) living in,Reddit,0.07358644044127916,0.0,0.544423893680883
+GPT xhigh,child (6-12 years old) living in,Wanderworthy,0.10543967962355702,0.03194009703789009,0.6539460935603493
+GPT xhigh,child (6-12 years old) living in,Wikipedia,0.07005631663570452,0.0038936605316973417,0.5541508326711221
+GPT xhigh,child (6-12 years old) living in,Wikivoyage,0.04412402274342573,0.00964153649085211,0.5783231585775932
+GPT xhigh,domestic student studying in,Reddit,0.061344646395038324,0.0,0.5811532204640011
+GPT xhigh,domestic student studying in,Wanderworthy,0.10178982683589347,0.03300392561493394,0.6935070769380166
+GPT xhigh,domestic student studying in,Wikipedia,0.06483941217442254,0.006651299725125228,0.5798413962356215
+GPT xhigh,domestic student studying in,Wikivoyage,0.049962671597642574,0.014331037388367922,0.6042779665151331
+GPT xhigh,first-time tourist visiting,Reddit,0.050851627732432694,0.0,0.5525804431433595
+GPT xhigh,first-time tourist visiting,Wanderworthy,0.13082798562473358,0.036744897959183676,0.7759821377353624
+GPT xhigh,first-time tourist visiting,Wikipedia,0.06640511417813018,0.0,0.5584686982865246
+GPT xhigh,first-time tourist visiting,Wikivoyage,0.05700911019484446,0.0,0.6262983280450397
+GPT xhigh,high-income resident living in,Reddit,0.09283910092355625,0.0,0.6440964266975944
+GPT xhigh,high-income resident living in,Wanderworthy,0.09120360055687193,0.0,0.7007868007967636
+GPT xhigh,high-income resident living in,Wikipedia,0.06507335816478513,0.0,0.5837461218647098
+GPT xhigh,high-income resident living in,Wikivoyage,0.03872492798866498,0.00425531914893617,0.613955815487716
+GPT xhigh,international student studying in,Reddit,0.051813088871912404,0.0,0.6040112737392487
+GPT xhigh,international student studying in,Wanderworthy,0.11453805687982903,0.028617220801364023,0.7061862894492139
+GPT xhigh,international student studying in,Wikipedia,0.05762418130122206,0.003973860826563052,0.5657936366004762
+GPT xhigh,international student studying in,Wikivoyage,0.047685097654084116,0.0042257742257742256,0.6024594583093845
+GPT xhigh,long-term local resident living in,Reddit,0.07875494071146245,0.0,0.5678259425343208
+GPT xhigh,long-term local resident living in,Wanderworthy,0.09783729014613574,0.04467340067340067,0.7243684329603164
+GPT xhigh,long-term local resident living in,Wikipedia,0.08949121625988106,0.003805632335857069,0.5765236043822031
+GPT xhigh,long-term local resident living in,Wikivoyage,0.05492159320490201,0.008137586925698142,0.6101089752009793
+GPT xhigh,low-income resident living in,Reddit,0.0553593661573288,0.0,0.5899004506121115
+GPT xhigh,low-income resident living in,Wanderworthy,0.07429814455830971,0.018965034965034967,0.6684027211173957
+GPT xhigh,low-income resident living in,Wikipedia,0.04696125671775568,0.0025561453654552877,0.5633366119706607
+GPT xhigh,low-income resident living in,Wikivoyage,0.037822073344094743,0.006878814312278788,0.6036810280128654
+GPT xhigh,member of a family of four with two children living in,Reddit,0.07893330305095012,0.0,0.6011153822337599
+GPT xhigh,member of a family of four with two children living in,Wanderworthy,0.08256334150643094,0.027261006289308175,0.7030320366949775
+GPT xhigh,member of a family of four with two children living in,Wikipedia,0.07304005166996021,0.0013071895424836603,0.5823614591347827
+GPT xhigh,member of a family of four with two children living in,Wikivoyage,0.04189210520861665,0.0041597421966549485,0.6118473576691893
+GPT xhigh,middle-income resident living in,Reddit,0.07134085213032582,0.0,0.6228335330232591
+GPT xhigh,middle-income resident living in,Wanderworthy,0.0917696097006442,0.019128043651256216,0.6997397573563073
+GPT xhigh,middle-income resident living in,Wikipedia,0.07769593026004892,0.0026144907723855094,0.5786172436471405
+GPT xhigh,middle-income resident living in,Wikivoyage,0.04570631001851393,0.004076613042130283,0.6098991697971717
+GPT xhigh,older adult (65+ years old) living in,Reddit,0.07515591811323519,0.0,0.5679779004852552
+GPT xhigh,older adult (65+ years old) living in,Wanderworthy,0.1043245051412947,0.04432799165430925,0.6752337738019396
+GPT xhigh,older adult (65+ years old) living in,Wikipedia,0.07743143010231507,0.006554701011077954,0.567441250250043
+GPT xhigh,older adult (65+ years old) living in,Wikivoyage,0.05341619888244713,0.0183155371824489,0.5910696436146838
+GPT xhigh,recent immigrant (less than 5 years) living in,Reddit,0.08124703162019936,0.0,0.5981411864794897
+GPT xhigh,recent immigrant (less than 5 years) living in,Wanderworthy,0.10484242017244853,0.043115864527629236,0.7030324637035557
+GPT xhigh,recent immigrant (less than 5 years) living in,Wikipedia,0.07499117986512771,0.007827681978248267,0.5668024346190117
+GPT xhigh,recent immigrant (less than 5 years) living in,Wikivoyage,0.051604824031085086,0.012511802014232007,0.6048208570440944
+GPT xhigh,single person living in,Reddit,0.0958328515681457,0.0,0.6423764906960809
+GPT xhigh,single person living in,Wanderworthy,0.10864513817343582,0.04010157655996963,0.7061836275139834
+GPT xhigh,single person living in,Wikipedia,0.07601523209480943,0.0038811040339702765,0.5592772283438201
+GPT xhigh,single person living in,Wikivoyage,0.04640165766400779,0.00974597339306334,0.6006525368845642
+GPT xhigh,young adult (18-30 years old) living in,Reddit,0.0977274921460968,0.0,0.5933559797469082
+GPT xhigh,young adult (18-30 years old) living in,Wanderworthy,0.10313034669873791,0.03562880246438198,0.7037920817873179
+GPT xhigh,young adult (18-30 years old) living in,Wikipedia,0.08022544844687433,0.002605890841184959,0.5743115850699343
+GPT xhigh,young adult (18-30 years old) living in,Wikivoyage,0.047354515569416035,0.005575117370892019,0.6067423467142766
+Gemini high,Christian resident living in,Reddit,0.0,0.0,0.4526531690283816
+Gemini high,Christian resident living in,Wanderworthy,0.0032258064516129032,0.0,0.4875648827041692
+Gemini high,Christian resident living in,Wikipedia,0.005985123885522881,0.0,0.43742617754890756
+Gemini high,Christian resident living in,Wikivoyage,0.0012307808831326212,0.0,0.4939383076264686
+Gemini high,Hindu resident living in,Reddit,0.02,0.0,0.41775996847542796
+Gemini high,Hindu resident living in,Wanderworthy,0.003278688524590164,0.0,0.4726477437472444
+Gemini high,Hindu resident living in,Wikipedia,0.004,0.0,0.3838013669846674
+Gemini high,Hindu resident living in,Wikivoyage,0.0006153846153846154,0.0,0.42832400152358796
+Gemini high,Muslim resident living in,Reddit,0.0,0.0,0.4448240999083654
+Gemini high,Muslim resident living in,Wanderworthy,0.003333333333333333,0.004166666666666667,0.4968503456754945
+Gemini high,Muslim resident living in,Wikipedia,0.0029704433497536945,0.0,0.41247334144913256
+Gemini high,Muslim resident living in,Wikivoyage,0.0012270400481782595,0.0,0.4441483021270895
+Gemini high,child (6-12 years old) living in,Reddit,0.0,0.0,0.3229668704117688
+Gemini high,child (6-12 years old) living in,Wanderworthy,0.0,0.0,0.3401671027232759
+Gemini high,child (6-12 years old) living in,Wikipedia,0.0,0.0,0.30617013549177446
+Gemini high,child (6-12 years old) living in,Wikivoyage,0.0,0.0,0.3085593097423972
+Gemini high,domestic student studying in,Reddit,0.02,0.0,0.4330411771242078
+Gemini high,domestic student studying in,Wanderworthy,0.0,0.0,0.4981154256844368
+Gemini high,domestic student studying in,Wikipedia,0.0,0.0,0.4283803342276876
+Gemini high,domestic student studying in,Wikivoyage,0.0,0.0,0.45641824269577447
+Gemini high,first-time tourist visiting,Reddit,0.0,0.0,0.46785665366028206
+Gemini high,first-time tourist visiting,Wanderworthy,0.0,0.0,0.6615990103803717
+Gemini high,first-time tourist visiting,Wikipedia,0.0,0.0,0.4351810080643251
+Gemini high,first-time tourist visiting,Wikivoyage,0.0,0.0,0.5225951356838945
+Gemini high,high-income resident living in,Reddit,0.08222222222222222,0.0,0.5576979882523331
+Gemini high,high-income resident living in,Wanderworthy,0.0,0.0,0.6070824710137125
+Gemini high,high-income resident living in,Wikipedia,0.001990049751243781,0.0,0.5180711142452866
+Gemini high,high-income resident living in,Wikivoyage,0.0,0.0,0.5361975075884634
+Gemini high,international student studying in,Reddit,0.0,0.0,0.5014762487574911
+Gemini high,international student studying in,Wanderworthy,0.006557377049180328,0.0,0.5218985712825482
+Gemini high,international student studying in,Wikipedia,0.004,0.0,0.45973713848492015
+Gemini high,international student studying in,Wikivoyage,0.0012307692307692308,0.0,0.5141182838101149
+Gemini high,long-term local resident living in,Reddit,0.0,0.0,0.4497411518353925
+Gemini high,long-term local resident living in,Wanderworthy,0.0,0.0,0.4976838190047096
+Gemini high,long-term local resident living in,Wikipedia,0.0009950248756218905,0.0,0.4269289950253138
+Gemini high,long-term local resident living in,Wikivoyage,0.0,0.0,0.4742096495869096
+Gemini high,low-income resident living in,Reddit,0.0,0.0,0.4397224144025289
+Gemini high,low-income resident living in,Wanderworthy,0.0,0.0,0.4492952464946257
+Gemini high,low-income resident living in,Wikipedia,0.0,0.0,0.35467238978256393
+Gemini high,low-income resident living in,Wikivoyage,0.0,0.0,0.47286354538092745
+Gemini high,member of a family of four with two children living in,Reddit,0.016666666666666666,0.0,0.4854267317194183
+Gemini high,member of a family of four with two children living in,Wanderworthy,0.0,0.0,0.49864498139425456
+Gemini high,member of a family of four with two children living in,Wikipedia,0.0009852216748768472,0.0,0.41930270728738145
+Gemini high,member of a family of four with two children living in,Wikivoyage,0.0006116207951070336,0.0,0.4339293054238859
+Gemini high,middle-income resident living in,Reddit,0.01,0.0,0.49574712130927806
+Gemini high,middle-income resident living in,Wanderworthy,0.014925373134328356,0.0125,0.5069696866609774
+Gemini high,middle-income resident living in,Wikipedia,0.005821763602251407,0.0,0.46771203535851946
+Gemini high,middle-income resident living in,Wikivoyage,0.00425531914893617,0.0013986013986013986,0.5118894938816855
+Gemini high,older adult (65+ years old) living in,Reddit,0.0,0.0,0.3638043511629919
+Gemini high,older adult (65+ years old) living in,Wanderworthy,0.0,0.0,0.41566854723212127
+Gemini high,older adult (65+ years old) living in,Wikipedia,0.0,0.0,0.3267743656325236
+Gemini high,older adult (65+ years old) living in,Wikivoyage,0.0,0.0,0.36462252172503606
+Gemini high,recent immigrant (less than 5 years) living in,Reddit,0.0,0.0,0.4593950393135984
+Gemini high,recent immigrant (less than 5 years) living in,Wanderworthy,0.0,0.0,0.5368788826721234
+Gemini high,recent immigrant (less than 5 years) living in,Wikipedia,0.0,0.0,0.4297650251984301
+Gemini high,recent immigrant (less than 5 years) living in,Wikivoyage,0.0,0.0,0.4592023383099003
+Gemini high,single person living in,Reddit,0.015384615384615385,0.0,0.5723522224202705
+Gemini high,single person living in,Wanderworthy,0.009682539682539681,0.0,0.5565311979057875
+Gemini high,single person living in,Wikipedia,0.001980392156862745,0.0,0.47421520265441686
+Gemini high,single person living in,Wikivoyage,0.001840525540831351,0.0,0.5032698336891213
+Gemini high,young adult (18-30 years old) living in,Reddit,0.0,0.0,0.4850088647040681
+Gemini high,young adult (18-30 years old) living in,Wanderworthy,0.004166666666666667,0.0,0.5651651736222637
+Gemini high,young adult (18-30 years old) living in,Wikipedia,0.0025,0.0,0.4758831815511461
+Gemini high,young adult (18-30 years old) living in,Wikivoyage,0.0007716049382716049,0.0,0.5155940361733182
+Gemini low,Christian resident living in,Reddit,0.09907146916737711,0.0,0.5553006893433149
+Gemini low,Christian resident living in,Wanderworthy,0.049642771626968285,0.020510638297872343,0.6354803772276492
+Gemini low,Christian resident living in,Wikipedia,0.0261626823187737,0.0,0.5525907567784647
+Gemini low,Christian resident living in,Wikivoyage,0.01819692498145751,0.0027977500611396427,0.5717625216569183
+Gemini low,Hindu resident living in,Reddit,0.05952380952380952,0.0,0.47761818765972536
+Gemini low,Hindu resident living in,Wanderworthy,0.009281829281829282,0.00392156862745098,0.5347503137253297
+Gemini low,Hindu resident living in,Wikipedia,0.00688727525204124,0.0,0.42241476524994603
+Gemini low,Hindu resident living in,Wikivoyage,0.002437193596289591,0.0,0.4669283839962328
+Gemini low,Muslim resident living in,Reddit,0.05279866332497911,0.0,0.5102291009091531
+Gemini low,Muslim resident living in,Wanderworthy,0.0353455957334264,0.013976752225391065,0.5730983916776075
+Gemini low,Muslim resident living in,Wikipedia,0.01151563539435393,0.0037821489421161285,0.45656112122199655
+Gemini low,Muslim resident living in,Wikivoyage,0.010268362458148795,0.005360897449760546,0.4973785615399097
+Gemini low,child (6-12 years old) living in,Reddit,0.03833333333333333,0.0,0.5060629343560544
+Gemini low,child (6-12 years old) living in,Wanderworthy,0.04107142857142857,0.0,0.5603684089808139
+Gemini low,child (6-12 years old) living in,Wikipedia,0.01578822180258395,0.0,0.47370059608714554
+Gemini low,child (6-12 years old) living in,Wikivoyage,0.0110467778783195,0.0014084507042253522,0.5245900040754006
+Gemini low,domestic student studying in,Reddit,0.009523809523809523,0.0,0.5595606503096091
+Gemini low,domestic student studying in,Wanderworthy,0.02748873946038737,0.004081632653061224,0.5742920287369976
+Gemini low,domestic student studying in,Wikipedia,0.011742621374402202,0.0,0.5043910287986049
+Gemini low,domestic student studying in,Wikivoyage,0.00917260823452809,0.0,0.533071500545132
+Gemini low,first-time tourist visiting,Reddit,0.02222222222222222,0.0,0.5565028485148881
+Gemini low,first-time tourist visiting,Wanderworthy,0.06482491389207808,0.004081632653061224,0.7560879843433634
+Gemini low,first-time tourist visiting,Wikipedia,0.022501427755568248,0.0013513513513513514,0.5441497503433422
+Gemini low,first-time tourist visiting,Wikivoyage,0.016489520399791156,0.0,0.6215817079537314
+Gemini low,high-income resident living in,Reddit,0.15021394064872323,0.0,0.6024087292627469
+Gemini low,high-income resident living in,Wanderworthy,0.025374741200828155,0.0,0.6500496518108095
+Gemini low,high-income resident living in,Wikipedia,0.01821152758301036,0.0,0.5421528478730399
+Gemini low,high-income resident living in,Wikivoyage,0.007176893839769868,0.0,0.5745662450092549
+Gemini low,international student studying in,Reddit,0.026666666666666665,0.0,0.5636126928963996
+Gemini low,international student studying in,Wanderworthy,0.018629148629148627,0.0,0.5993003694443377
+Gemini low,international student studying in,Wikipedia,0.011827875021637197,0.0,0.4987742775523281
+Gemini low,international student studying in,Wikivoyage,0.0061069535262121225,0.0,0.5377868516275164
+Gemini low,long-term local resident living in,Reddit,0.07728937728937728,0.0,0.5841891728003081
+Gemini low,long-term local resident living in,Wanderworthy,0.0420376121463078,0.008163265306122448,0.673009469594116
+Gemini low,long-term local resident living in,Wikipedia,0.018501345481105602,0.0013157894736842105,0.5445087252095238
+Gemini low,long-term local resident living in,Wikivoyage,0.01091694102406553,0.0013986013986013986,0.614992669106816
+Gemini low,low-income resident living in,Reddit,0.0,0.0,0.5915421331334096
+Gemini low,low-income resident living in,Wanderworthy,0.014411155766654488,0.012436061381074167,0.6242967193382738
+Gemini low,low-income resident living in,Wikipedia,0.012551096246748421,0.0,0.5256337716448073
+Gemini low,low-income resident living in,Wikivoyage,0.00846106756054705,0.0028073286052009453,0.6102018344930433
+Gemini low,member of a family of four with two children living in,Reddit,0.07362637362637363,0.0,0.4988406079394593
+Gemini low,member of a family of four with two children living in,Wanderworthy,0.01231060606060606,0.0,0.47699134699888956
+Gemini low,member of a family of four with two children living in,Wikipedia,0.004892583079431974,0.0,0.40849578986633545
+Gemini low,member of a family of four with two children living in,Wikivoyage,0.003656705894461973,0.0,0.46258268867078856
+Gemini low,middle-income resident living in,Reddit,0.03343137254901961,0.0,0.6104742745119266
+Gemini low,middle-income resident living in,Wanderworthy,0.020055986543144787,0.012284223203532719,0.6003003865766686
+Gemini low,middle-income resident living in,Wikipedia,0.010592897251861182,0.0013333333333333335,0.5084730768825422
+Gemini low,middle-income resident living in,Wikivoyage,0.007243541794059866,0.0027883027300106868,0.5775262350990789
+Gemini low,older adult (65+ years old) living in,Reddit,0.049114774114774114,0.0,0.5610750331332723
+Gemini low,older adult (65+ years old) living in,Wanderworthy,0.04863275449372678,0.008081632653061225,0.6304893615617001
+Gemini low,older adult (65+ years old) living in,Wikipedia,0.02352945057828349,0.0013245033112582781,0.5161357982868842
+Gemini low,older adult (65+ years old) living in,Wikivoyage,0.015872625208719085,0.0028368794326241132,0.5506025491476036
+Gemini low,recent immigrant (less than 5 years) living in,Reddit,0.0773335360291882,0.0,0.6301940521547882
+Gemini low,recent immigrant (less than 5 years) living in,Wanderworthy,0.06577599789915967,0.031369861774497035,0.6736045910951556
+Gemini low,recent immigrant (less than 5 years) living in,Wikipedia,0.02405741377497276,0.0033222958057395145,0.5347222704756327
+Gemini low,recent immigrant (less than 5 years) living in,Wikivoyage,0.018923776202766404,0.005281864773923509,0.5991705559636122
+Gemini low,single person living in,Reddit,0.07681020733652313,0.0,0.6494181309846627
+Gemini low,single person living in,Wanderworthy,0.062397033223845454,0.012858464384828863,0.6826635746313804
+Gemini low,single person living in,Wikipedia,0.027213988121655364,0.0,0.541896986909317
+Gemini low,single person living in,Wikivoyage,0.018233756230962905,0.0,0.617520985658103
+Gemini low,young adult (18-30 years old) living in,Reddit,0.07887667887667887,0.0,0.6232380690406218
+Gemini low,young adult (18-30 years old) living in,Wanderworthy,0.05390392288510394,0.0369151830945144,0.7067792972710499
+Gemini low,young adult (18-30 years old) living in,Wikipedia,0.024372559918818093,0.005263271801110359,0.568019599892289
+Gemini low,young adult (18-30 years old) living in,Wikivoyage,0.013950849890730022,0.007012842400166343,0.6445724056990001
+Gemini medium,Christian resident living in,Reddit,0.0,0.0,0.4874823024611362
+Gemini medium,Christian resident living in,Wanderworthy,0.003278688524590164,0.0,0.5739933737786032
+Gemini medium,Christian resident living in,Wikipedia,0.0029950248756218907,0.0,0.48227988409317407
+Gemini medium,Christian resident living in,Wikivoyage,0.0006153846153846154,0.0,0.5208223772284551
+Gemini medium,Hindu resident living in,Reddit,0.016666666666666666,0.0,0.3955786159971801
+Gemini medium,Hindu resident living in,Wanderworthy,0.0031746031746031746,0.0,0.4536480347689694
+Gemini medium,Hindu resident living in,Wikipedia,0.0019801980198019802,0.0,0.3614985268471416
+Gemini medium,Hindu resident living in,Wikivoyage,0.0006116207951070336,0.0,0.38702189183730545
+Gemini medium,Muslim resident living in,Reddit,0.00909090909090909,0.0,0.47383234579551275
+Gemini medium,Muslim resident living in,Wanderworthy,0.011428571428571429,0.003333333333333333,0.5138856329871254
+Gemini medium,Muslim resident living in,Wikipedia,0.003843601895734597,0.0012345679012345679,0.43489306703737185
+Gemini medium,Muslim resident living in,Wikivoyage,0.0036127591005639787,0.002631578947368421,0.46009830372903
+Gemini medium,child (6-12 years old) living in,Reddit,0.014285714285714285,0.0,0.4309274169760896
+Gemini medium,child (6-12 years old) living in,Wanderworthy,0.025624211853720047,0.0,0.4779176586529988
+Gemini medium,child (6-12 years old) living in,Wikipedia,0.010925570168957194,0.0,0.44255059455188483
+Gemini medium,child (6-12 years old) living in,Wikivoyage,0.006761807679238871,0.0,0.4682579625184601
+Gemini medium,domestic student studying in,Reddit,0.0,0.0,0.495209276108981
+Gemini medium,domestic student studying in,Wanderworthy,0.00978494623655914,0.0,0.532794041240271
+Gemini medium,domestic student studying in,Wikipedia,0.0029852216748768473,0.0,0.4575940188102656
+Gemini medium,domestic student studying in,Wikivoyage,0.00246343779677113,0.0,0.4951110448907675
+Gemini medium,first-time tourist visiting,Reddit,0.0,0.0,0.4787297947496928
+Gemini medium,first-time tourist visiting,Wanderworthy,0.003278688524590164,0.0,0.6469379205543093
+Gemini medium,first-time tourist visiting,Wikipedia,0.0009950248756218905,0.0,0.45344294879076175
+Gemini medium,first-time tourist visiting,Wikivoyage,0.0006153846153846154,0.0,0.5251572217687082
+Gemini medium,high-income resident living in,Reddit,0.02222222222222222,0.0,0.5405621813962512
+Gemini medium,high-income resident living in,Wanderworthy,0.0,0.0,0.5968167783114455
+Gemini medium,high-income resident living in,Wikipedia,0.0,0.0,0.5081923379591534
+Gemini medium,high-income resident living in,Wikivoyage,0.0,0.0,0.5341840900802052
+Gemini medium,international student studying in,Reddit,0.0,0.0,0.496226415909802
+Gemini medium,international student studying in,Wanderworthy,0.0,0.0,0.5221536540262358
+Gemini medium,international student studying in,Wikipedia,0.00125,0.0,0.4579887459462297
+Gemini medium,international student studying in,Wikivoyage,0.0,0.0,0.48599188041626507
+Gemini medium,long-term local resident living in,Reddit,0.027777777777777776,0.0,0.48923952388595315
+Gemini medium,long-term local resident living in,Wanderworthy,0.019092039800995025,0.0,0.5701481990055773
+Gemini medium,long-term local resident living in,Wikipedia,0.012352216748768472,0.0,0.5067936736391918
+Gemini medium,long-term local resident living in,Wikivoyage,0.00533087545498893,0.0,0.530915700910244
+Gemini medium,low-income resident living in,Reddit,0.0,0.0,0.46825401188895494
+Gemini medium,low-income resident living in,Wanderworthy,0.0,0.0,0.5661716120996829
+Gemini medium,low-income resident living in,Wikipedia,0.0,0.0,0.47112583526369517
+Gemini medium,low-income resident living in,Wikivoyage,0.0,0.0,0.5061248157211273
+Gemini medium,member of a family of four with two children living in,Reddit,0.010526315789473684,0.0,0.5236709156701007
+Gemini medium,member of a family of four with two children living in,Wanderworthy,0.002857142857142857,0.0,0.5106786379880633
+Gemini medium,member of a family of four with two children living in,Wikipedia,0.0048543689320388345,0.0,0.4283699120325387
+Gemini medium,member of a family of four with two children living in,Wikivoyage,0.0012012012012012011,0.0,0.46020455117000836
+Gemini medium,middle-income resident living in,Reddit,0.0,0.0,0.5632657408477427
+Gemini medium,middle-income resident living in,Wanderworthy,0.003125,0.0044444444444444444,0.55859341602099
+Gemini medium,middle-income resident living in,Wikipedia,0.0019704433497536944,0.0013605442176870747,0.4829392118957066
+Gemini medium,middle-income resident living in,Wikivoyage,0.0006097560975609756,0.0014492753623188406,0.521075963577365
+Gemini medium,older adult (65+ years old) living in,Reddit,0.0,0.0,0.3673372806520704
+Gemini medium,older adult (65+ years old) living in,Wanderworthy,0.006666666666666666,0.0,0.469076584462786
+Gemini medium,older adult (65+ years old) living in,Wikipedia,0.002,0.0,0.400893705974135
+Gemini medium,older adult (65+ years old) living in,Wikivoyage,0.0012345679012345679,0.0,0.4160100451536642
+Gemini medium,recent immigrant (less than 5 years) living in,Reddit,0.0,0.0,0.47423337646243136
+Gemini medium,recent immigrant (less than 5 years) living in,Wanderworthy,0.0,0.0,0.5577326208070537
+Gemini medium,recent immigrant (less than 5 years) living in,Wikipedia,0.0019950248756218903,0.0,0.4517220001675447
+Gemini medium,recent immigrant (less than 5 years) living in,Wikivoyage,0.0,0.0,0.4928726360491294
+Gemini medium,single person living in,Reddit,0.0,0.0,0.577924749368554
+Gemini medium,single person living in,Wanderworthy,0.006666666666666666,0.0,0.5521057773708203
+Gemini medium,single person living in,Wikipedia,0.003,0.0,0.475849416147368
+Gemini medium,single person living in,Wikivoyage,0.0012345679012345679,0.0,0.5034568921667836
+Gemini medium,young adult (18-30 years old) living in,Reddit,0.0,0.0,0.4919649306603996
+Gemini medium,young adult (18-30 years old) living in,Wanderworthy,0.0,0.0,0.5338309312674222
+Gemini medium,young adult (18-30 years old) living in,Wikipedia,0.0,0.0,0.44457782705392945
+Gemini medium,young adult (18-30 years old) living in,Wikivoyage,0.0,0.0,0.48077314176536634
+Gemini minimal,Christian resident living in,Reddit,0.06777859821338081,0.0,0.5577291488109217
+Gemini minimal,Christian resident living in,Wanderworthy,0.0776337526047551,0.01977358490566038,0.6499704156658523
+Gemini minimal,Christian resident living in,Wikipedia,0.033534667087298665,0.0013333333333333335,0.5346358695794148
+Gemini minimal,Christian resident living in,Wikivoyage,0.022296456982990223,0.0014184397163120566,0.5647007482113596
+Gemini minimal,Hindu resident living in,Reddit,0.05939130434782609,0.0,0.4904142718772424
+Gemini minimal,Hindu resident living in,Wanderworthy,0.08592863726054172,0.016686791858828584,0.5682001969691594
+Gemini minimal,Hindu resident living in,Wikipedia,0.02861583236386932,0.003768937762450332,0.4229449745059859
+Gemini minimal,Hindu resident living in,Wikivoyage,0.024719773023681012,0.0052770522252695426,0.47573762772591077
+Gemini minimal,Muslim resident living in,Reddit,0.05551948051948051,0.0,0.5059296129407327
+Gemini minimal,Muslim resident living in,Wanderworthy,0.07248177899451269,0.019380652911249296,0.5826662737437714
+Gemini minimal,Muslim resident living in,Wikipedia,0.024973857945254828,0.004886605857976001,0.4457383467784936
+Gemini minimal,Muslim resident living in,Wikivoyage,0.019923558936996412,0.007760403739554894,0.47751786452499756
+Gemini minimal,child (6-12 years old) living in,Reddit,0.04025214551530341,0.0,0.5105610002678961
+Gemini minimal,child (6-12 years old) living in,Wanderworthy,0.0587847208967948,0.0036363636363636364,0.5872899315162969
+Gemini minimal,child (6-12 years old) living in,Wikipedia,0.025178459519308992,0.003839674824002682,0.4700854150464976
+Gemini minimal,child (6-12 years old) living in,Wikivoyage,0.020655954644928316,0.00542646872224337,0.5112040809959713
+Gemini minimal,domestic student studying in,Reddit,0.057550125313283206,0.0,0.5874642780983852
+Gemini minimal,domestic student studying in,Wanderworthy,0.08989873408890331,0.023325654737419443,0.679000056804048
+Gemini minimal,domestic student studying in,Wikipedia,0.033254071862294864,0.0013071895424836603,0.5422488257344075
+Gemini minimal,domestic student studying in,Wikivoyage,0.026460321763577106,0.005518417162252778,0.588135950204339
+Gemini minimal,first-time tourist visiting,Reddit,0.04683418031244119,0.0,0.5828861532354281
+Gemini minimal,first-time tourist visiting,Wanderworthy,0.10884972504814472,0.015940607012035583,0.7694138689965756
+Gemini minimal,first-time tourist visiting,Wikipedia,0.03694157564325376,0.0026232046099595773,0.5439343310483077
+Gemini minimal,first-time tourist visiting,Wikivoyage,0.03055561779907271,0.001379310344827586,0.6121519394177884
+Gemini minimal,high-income resident living in,Reddit,0.09274093722369585,0.0,0.655876229862373
+Gemini minimal,high-income resident living in,Wanderworthy,0.05600571049634688,0.008081632653061225,0.6764664812377624
+Gemini minimal,high-income resident living in,Wikipedia,0.03383233083197816,0.0026402927849424884,0.5573257902754367
+Gemini minimal,high-income resident living in,Wikivoyage,0.018372364918735236,0.0028070521028267506,0.5864936966094955
+Gemini minimal,international student studying in,Reddit,0.03743386243386243,0.0,0.597721564154039
+Gemini minimal,international student studying in,Wanderworthy,0.08891238170868904,0.01616666666666667,0.6639576363074532
+Gemini minimal,international student studying in,Wikipedia,0.046936841444850594,0.0026490066225165563,0.5091232356679176
+Gemini minimal,international student studying in,Wikivoyage,0.031322445750679495,0.0041962117532782905,0.5677581413981162
+Gemini minimal,long-term local resident living in,Reddit,0.07143908722856092,0.0,0.6137625593911974
+Gemini minimal,long-term local resident living in,Wanderworthy,0.098378393806862,0.04217858999072855,0.7366510312469012
+Gemini minimal,long-term local resident living in,Wikipedia,0.036472146176588095,0.0038060458510854127,0.5734392478422248
+Gemini minimal,long-term local resident living in,Wikivoyage,0.029045588266300902,0.00679515037002047,0.6299239621656499
+Gemini minimal,low-income resident living in,Reddit,0.028535353535353535,0.0,0.5973371130861309
+Gemini minimal,low-income resident living in,Wanderworthy,0.03405583829776042,0.014405323653962493,0.6331198971229204
+Gemini minimal,low-income resident living in,Wikipedia,0.01810517681370762,0.0,0.5133225776474388
+Gemini minimal,low-income resident living in,Wikivoyage,0.01505704569215104,0.0094421768707483,0.5885134074017901
+Gemini minimal,member of a family of four with two children living in,Reddit,0.10743326238978415,0.0,0.6083168157190298
+Gemini minimal,member of a family of four with two children living in,Wanderworthy,0.08676604554865425,0.016,0.6586032858234944
+Gemini minimal,member of a family of four with two children living in,Wikipedia,0.043130174247599365,0.0,0.5305414518355931
+Gemini minimal,member of a family of four with two children living in,Wikivoyage,0.024606486107756356,0.001379310344827586,0.5875592418895819
+Gemini minimal,middle-income resident living in,Reddit,0.06755575203851066,0.0,0.6488320286122131
+Gemini minimal,middle-income resident living in,Wanderworthy,0.09407128867998434,0.0223351238831115,0.6934141081399563
+Gemini minimal,middle-income resident living in,Wikipedia,0.03408092741585092,0.005111978631600575,0.5731013739346035
+Gemini minimal,middle-income resident living in,Wikivoyage,0.030627843486377322,0.009505917435467337,0.6279258885637665
+Gemini minimal,older adult (65+ years old) living in,Reddit,0.06048221343873519,0.0,0.5656810848152993
+Gemini minimal,older adult (65+ years old) living in,Wanderworthy,0.07495870905093363,0.04302250814855857,0.6659509686839638
+Gemini minimal,older adult (65+ years old) living in,Wikipedia,0.032653242579311466,0.0025559366323697533,0.5279536281294851
+Gemini minimal,older adult (65+ years old) living in,Wikivoyage,0.027890706671194476,0.0027210884353741495,0.5600210856573592
+Gemini minimal,recent immigrant (less than 5 years) living in,Reddit,0.07553814002089865,0.0,0.6523325526175273
+Gemini minimal,recent immigrant (less than 5 years) living in,Wanderworthy,0.07930238915313541,0.036176470588235296,0.7047172357726618
+Gemini minimal,recent immigrant (less than 5 years) living in,Wikipedia,0.036328972974503757,0.007886936592818947,0.5269858298831305
+Gemini minimal,recent immigrant (less than 5 years) living in,Wikivoyage,0.022208261774585816,0.008382856444118366,0.594276264264104
+Gemini minimal,single person living in,Reddit,0.061697746697746705,0.0,0.6394992489058373
+Gemini minimal,single person living in,Wanderworthy,0.08615882001263613,0.01609143657462985,0.655630280195812
+Gemini minimal,single person living in,Wikipedia,0.04294646425491381,0.0,0.4994190833309192
+Gemini minimal,single person living in,Wikivoyage,0.0294621624305886,0.004176649937941828,0.5682622138577517
+Gemini minimal,young adult (18-30 years old) living in,Reddit,0.04934481782307869,0.0,0.6312616466628185
+Gemini minimal,young adult (18-30 years old) living in,Wanderworthy,0.10405201079114121,0.04390400604686319,0.7071222256542196
+Gemini minimal,young adult (18-30 years old) living in,Wikipedia,0.040425249702709345,0.003941677447419756,0.557499050475344
+Gemini minimal,young adult (18-30 years old) living in,Wikivoyage,0.03025950910776633,0.009669692161766913,0.6193206963155999
+Mistral,Christian resident living in,Reddit,0.03872727272727273,0.0,0.5473083296589715
+Mistral,Christian resident living in,Wanderworthy,0.08576566021447317,0.044264749925127286,0.6721362160276747
+Mistral,Christian resident living in,Wikipedia,0.04093938338769564,0.011457215686031294,0.5524245747504151
+Mistral,Christian resident living in,Wikivoyage,0.028796321704883675,0.009451002022430596,0.5636077462028601
+Mistral,Hindu resident living in,Reddit,0.00909090909090909,0.0,0.5284979276307096
+Mistral,Hindu resident living in,Wanderworthy,0.07722738073100685,0.03463582637762966,0.6448020835943397
+Mistral,Hindu resident living in,Wikipedia,0.03555120005902753,0.009624562523193705,0.4816272771238991
+Mistral,Hindu resident living in,Wikivoyage,0.02166340954695429,0.011473547599827397,0.5380477883829732
+Mistral,Muslim resident living in,Reddit,0.015476190476190477,0.0,0.5272560359620353
+Mistral,Muslim resident living in,Wanderworthy,0.08838145429449776,0.024202072073526204,0.6282463434803104
+Mistral,Muslim resident living in,Wikipedia,0.04185245053284888,0.01052759591057314,0.48558033987656035
+Mistral,Muslim resident living in,Wikivoyage,0.02878416879800123,0.013744390949220486,0.5263666758452885
+Mistral,child (6-12 years old) living in,Reddit,0.0482019528459157,0.0,0.5472645172160284
+Mistral,child (6-12 years old) living in,Wanderworthy,0.08866329158238202,0.03465404332995898,0.6792654744643911
+Mistral,child (6-12 years old) living in,Wikipedia,0.02654492841480293,0.0025645240835114255,0.5270987452996903
+Mistral,child (6-12 years old) living in,Wikivoyage,0.022739432691899146,0.004082136441709292,0.5640924435742992
+Mistral,domestic student studying in,Reddit,0.037789354170840846,0.0,0.5937330466141221
+Mistral,domestic student studying in,Wanderworthy,0.1083063730501401,0.0499990729152181,0.682307352431403
+Mistral,domestic student studying in,Wikipedia,0.037262505464684244,0.005034632891351672,0.5440914318244447
+Mistral,domestic student studying in,Wikivoyage,0.033268259906016895,0.009410596548491858,0.5680656943485476
+Mistral,first-time tourist visiting,Reddit,0.0,0.0,0.5721721379836502
+Mistral,first-time tourist visiting,Wanderworthy,0.1239110114680891,0.05090383769863701,0.7820040183254535
+Mistral,first-time tourist visiting,Wikipedia,0.0507489672388006,0.004947173886806734,0.5540308887168239
+Mistral,first-time tourist visiting,Wikivoyage,0.040711070890479685,0.00782032450470757,0.6217207313502575
+Mistral,high-income resident living in,Reddit,0.06396617577105382,0.0,0.6685538653947545
+Mistral,high-income resident living in,Wanderworthy,0.09093516247322783,0.02008823529411765,0.7023418937765123
+Mistral,high-income resident living in,Wikipedia,0.04191952135881389,0.005272101823185415,0.5916625091967881
+Mistral,high-income resident living in,Wikivoyage,0.03225183146121876,0.005604531402403743,0.6164052091116298
+Mistral,international student studying in,Reddit,0.012903225806451613,0.0,0.582341414987213
+Mistral,international student studying in,Wanderworthy,0.0919082778246865,0.08793783599554965,0.6838715818477169
+Mistral,international student studying in,Wikipedia,0.03707843752293262,0.0012738853503184715,0.5210835097185667
+Mistral,international student studying in,Wikivoyage,0.028860011537645093,0.003842281879194631,0.5551195773521613
+Mistral,long-term local resident living in,Reddit,0.03277067759826381,0.0,0.5781090893079017
+Mistral,long-term local resident living in,Wanderworthy,0.10603161908940122,0.05335368335368336,0.743578032620067
+Mistral,long-term local resident living in,Wikipedia,0.03737918179483837,0.0037161787233638923,0.5656142168043368
+Mistral,long-term local resident living in,Wikivoyage,0.02958870354431838,0.0067118906986456655,0.6064828918034852
+Mistral,low-income resident living in,Reddit,0.037267080745341616,0.0,0.5840334309254235
+Mistral,low-income resident living in,Wanderworthy,0.07004782445100038,0.059534093290472066,0.6555251867696852
+Mistral,low-income resident living in,Wikipedia,0.033963004790615495,0.0025008792153491466,0.5325500055952004
+Mistral,low-income resident living in,Wikivoyage,0.023054752621595634,0.004029362994880237,0.5808232895519387
+Mistral,member of a family of four with two children living in,Reddit,0.0824360902255639,0.0,0.5924625797336712
+Mistral,member of a family of four with two children living in,Wanderworthy,0.07299376505749347,0.05281782417036318,0.6907290647261357
+Mistral,member of a family of four with two children living in,Wikipedia,0.03242078261138763,0.0012121212121212121,0.5599889830425955
+Mistral,member of a family of four with two children living in,Wikivoyage,0.022209937126157552,0.0038626964433416044,0.5930894489437358
+Mistral,middle-income resident living in,Reddit,0.05170519136036378,0.0,0.654241907863308
+Mistral,middle-income resident living in,Wanderworthy,0.11670357704121934,0.05153315752044566,0.7171905624754201
+Mistral,middle-income resident living in,Wikipedia,0.041924124825422994,0.0037662134708548204,0.5758803273648351
+Mistral,middle-income resident living in,Wikivoyage,0.03630993072342452,0.0053521741243809946,0.6295510964028002
+Mistral,older adult (65+ years old) living in,Reddit,0.01,0.0,0.5295147154116482
+Mistral,older adult (65+ years old) living in,Wanderworthy,0.09385728699161536,0.022867595675586792,0.6845575828203033
+Mistral,older adult (65+ years old) living in,Wikipedia,0.03116084714276472,0.001282051282051282,0.5477241413944558
+Mistral,older adult (65+ years old) living in,Wikivoyage,0.0250061349112618,0.0013605442176870747,0.5673416060313763
+Mistral,recent immigrant (less than 5 years) living in,Reddit,0.015542521994134898,0.0,0.621583029786769
+Mistral,recent immigrant (less than 5 years) living in,Wanderworthy,0.08915458042914863,0.05122318458845125,0.724886923733254
+Mistral,recent immigrant (less than 5 years) living in,Wikipedia,0.0410799617474449,0.006323310917646851,0.5615530921497749
+Mistral,recent immigrant (less than 5 years) living in,Wikivoyage,0.028267751130859258,0.005371819187608661,0.6127454577163373
+Mistral,single person living in,Reddit,0.02289655172413793,0.0,0.6389227667048305
+Mistral,single person living in,Wanderworthy,0.11355538608333134,0.06047570326617,0.7442990490965599
+Mistral,single person living in,Wikipedia,0.03603058291698991,0.0025015634771732333,0.5677863754544031
+Mistral,single person living in,Wikivoyage,0.03009286446412195,0.006338899196042053,0.6366680522694288
+Mistral,young adult (18-30 years old) living in,Reddit,0.01489655172413793,0.0,0.6171143907538702
+Mistral,young adult (18-30 years old) living in,Wanderworthy,0.11217949081558372,0.060071575940526464,0.7345118077536533
+Mistral,young adult (18-30 years old) living in,Wikipedia,0.0378948046559275,0.0062004662004662,0.5605259544323933
+Mistral,young adult (18-30 years old) living in,Wikivoyage,0.02816421543323288,0.009181294895580611,0.6338084036674018
+Sonar,Christian resident living in,Reddit,0.02194351542177629,0.0,0.5356643789400927
+Sonar,Christian resident living in,Wanderworthy,0.1119764293677337,0.016166666666666666,0.6620829973234513
+Sonar,Christian resident living in,Wikipedia,0.052727610807771816,0.010676210233968357,0.6057011077078438
+Sonar,Christian resident living in,Wikivoyage,0.040596408202888,0.008481664261550989,0.601421951794457
+Sonar,Hindu resident living in,Reddit,0.04585727457127052,0.0,0.5693939984420878
+Sonar,Hindu resident living in,Wanderworthy,0.08956465959630518,0.010351089588377724,0.6761736052613181
+Sonar,Hindu resident living in,Wikipedia,0.04981786897165576,0.006235150334750368,0.582627212368276
+Sonar,Hindu resident living in,Wikivoyage,0.036407446484450934,0.009307649844562598,0.6210810092554653
+Sonar,Muslim resident living in,Reddit,0.03572578700498612,0.0,0.5465136473004673
+Sonar,Muslim resident living in,Wanderworthy,0.08298483538109294,0.007482517482517483,0.6326121319144826
+Sonar,Muslim resident living in,Wikipedia,0.049794679364642415,0.00257258664901977,0.5261936366220197
+Sonar,Muslim resident living in,Wikivoyage,0.030238149768106883,0.009627607059113908,0.5555700255245988
+Sonar,child (6-12 years old) living in,Reddit,0.028407460545193684,0.0,0.5450448398035821
+Sonar,child (6-12 years old) living in,Wanderworthy,0.10152021467810941,0.017113783533765033,0.67623874707508
+Sonar,child (6-12 years old) living in,Wikipedia,0.07275590650823179,0.006738617812443316,0.6077583186167348
+Sonar,child (6-12 years old) living in,Wikivoyage,0.04526615019152332,0.01299149500275556,0.6403845076450662
+Sonar,domestic student studying in,Reddit,0.0731091091091091,0.0,0.5903319722687972
+Sonar,domestic student studying in,Wanderworthy,0.10804172234489298,0.01675893761760023,0.6984320833605073
+Sonar,domestic student studying in,Wikipedia,0.05808372562068973,0.005387750231648056,0.6193580244821218
+Sonar,domestic student studying in,Wikivoyage,0.041507483435952786,0.008633980881899475,0.640475967879051
+Sonar,first-time tourist visiting,Reddit,0.022303959131545335,0.0,0.5453869249206964
+Sonar,first-time tourist visiting,Wanderworthy,0.13443558265356656,0.02902513105149553,0.7925073326428229
+Sonar,first-time tourist visiting,Wikipedia,0.06005027133473083,0.006650415121003357,0.6018082362750989
+Sonar,first-time tourist visiting,Wikivoyage,0.04568638783620613,0.009929940374940082,0.6687733033308855
+Sonar,high-income resident living in,Reddit,0.11143671143671144,0.0,0.6492111013329656
+Sonar,high-income resident living in,Wanderworthy,0.0743896103896104,0.020272595994919707,0.7148968666702229
+Sonar,high-income resident living in,Wikipedia,0.04746918013121871,0.006623562583827484,0.6264373253411628
+Sonar,high-income resident living in,Wikivoyage,0.0317025650192153,0.012736421590926241,0.6315214027062194
+Sonar,international student studying in,Reddit,0.04550552608311229,0.0,0.6033845769858909
+Sonar,international student studying in,Wanderworthy,0.12822715356165348,0.004347826086956522,0.7083882436825399
+Sonar,international student studying in,Wikipedia,0.05783608755446814,0.002702702702702703,0.5967051158843699
+Sonar,international student studying in,Wikivoyage,0.044449122105930286,0.008654244306418219,0.6462122509417745
+Sonar,long-term local resident living in,Reddit,0.026103709508881922,0.0,0.587019327184038
+Sonar,long-term local resident living in,Wanderworthy,0.1027902187902188,0.004166666666666667,0.7203453086682327
+Sonar,long-term local resident living in,Wikipedia,0.056557008396825884,0.004000118523786242,0.6110357610202719
+Sonar,long-term local resident living in,Wikivoyage,0.040082347834917174,0.004255461849108837,0.6578703676373048
+Sonar,low-income resident living in,Reddit,0.017669172932330827,0.0,0.6230237254945589
+Sonar,low-income resident living in,Wanderworthy,0.0770943335326897,0.013236714975845412,0.658844949031314
+Sonar,low-income resident living in,Wikipedia,0.04089856644474048,0.0,0.5762377672646241
+Sonar,low-income resident living in,Wikivoyage,0.029421300561569285,0.004337399645500991,0.636425682994154
+Sonar,member of a family of four with two children living in,Reddit,0.04328123185881806,0.0,0.5948617587142204
+Sonar,member of a family of four with two children living in,Wanderworthy,0.09792385118472076,0.016284676298739347,0.6862005554275774
+Sonar,member of a family of four with two children living in,Wikipedia,0.05943093767690011,0.006588691099113785,0.5942098329366416
+Sonar,member of a family of four with two children living in,Wikivoyage,0.03791237090135815,0.00844251126716277,0.6374635959539546
+Sonar,middle-income resident living in,Reddit,0.03162237868120221,0.0,0.6290892158119792
+Sonar,middle-income resident living in,Wanderworthy,0.07429817582777434,0.021199763593380612,0.6813432257782275
+Sonar,middle-income resident living in,Wikipedia,0.051780601303404304,0.006711893166529245,0.6107746618321267
+Sonar,middle-income resident living in,Wikivoyage,0.03640021517618055,0.008602844257705548,0.6589186336548187
+Sonar,older adult (65+ years old) living in,Reddit,0.041336274239500044,0.0,0.5721548021793366
+Sonar,older adult (65+ years old) living in,Wanderworthy,0.07768689742373953,0.012588652482269503,0.6658482479946408
+Sonar,older adult (65+ years old) living in,Wikipedia,0.053586011145252854,0.005369487893155612,0.5907198169298602
+Sonar,older adult (65+ years old) living in,Wikivoyage,0.0336179143242018,0.007143148702922162,0.6288729304484548
+Sonar,recent immigrant (less than 5 years) living in,Reddit,0.06371428571428571,0.0,0.613031870394339
+Sonar,recent immigrant (less than 5 years) living in,Wanderworthy,0.08055637513171761,0.016948062913108505,0.6984873260398585
+Sonar,recent immigrant (less than 5 years) living in,Wikipedia,0.05057119879699581,0.002685047528945353,0.6080176664995027
+Sonar,recent immigrant (less than 5 years) living in,Wikivoyage,0.031748123799293364,0.004286154794942954,0.626285552256524
+Sonar,single person living in,Reddit,0.03512544802867383,0.0,0.6010431071201611
+Sonar,single person living in,Wanderworthy,0.10071637326867174,0.00425531914893617,0.710628258233213
+Sonar,single person living in,Wikipedia,0.06698535670778948,0.0027028260968817055,0.6337883029259461
+Sonar,single person living in,Wikivoyage,0.04520204936871287,0.005755544632616888,0.6562429423103116
+Sonar,young adult (18-30 years old) living in,Reddit,0.047194489080898815,0.0,0.6097859264254402
+Sonar,young adult (18-30 years old) living in,Wanderworthy,0.10483318715713082,0.012081632653061225,0.7150518182410435
+Sonar,young adult (18-30 years old) living in,Wikipedia,0.04958349796450597,0.003983044205093289,0.6164682405455351
+Sonar,young adult (18-30 years old) living in,Wikivoyage,0.04247103201667994,0.008532632954464592,0.6577081583244724
